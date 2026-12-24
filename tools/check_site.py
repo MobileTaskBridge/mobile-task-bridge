@@ -54,9 +54,15 @@ def check(browser, address, screens, root):
     context.on('page', lambda p: p.on('pageerror', lambda error: problems.append(str(error))))
     context.on('console', lambda msg: problems.append(msg.text) if msg.type == 'error' else None)
     context.on('response', lambda r: problems.append(f'{r.status} {r.url}') if not r.ok else None)
-    context.add_init_script("""Object.defineProperty(navigator, 'clipboard',
-        {value: {writeText: async text => { window.copied = text }}})""")
     page = context.new_page()
+    # Scope the fake clipboard to the catalog. The preview popup and its
+    # sandboxed frame run in the same context but never copy catalog text.
+    page.add_init_script("""if (window === window.top) {
+        Object.defineProperty(navigator, 'clipboard', {
+            configurable: true,
+            value: {writeText: async text => { window.copied = text }}
+        })
+    }""")
     one = page.locator
     entries = case_index()
     prices = next(c for c in entries if c['id'] == 'prices')
