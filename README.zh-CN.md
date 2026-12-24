@@ -2,11 +2,11 @@
 
 **用自然语言描述任务，自动构建可运行的 Android 环境和评估器。**
 
-**[在线预览](https://mobiletaskbridge.github.io/mobile-task-bridge/?lang=zh)** · [观看演示](site/demo/zh.mp4) · [快速开始](#快速开始) · [English](README.md)
+**[在线预览](https://mobiletaskbridge.github.io/mobile-task-bridge/?lang=zh)** · [观看演示](https://mobiletaskbridge.github.io/mobile-task-bridge/about/demo/zh.mp4) · [快速开始](#快速开始) · [English](README.md)
 
 Mobile Task Bridge 可以把来自不同项目的模拟应用装进同一台 Android 模拟器，用来训练和评测 GUI Agent。用 Coding Agent 打开项目，就可以从一条日常需求开始。
 
-[![观看演示，2 分 40 秒，中文字幕，静音版。从淘宝和京东比价开始，在模拟器上试跑、判分，再把任务分享给社区。](site/demo/zh.jpg)](site/demo/zh.mp4)
+[![观看演示，2 分 40 秒，中文字幕，静音版。从淘宝和京东比价开始，在模拟器上试跑、判分，再把任务分享给社区。](site/demo/zh.jpg)](https://mobiletaskbridge.github.io/mobile-task-bridge/about/demo/zh.mp4)
 
 ### 再看一个例子 · 听歌日记
 

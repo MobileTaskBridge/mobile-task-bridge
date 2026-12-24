@@ -2,11 +2,11 @@
 
 **Describe a task. Get a runnable Android environment and evaluator.**
 
-**[Live Preview](https://mobiletaskbridge.github.io/mobile-task-bridge/)** · [Watch Demo](site/demo/en.mp4) · [Quick Start](#quick-start) · [中文](README.zh-CN.md)
+**[Live Preview](https://mobiletaskbridge.github.io/mobile-task-bridge/)** · [Watch Demo](https://mobiletaskbridge.github.io/mobile-task-bridge/about/demo/en.mp4) · [Quick Start](#quick-start) · [中文](README.zh-CN.md)
 
 Describe a task for GUI agent training or evaluation. Your **Coding Agent** combines mock apps from different projects, adapts them as needed and tests its grading rule. Mobile Task Bridge packages the result as `setup.py` and `evaluator.py`.
 
-[![Watch the 2 min 40 sec demo with English narration. Build a price comparison task, test it on Android, and share it with the community.](site/demo/en.jpg)](site/demo/en.mp4)
+[![Watch the 2 min 40 sec demo with English narration. Build a price comparison task, test it on Android, and share it with the community.](site/demo/en.jpg)](https://mobiletaskbridge.github.io/mobile-task-bridge/about/demo/en.mp4)
 
 ### Another example · Listening diary
 
