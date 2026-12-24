@@ -1,4 +1,4 @@
-# Mobile Task Bridge
+# <img src="mtb/web/logo.svg" width="44" height="44" align="center" alt=""> Mobile Task Bridge
 
 **Describe a task. Get a runnable Android environment and evaluator.**
 

@@ -1,4 +1,4 @@
-# Mobile Task Bridge
+# <img src="mtb/web/logo.svg" width="44" height="44" align="center" alt=""> Mobile Task Bridge
 
 **用自然语言描述任务，自动构建可运行的 Android 环境和评估器。**
 
