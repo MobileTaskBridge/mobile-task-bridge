@@ -2,9 +2,7 @@
 
 **用自然语言描述任务，自动构建可运行的 Android 环境和评估器。**
 
-**[在线预览](https://mobiletaskbridge.github.io/mobile-task-bridge/?lang=zh)** · [下载 v0.1.0 便携包](https://github.com/MobileTaskBridge/mobile-task-bridge/releases/download/v0.1.0/mobile-task-bridge-0.1.0.zip) · [SHA-256 校验文件](https://github.com/MobileTaskBridge/mobile-task-bridge/releases/download/v0.1.0/SHA256SUMS)
-
-[English](README.md) · [观看演示](site/demo/zh.mp4) · [使用前准备](#使用前准备) · [快速开始](#快速开始) · [实测案例](examples/README.md#cases) · [来源库](docs/sources.md) · [社区](docs/community.md#中文说明) · [v0.1.0](docs/release.md)
+**[在线预览](https://mobiletaskbridge.github.io/mobile-task-bridge/?lang=zh)** · [观看演示](site/demo/zh.mp4) · [快速开始](#快速开始) · [English](README.md)
 
 Mobile Task Bridge 可以把来自不同项目的模拟应用装进同一台 Android 模拟器，用来训练和评测 GUI Agent。用 Coding Agent 打开项目，就可以从一条日常需求开始。
 
@@ -129,7 +127,7 @@ python3 out/diary/setup.py describe
 
 ## 指南与贡献
 
-[构建只读站点](docs/release.md#static-site) · [更新记录](CHANGELOG.md) · [引用项目](CITATION.cff)
+[v0.1.0 发布说明](docs/release.md) · [构建只读站点](docs/release.md#static-site) · [更新记录](CHANGELOG.md) · [引用项目](CITATION.cff)
 
 [设备配置](docs/running.md) · [各来源示例](docs/source-examples.md) · [编写判分规则](docs/authoring.md) · [参与贡献](CONTRIBUTING.md)
 

@@ -2,9 +2,7 @@
 
 **Describe a task. Get a runnable Android environment and evaluator.**
 
-**[Live preview](https://mobiletaskbridge.github.io/mobile-task-bridge/)** · [Download v0.1.0 ZIP](https://github.com/MobileTaskBridge/mobile-task-bridge/releases/download/v0.1.0/mobile-task-bridge-0.1.0.zip) · [SHA-256 checksums](https://github.com/MobileTaskBridge/mobile-task-bridge/releases/download/v0.1.0/SHA256SUMS)
-
-[中文](README.zh-CN.md) · [Watch demo](site/demo/en.mp4) · [Requirements](#requirements) · [Quick start](#quick-start) · [Examples](examples/README.md#cases) · [Sources](docs/sources.md) · [Community](docs/community.md) · [v0.1.0](docs/release.md)
+**[Live Preview](https://mobiletaskbridge.github.io/mobile-task-bridge/)** · [Watch Demo](site/demo/en.mp4) · [Quick Start](#quick-start) · [中文](README.zh-CN.md)
 
 Describe a task for GUI agent training or evaluation. Your **Coding Agent** combines mock apps from different projects, adapts them as needed and tests its grading rule. Mobile Task Bridge packages the result as `setup.py` and `evaluator.py`.
 
@@ -124,7 +122,7 @@ All 27 downloadable cases have [device checks or offline replay](docs/validation
 
 ## Guides and contributing
 
-[Build a read-only site](docs/release.md#static-site) · [Changelog](CHANGELOG.md) · [Cite Mobile Task Bridge](CITATION.cff)
+[v0.1.0 release guide](docs/release.md) · [Build a read-only site](docs/release.md#static-site) · [Changelog](CHANGELOG.md) · [Cite Mobile Task Bridge](CITATION.cff)
 
 [Agent guide](docs/agent-workflow.md) · [Examples by source](docs/source-examples.md) · [Writing a judge](docs/authoring.md) · [Contributing](CONTRIBUTING.md)
 
