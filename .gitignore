@@ -1,0 +1,32 @@
+# Local files and dependency caches
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+.env.*
+!.env.example
+/.scratch/
+*.apk
+*.aab
+*.jar
+*.db
+*.sqlite*
+*.tar.gz
+
+# Local task exports, test state, browser runs and private captures
+/out/
+# Local app edits, unshared source snippets and private validation notes
+/extensions/*
+!/extensions/README.md
+/.mtb-cache/
+.mtb-runs/
+.mtb-cache/
+/selection.json
+/evidence*.json
+/mobile-task.zip
+*.jks
+*.p12
+.pytest_cache/
+.ruff_cache/

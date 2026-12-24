@@ -1,0 +1,78 @@
+{
+  "apps/sms-tables/1": {
+    "revision": "8b4f569a92f6ffe15d83687d3422648ec5f040e1d1239b87936ac0a120aa8895",
+    "origin": "project",
+    "checks": [
+      "reproducible",
+      "maintainer_tested"
+    ]
+  },
+  "initializers/class-schedule/1": {
+    "revision": "7f0bc1b4d0eb631dee4d13173686b666055c15100bd862dd6b2d2797f0ac59f2",
+    "origin": "project",
+    "checks": [
+      "reproducible",
+      "maintainer_tested"
+    ]
+  },
+  "initializers/matching-phones/1": {
+    "revision": "d5520747a6e1bafaac706d4907630726bc5b9d958ebb1ac671890e237a91e201",
+    "origin": "project",
+    "checks": [
+      "reproducible",
+      "maintainer_tested"
+    ]
+  },
+  "patches/button-contrast/1": {
+    "revision": "a78e2d9f23ab082de8b77287333865059c05fda3fdfae86986a8859467fc458f",
+    "origin": "project",
+    "checks": [
+      "reproducible",
+      "maintainer_tested"
+    ]
+  },
+  "patches/checkout-preview/1": {
+    "revision": "f411b4e3fa2e66bb59bc7bdbb942937efc0d60627a47533e0e815567ea0f4168",
+    "origin": "project",
+    "checks": [
+      "reproducible",
+      "maintainer_tested"
+    ]
+  },
+  "tasks/classes/1": {
+    "revision": "2b66bdc202e82346f6ad5d011668ec9c49de51e988916c1522535ecd4794ea16",
+    "scripts": "bfbf2f55373f1a1ff2748c8d8ce2625778a33d3edec33c2ea6c6e7ee7bc66357",
+    "origin": "project",
+    "checks": [
+      "reproducible",
+      "maintainer_tested"
+    ]
+  },
+  "tasks/diary/1": {
+    "revision": "8a7f8ea9be23ddf0facf848f3705ecd0dfa1b74d1a75bacddcb849afef265a9c",
+    "scripts": "abefce565aecdd2bafd75b4534d61bc0c7ed60026f86e0125a23ffd206fc27aa",
+    "origin": "project",
+    "checks": [
+      "reproducible",
+      "maintainer_tested"
+    ]
+  },
+  "tasks/prices/1": {
+    "revision": "9675f3432d60ae4dd2279857bd066612cadfa4baef6672f6f48f29958848f36e",
+    "scripts": "173d89fa1dad452aef137cc6cced7ab6b319d1c322ffc6ce122a096c95da3248",
+    "origin": "project",
+    "checks": [
+      "reproducible",
+      "maintainer_tested"
+    ]
+  },
+  "tasks/sms/1": {
+    "revision": "4588f6a498586f40a8a3a392a38300fecae70c0528dfbc21409edede91a92e21",
+    "scripts": "c6cab3ebf50663b405adaefb2f389507ff2d843da59d3c2939b72f5f4a675cb6",
+    "origin": "project",
+    "checks": [
+      "reproducible",
+      "maintainer_tested"
+    ]
+  }
+}

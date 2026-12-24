@@ -1,0 +1,63 @@
+/* Shared entries use the same card and detail layouts as published cases. */
+.community .case-tabs { margin:24px 0 16px }
+.community-filters { display:grid; grid-template-columns:minmax(0,1fr) auto auto; gap:10px; align-items:center }
+.community-filters select { min-height:46px }
+.community-share { display:grid; gap:5px; justify-items:end; color:var(--muted) }
+.community-origin { color:var(--muted); background:var(--sub); font-size:12px; padding:3px 8px; border-radius:6px }
+.community .case-card .community-status {
+  display:flex; align-items:center; flex-wrap:wrap; gap:5px 6px;
+  border-top:1px solid var(--line); padding-top:12px;
+}
+.community-status span { display:inline-flex; align-items:center; gap:4px }
+@media(min-width:1150px) and (max-width:1296px) {
+  .community-tasks .check-status:lang(en) { flex-basis:100% }
+}
+.community-status .check-status { margin-inline-start:auto; text-align:end; justify-content:flex-end }
+.community-status svg { color:var(--green) }
+/* Share row heights across task cards even when only one component count wraps. */
+@supports (grid-template-rows:subgrid) {
+  .community-tasks .case-card {
+    display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:subgrid;
+    grid-row:span 5; align-items:start
+  }
+  .community-tasks .community-status { grid-row:5; align-self:stretch; align-content:end }
+}
+.community .case-card .case-apps { padding:2px 0; border:0 }
+.community .case-card .case-tags small { padding-left:3px }
+.community .case-card h2 { font-size:18px }
+@media(min-width:1150px) {
+  .case-grid:is(.community-tasks,.community-extensions) { grid-template-columns:repeat(4,minmax(0,1fr)) }
+  :is(.community-tasks,.community-extensions) .case-card { --inset:17px }
+}
+@media(min-width:1041px) and (max-width:1149px) {
+  .case-grid:is(.community-tasks,.community-extensions) { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+.community .case-detail p+p, .community .case-detail dl+p, .community .case-detail .case-tags+p { margin-top:12px }
+.community .case-request { margin:0 }
+.community .case-request p { white-space:pre-wrap }
+.community .case-detail .case-files, .community .case-detail .case-actions { margin-block:12px }
+.community .case-detail dl { grid-template-columns:26% minmax(0,1fr) }
+.community .case-detail .community-review { font-size:13px; color:var(--muted) }
+.community #counts:empty + #results { margin-top:20px }
+.community-related { width:100%; display:flex; gap:10px; justify-content:start; text-align:left; padding:12px 0; color:var(--green); border-top:1px solid var(--line); border-radius:0 }
+.community-related small { display:block; margin-top:5px; color:var(--muted); font-weight:450 }
+.community-related svg { margin-left:auto }
+.community-related:hover { color:var(--dark); background:var(--canvas) }
+.community-dialog label { display:block; font-weight:600 }
+.community-dialog textarea { display:block; margin-top:6px; width:100%; resize:vertical; padding:10px 12px; border:1px solid var(--edge); border-radius:8px; font:inherit; color:var(--ink); line-height:1.55 }
+.community-dialog textarea:focus { outline:2px solid var(--green) }
+#community-prompt { background:var(--canvas); font-size:13px }
+@media(max-width:780px) {
+  .community-filters { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .community-filters .search { grid-column:1/-1 }
+  .community-share { justify-items:start }
+}
+@media(max-width:620px) {
+  .community .case-tabs { gap:6px }
+  .community .case-tabs button { font-size:12px; padding:7px 10px }
+  .community-share { display:flex; flex-wrap:wrap; align-items:center; gap:8px }
+  .community-filters select { min-height:40px; font-size:13px }
+  #community-query, #community-change { font-size:16px }
+  .community .case-detail dl { grid-template-columns:minmax(0,1fr); gap:4px }
+  .community .case-detail dd+dt { margin-top:6px }
+}

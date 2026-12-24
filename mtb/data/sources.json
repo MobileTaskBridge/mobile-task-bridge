@@ -1,0 +1,278 @@
+{
+  "ScaleWoB": {
+    "paper": "https://arxiv.org/abs/2605.25160",
+    "title": "ScaleWoB: Guiding GUI Agents with Coding Agents via Large-Scale Environmental Synthesis",
+    "year": 2026,
+    "code": "https://github.com/ScaleWoB/ScaleWoB",
+    "home": "https://scalewob.github.io/",
+    "data": null,
+    "summary": [
+      "Of the 101 environments in the archived gallery, the catalog lists all 93 mobile entries. The other 3 desktop and 5 in-car entries are outside its scope.",
+      "上游目录快照共 101 项。这里收录全部 93 个移动端入口，另有 3 个桌面入口、5 个车载入口。"
+    ],
+    "related": [
+      {
+        "label": "ScaleWoB Gallery",
+        "url": "https://scalewob.github.io/#/environments",
+        "label_zh": "ScaleWoB 目录"
+      }
+    ]
+  },
+  "MobileGym++": {
+    "paper": "https://arxiv.org/abs/2610.14157",
+    "title": "OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools",
+    "year": 2026,
+    "code": "https://github.com/OpenMobile2/MobileGym-plusplus",
+    "home": "https://os-copilot.github.io/OpenMobile2-Home/",
+    "data": "https://huggingface.co/datasets/OpenMobile-2/OpenMobile-Data-v2",
+    "summary": [
+      "OpenMobile-2’s browser-based phone simulator supports cross-app tasks and combines GUI actions with tools provided by individual apps.",
+      "OpenMobile-2 的网页手机模拟器，支持跨应用任务，可结合界面操作和应用提供的工具。"
+    ],
+    "related": [
+      {
+        "label": "MobileGym++ Demo",
+        "url": "https://os-copilot.github.io/OpenMobile2-Sim/",
+        "label_zh": "MobileGym++ 演示"
+      }
+    ]
+  },
+  "MobileGym": {
+    "paper": "https://arxiv.org/abs/2605.26114",
+    "title": "MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research",
+    "year": 2026,
+    "code": "https://github.com/Purewhiter/mobilegym",
+    "home": "https://mobilegym.dev/",
+    "data": "https://github.com/Purewhiter/mobilegym/releases/tag/data-v0.1.0",
+    "summary": [
+      "A browser-based phone with shared system services. Tasks can reset app data and check the resulting state through a runtime API.",
+      "运行在浏览器中的模拟手机，各应用共用系统服务。任务可通过运行时接口重置数据并检查操作后的状态。"
+    ],
+    "related": [
+      {
+        "label": "MobileGym Demo",
+        "url": "https://mobilegym.dev/sim/",
+        "label_zh": "MobileGym 演示"
+      }
+    ]
+  },
+  "FoldMobileGym": {
+    "paper": null,
+    "title": null,
+    "year": null,
+    "code": "https://github.com/NaiboWang/FoldMobileGym",
+    "home": "https://naibowang.github.io/FoldMobileGym/",
+    "data": "https://github.com/NaiboWang/FoldMobileGym/tree/main/tasks",
+    "summary": [
+      "A foldable phone simulator built on MobileGym. Its tasks cover changes in screen layout, split views and floating windows.",
+      "基于 MobileGym 的折叠屏手机模拟器，支持屏幕布局切换、分屏和悬浮窗任务。"
+    ],
+    "related": [
+      {
+        "label": "Media v0.3.0",
+        "url": "https://github.com/NaiboWang/FoldMobileGym/releases/tag/media-v0.3.0",
+        "label_zh": "媒体资源 v0.3.0"
+      },
+      {
+        "label": "Local demo guide",
+        "label_zh": "本地演示说明",
+        "url": "https://github.com/NaiboWang/FoldMobileGym/blob/4cdd31e69cadbea019159c918104810f07650691/README.md"
+      }
+    ]
+  },
+  "Trace2World": {
+    "paper": "https://arxiv.org/abs/2610.30792",
+    "title": "Trace2World: Reconstructing App Worlds from Real Interaction Traces for Scalable GUI Agent Training",
+    "year": 2026,
+    "code": "https://github.com/Tongyi-MAI/trace2app",
+    "home": "https://tongyi-mai.github.io/trace2app/",
+    "data": "https://huggingface.co/datasets/LEONW24/Trace2World",
+    "summary": [
+      "Trace2World reconstructs interactive web apps from recorded user actions and checks them by replaying the original workflows.",
+      "Trace2World 从真实操作轨迹重建可交互的网页应用，并通过回放原始流程验证环境。"
+    ]
+  },
+  "MAI-Gym": {
+    "paper": "https://arxiv.org/abs/2610.20939",
+    "title": "MAI-Gym: An Open All-in-One Platform for GUI Agent Evaluation and RL Training across Mobile and Computer Environments",
+    "year": 2026,
+    "code": "https://github.com/Tongyi-MAI/MAI-Gym",
+    "home": "https://tongyi-mai.github.io/MAI-Gym/",
+    "data": "https://github.com/Tongyi-MAI/MAI-Gym/tree/main/resources/novel-apps",
+    "summary": [
+      "A platform for GUI agent evaluation and training. Its novel web apps expose state controls and include task verifiers.",
+      "用于评测和训练 GUI 智能体的平台。其自建网页应用提供状态读写接口和任务验证器。"
+    ],
+    "related": [
+      {
+        "label": "MAI-Gym Gallery",
+        "url": "https://tongyi-mai.github.io/MAI-Gym/#apps",
+        "label_zh": "MAI-Gym 目录"
+      }
+    ]
+  },
+  "AppSim": {
+    "paper": "https://arxiv.org/abs/2609.07712",
+    "title": "APPSim-Bench: Bridging Real-world Apps and Reproducible Evaluation for Mobile GUI Agents",
+    "year": 2026,
+    "code": "https://github.com/Acrab-Agentic-Labs/AppSim",
+    "home": "https://acrab-agentic-labs.github.io/AppSim/",
+    "data": "https://github.com/Acrab-Agentic-Labs/AppSim/tree/main/src/appsim/tasks",
+    "summary": [
+      "AppSim-Bench provides Android replicas of commercial apps, with separate source repositories, APK releases and task checks.",
+      "AppSim-Bench 为商业应用制作 Android 模拟版本，提供独立源码仓库、APK 安装包和任务判分逻辑。"
+    ],
+    "related": [
+      {
+        "label": "APK",
+        "url": "https://github.com/Acrab-Agentic-Labs/AppSim/blob/main/APK_DOWNLOADS.md"
+      }
+    ]
+  },
+  "PhoneWorld": {
+    "paper": "https://arxiv.org/abs/2605.29486",
+    "title": "PhoneWorld: From Real-App Trajectories to Dynamic and Verifiable Environments for Phone-Use Agents",
+    "year": 2026,
+    "code": "https://github.com/EthanLeo-LYX/PhoneWorld",
+    "home": null,
+    "data": "https://huggingface.co/datasets/EthanLeoLYX/PhoneWorld-APKs",
+    "summary": [
+      "Android apps reconstructed from real interactions, with task checks based on local databases. The source edition is public and access to the APK collection requires approval.",
+      "根据真实操作轨迹重建 Android 应用，通过本地数据库检查任务结果。源码版公开，获取 APK 集合需申请。"
+    ],
+    "related": [
+      {
+        "label": "Research source terms",
+        "label_zh": "研究版源码条款",
+        "url": "https://github.com/EthanLeo-LYX/PhoneWorld/blob/7d3868adf4163aebb9a3f51babc124a81994d729/LICENSE"
+      },
+      {
+        "label": "Project overview",
+        "label_zh": "项目概览图",
+        "url": "https://github.com/EthanLeo-LYX/PhoneWorld/blob/7d3868adf4163aebb9a3f51babc124a81994d729/asserts/phoneworld.png"
+      }
+    ]
+  },
+  "DigiWorld": {
+    "paper": null,
+    "title": null,
+    "year": null,
+    "code": "https://github.com/facebookresearch/digiworld",
+    "home": null,
+    "data": "https://github.com/facebookresearch/digiworld/tree/main/digiworld/digiworld/scenarios",
+    "summary": [
+      "A suite of sandboxed Android apps. Each scenario can restore a starting state and check the agent’s actions against the resulting app data.",
+      "一组在沙箱中运行的 Android 应用。场景脚本可恢复初始状态，并结合操作轨迹和应用数据判分。"
+    ],
+    "related": [
+      {
+        "label": "APK",
+        "url": "https://github.com/facebookresearch/digiworld/releases"
+      },
+      {
+        "label": "Scenario Explorer",
+        "url": "https://github.com/facebookresearch/digiworld/tree/main/digiworld/demos/scenario_explorer_demo",
+        "label_zh": "场景浏览器"
+      }
+    ]
+  },
+  "GMA": {
+    "paper": "https://arxiv.org/abs/2608.27477",
+    "title": "Benchmarking General Mobile Assistants in Challenging Real-World Scenarios",
+    "year": 2026,
+    "code": "https://github.com/Tongyi-Zhiwen/GMA",
+    "home": null,
+    "data": "https://modelscope.cn/datasets/StephenZhu0218/GMA",
+    "summary": [
+      "An Android benchmark for tasks spanning several apps. Its emulator image pairs app clients with local services and databases.",
+      "面向跨应用任务的 Android 评测基准，模拟器镜像中的应用配合本地服务和数据库运行。"
+    ],
+    "related": [
+      {
+        "label": "Docker image",
+        "label_zh": "Docker 镜像",
+        "url": "https://hub.docker.com/r/stephenzhu0218/gma"
+      },
+      {
+        "label": "Local preview guide",
+        "label_zh": "本地预览说明",
+        "url": "https://github.com/Tongyi-Zhiwen/GMA/blob/a590450a2c0cecac7fd8fa90b2dc7f05842f42db/README.md#L107-L161"
+      }
+    ]
+  },
+  "MobileWorld": {
+    "paper": "https://arxiv.org/abs/2512.19432",
+    "title": "MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interactive and MCP-Augmented Environments",
+    "year": 2025,
+    "code": "https://github.com/Tongyi-MAI/MobileWorld",
+    "home": "https://tongyi-mai.github.io/MobileWorld/",
+    "data": "https://huggingface.co/datasets/Tongyi-MAI/MobileWorld",
+    "summary": [
+      "An Android environment for tasks that involve asking the user for information or calling external tools through MCP.",
+      "用于评测 Android 智能体的环境，任务包括向用户追问信息和通过 MCP 调用外部工具。"
+    ],
+    "related": [
+      {
+        "label": "Arena",
+        "label_zh": "应用展示",
+        "url": "https://tongyi-mai.github.io/MobileWorld/arena"
+      }
+    ]
+  },
+  "F-Droid": {
+    "paper": null,
+    "title": null,
+    "year": null,
+    "code": "https://gitlab.com/fdroid/fdroiddata",
+    "home": "https://f-droid.org/en/",
+    "data": "https://f-droid.org/en/packages/",
+    "summary": [
+      "A repository of free and open-source Android apps. Each package page links to the original project and lists available versions.",
+      "收录自由开源 Android 应用的分发平台。各应用详情页列出可用版本和原项目链接。"
+    ]
+  },
+  "Upstream": {
+    "paper": null,
+    "title": null,
+    "year": null,
+    "code": null,
+    "home": null,
+    "data": null,
+    "summary": [
+      "Independent open-source Android projects. Each app has its own repository, release process and license.",
+      "由各自团队维护的开源 Android 应用。每款应用有独立的代码仓库、发布流程和许可证。"
+    ]
+  },
+  "Android system": {
+    "paper": null,
+    "title": null,
+    "year": null,
+    "code": null,
+    "home": "https://www.android.com/",
+    "data": null,
+    "summary": [
+      "Apps provided by the device or emulator image. Availability and package names depend on the installed Android build.",
+      "由设备或模拟器镜像提供的应用。可用应用及包名取决于安装的 Android 系统版本。"
+    ],
+    "related": [
+      {
+        "label": "Phone by Google",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.dialer",
+        "label_zh": "Google 电话"
+      }
+    ]
+  },
+  "Mobile Task Bridge": {
+    "paper": null,
+    "code": null,
+    "title": null,
+    "year": null,
+    "home": null,
+    "data": null,
+    "summary": [
+      "SMS Tables simulates incoming debit alerts, custom rules and transaction logs. It runs offline and has no access to your phone messages.",
+      "行信可以模拟收发短信，按自定义规则把扣款通知记进表格，并按交易号去重。全程离线，不读取手机短信。"
+    ],
+    "related": []
+  }
+}

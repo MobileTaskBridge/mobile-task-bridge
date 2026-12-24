@@ -1,0 +1,12 @@
+[
+  {
+    "path": "apps/Jingdong/types.ts",
+    "before": "    mineFavoriteCount?: number;",
+    "after": "    checkoutPreview?: {\n      lines: Array<{ itemId: string; skuDesc: string; price: number; qty: number }>;\n      couponId: string | null;\n      couponOff: number;\n      total: number;\n    };\n    mineFavoriteCount?: number;"
+  },
+  {
+    "path": "apps/Jingdong/pages/OrderConfirmPage.tsx",
+    "before": "  const periods = [0,",
+    "after": "  const recordPreview = useJingdongStore((s) => s.recordTaskAudit);\n  const preview = !effectiveOrderId && !panel && lines.length\n    ? JSON.stringify({\n        lines: lines.map(({ itemId, skuDesc, price, qty }) => ({ itemId, skuDesc, price, qty })),\n        couponId, couponOff, total,\n      })\n    : null;\n  React.useEffect(() => {\n    if (preview) recordPreview({ checkoutPreview: JSON.parse(preview) });\n  }, [recordPreview, preview]);\n\n  const periods = [0,"
+  }
+]

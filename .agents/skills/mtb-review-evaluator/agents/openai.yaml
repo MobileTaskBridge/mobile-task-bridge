@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile Task Bridge · Evaluator review"
+  short_description: "Independently check a task evaluator against the original goal and evidence"
+  default_prompt: "Use $mtb-review-evaluator in a fresh context. Fix the expected outcomes before inspecting the judge."

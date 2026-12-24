@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "task": "今天我想准备社区快闪艺术展的投稿。帮我把 Liam 发来的征稿邮件标为已读，在今天的日历里加一条名为「Prepare portfolio」的全天日程，备注只写邮件主题里的展览场地名。别改动其他邮件的已读状态和原有日程。",
+  "apps": [
+    "digiworld/email",
+    "mobilegym-plusplus/calendar"
+  ],
+  "focus": "digiworld/email",
+  "restore": {
+    "digiworld/email": true
+  },
+  "observe": {
+    "digiworld/email": [
+      "rows:emails:id,subject,unread,read,folder"
+    ]
+  }
+}

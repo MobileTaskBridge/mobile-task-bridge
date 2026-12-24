@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "class-schedule",
+  "version": "1",
+  "author": "Mobile Task Bridge contributors",
+  "license": "MIT (project code only) · see NOTICE.md for upstream terms",
+  "level": "L1",
+  "apps": [
+    "mobilegym-plusplus/calendar",
+    "mobilegym-plusplus/notes"
+  ],
+  "title": [
+    "Class timetable and to-dos",
+    "课表和待办事项"
+  ],
+  "summary": [
+    "Prepare a Classes calendar, unrelated events and existing notes to test selective copying.",
+    "在日历和笔记里准备课程、无关日程和已有记录，用来检查是否只复制了课程。"
+  ],
+  "validation": [
+    "Tested as part of classes@1. The Android script ran 6 checks. All 6 verdicts matched offline replay after migration to the Python initializer.",
+    "随 classes@1 一起测试。改用 Python 函数准备初始数据后，脚本在 Android 上重新测试了 6 种情况。离线重新判分的结果全部一致。"
+  ],
+  "dependencies": []
+}

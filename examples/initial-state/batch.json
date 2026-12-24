@@ -1,0 +1,81 @@
+{
+  "tasks": [
+    {
+      "id": "c05",
+      "task": "Turn only the events on the Classes calendar into separate, individually checkable tasks in Notes. Use each event title as the task text. Leave the tasks unchecked and preserve existing data.",
+      "selection": {
+        "schema": 1,
+        "apps": [
+          "mobilegym-plusplus/calendar",
+          "mobilegym-plusplus/notes"
+        ]
+      },
+      "judge": "classes.py",
+      "initializer": "classes-initializer.py",
+      "changes": [
+        {
+          "level": "L1",
+          "app": "mobilegym-plusplus/calendar",
+          "size": "small",
+          "problem": "The example needs both class events and a work event on one day.",
+          "scope": "Replace the calendar event list with two classes and one work meeting. Select that day.",
+          "impact": "Calendar navigation stays unchanged. The test data uses fixed dates and a UTC+08:00 offset.",
+          "reuse": true
+        },
+        {
+          "level": "L1",
+          "app": "mobilegym-plusplus/notes",
+          "size": "small",
+          "problem": "The example needs known unrelated records to check preservation.",
+          "scope": "Replace the note and to-do lists with two plain text notes and one unchecked to-do.",
+          "impact": "Other default notes and to-dos are absent on this test installation. No solution is prefilled.",
+          "reuse": true
+        }
+      ]
+    },
+    {
+      "id": "receipt",
+      "task": "Open the payment receipt from Demo Bank and its matching text message. Save a single note titled Receipt with the matching amount and currency, separated by one space. Leave other messages, notes and to-dos unchanged.",
+      "selection": {
+        "schema": 1,
+        "apps": [
+          "mobilegym-plusplus/notes",
+          "mobilegym-plusplus/mail",
+          "mobilegym-plusplus/sms"
+        ],
+        "focus": "mobilegym-plusplus/mail"
+      },
+      "judge": "judge.py",
+      "initializer": "initializer.py",
+      "changes": [
+        {
+          "level": "L1",
+          "app": "mobilegym-plusplus/notes",
+          "size": "small",
+          "problem": "The example needs known unrelated records to check preservation.",
+          "scope": "Replace the note and to-do lists with two plain text notes and one unchecked to-do.",
+          "impact": "Other default notes and to-dos are absent on this test installation. No solution is prefilled.",
+          "reuse": true
+        },
+        {
+          "level": "L1",
+          "app": "mobilegym-plusplus/mail",
+          "size": "small",
+          "problem": "The receipt must match a synthetic incoming bank message.",
+          "scope": "Replace the mail list with one unread Demo Bank receipt.",
+          "impact": "Other default mail is absent, so the inbox is easier to search.",
+          "reuse": true
+        },
+        {
+          "level": "L1",
+          "app": "mobilegym-plusplus/sms",
+          "size": "small",
+          "problem": "The example needs a matching bank thread and an unrelated conversation.",
+          "scope": "Prepend two unread threads to the simulated SMS provider, one message each.",
+          "impact": "Existing threads stay in place after the two new ones. No Android notification is sent.",
+          "reuse": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "task": "在支付宝账单里搜 GitHub，找到学生认证指导的退款。帮我在笔记里新建一条标题为 GitHub 的笔记，正文只写退款金额（数字，保留两位小数）。保留其他笔记，不改账单。",
+  "apps": [
+    "mobilegym/alipay",
+    "mobilegym-plusplus/notes"
+  ],
+  "focus": "mobilegym/alipay"
+}

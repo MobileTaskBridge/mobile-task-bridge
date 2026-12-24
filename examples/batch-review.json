@@ -1,0 +1,94 @@
+{
+  "tasks": [
+    {
+      "id": "mail",
+      "task": "把收件箱里 Liam 发来的那封征集社区快闪艺术展参展人的邮件标成已读，别改动其他邮件的已读状态。",
+      "selection": {
+        "apps": [
+          "digiworld/email"
+        ],
+        "restore": {
+          "digiworld/email": true
+        },
+        "observe": {
+          "digiworld/email": [
+            "rows:emails:id,subject,unread,read,folder"
+          ]
+        },
+        "locked": true
+      },
+      "judge": "mark-email-read/judge.py",
+      "needs": []
+    },
+    {
+      "id": "pickup",
+      "task": "我要去拿快递。帮我把菜鸟首页从上到下前两个待取包裹的取件码存到一条新笔记里，标题用 Pickup，正文只放两个取件码，中间空一格。不要改包裹或已有笔记。",
+      "selection": {
+        "apps": [
+          "mobilegym-plusplus/cainiao",
+          "mobilegym-plusplus/notes"
+        ],
+        "focus": "mobilegym-plusplus/cainiao",
+        "locked": true
+      },
+      "judge": "pickup-note/judge.py",
+      "needs": [
+        "quantity"
+      ]
+    },
+    {
+      "id": "brief",
+      "task": "出门前帮我建一条名为「Today」的速查笔记。正文依次写菜鸟第一件待取包裹的取件码、在支付宝账单里搜 GitHub 查到的学生认证指导退款金额（两位小数），再打开 Liam 的征稿邮件，写下主题里 at the 后面的场地名。三项用空格隔开，保留原有数据。",
+      "selection": {
+        "apps": [
+          "mobilegym-plusplus/cainiao",
+          "mobilegym-plusplus/alipay",
+          "mobilegym-plusplus/mail",
+          "mobilegym-plusplus/notes"
+        ],
+        "focus": "mobilegym-plusplus/cainiao",
+        "locked": true
+      },
+      "judge": "day-brief/judge.py",
+      "needs": [
+        "missing-mail"
+      ]
+    },
+    {
+      "id": "calendar",
+      "task": "今天我想准备社区快闪艺术展的投稿。帮我把 Liam 发来的征稿邮件标为已读，在今天的日历里加一条名为「Prepare portfolio」的全天日程，备注只写邮件主题里的展览场地名。别改动其他邮件的已读状态和原有日程。",
+      "selection": {
+        "apps": [
+          "mobilegym-plusplus/mail",
+          "mobilegym-plusplus/calendar"
+        ],
+        "focus": "mobilegym-plusplus/mail",
+        "locked": true
+      },
+      "judge": "venue-calendar/judge.py",
+      "needs": [
+        "missing-mail"
+      ]
+    }
+  ],
+  "gaps": {
+    "missing-mail": {
+      "app": "mobilegym-plusplus/mail",
+      "reason": "指定版本的 45 封预置邮件中没有 Liam 的征稿信。",
+      "recommendation": "若允许解除邮箱版本限制，两题均可保留原文，改用已验证的 DigiWorld 邮箱。重新检查初态与跨应用判分。",
+      "switch_to": {
+        "app": "digiworld/email",
+        "restore": true,
+        "observe": [
+          "rows:emails:id,subject,unread,read,folder"
+        ]
+      }
+    },
+    "quantity": {
+      "app": "mobilegym-plusplus/cainiao",
+      "reason": "本次限定 MobileGym++ 的原始初态，只有一个待取包裹。",
+      "recommendation": "优先保留两件并申请改用 ScaleWoB 菜鸟。如果必须维持原应用和初态，可单独确认以下单件变体。",
+      "replacement": "我要去拿快递。帮我把菜鸟首页第一个待取包裹的取件码存到一条新笔记里，标题用 Pickup，正文只放取件码。不要改包裹或已有笔记。"
+    }
+  }
+}

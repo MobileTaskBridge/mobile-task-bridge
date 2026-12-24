@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "checkout-preview",
+  "version": "1",
+  "author": "Mobile Task Bridge contributors",
+  "license": "MIT (project code only) · see NOTICE.md for upstream terms",
+  "level": "L3",
+  "apps": [
+    "mobilegym-plusplus/jingdong"
+  ],
+  "title": [
+    "JD checkout evidence",
+    "京东结算记录"
+  ],
+  "summary": [
+    "Record the checkout preview, coupon and amount due before an order is placed.",
+    "记录提交订单前看到的商品、优惠券和应付金额。"
+  ],
+  "validation": [
+    "Tested as part of prices@1. All 11 Android checkpoints matched offline replay. Separate offline edits tested missing and inconsistent evidence.",
+    "随 prices@1 一起测试。11 次离线复判的结果都与 Android 上的判定一致。我们还删改了部分记录，测试评估器能否识别缺失或相互矛盾的信息。"
+  ],
+  "dependencies": [],
+  "registration": "mobilegym-plusplus/jingdong/checkout-preview"
+}

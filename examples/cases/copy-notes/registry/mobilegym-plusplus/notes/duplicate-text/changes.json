@@ -1,0 +1,16 @@
+[
+  {
+    "path": "system/Notes/components/CopyNotes.tsx",
+    "create": "import React from 'react';\nimport type { Note } from '../types';\nimport { useNotesStore } from '../state';\n\ntype Props = { notes: Note[]; english: boolean; done: () => void };\n\n// Keep creation in the built-in action so it assigns fresh IDs and timestamps.\nexport function CopyNotes({ notes, english, done }: Props) {\n  const available = notes.length > 0 && notes.every(n =>\n    !(n.locked || n.isPrivate || n.trashedAt != null || n.hasVoice || n.hasImage || n.hasChecklist)\n  );\n  const duplicate = () => {\n    if (!available) return;\n    for (const { title, content, folderId } of notes) {\n      useNotesStore.getState().addNote({ title: title + ' (copy)', content, folderId });\n    }\n    done();\n  };\n\n  return <button type=\"button\" disabled={!available} onClick={duplicate}\n    className=\"flex-1 h-full text-[12px] font-medium disabled:opacity-35 active:opacity-70\"\n    style={{ color: '#13615c' }}>\n    {english ? 'Duplicate' : '创建副本'}\n  </button>;\n}\n"
+  },
+  {
+    "path": "system/Notes/pages/NotesListPage.tsx",
+    "before": "import React,",
+    "after": "import { CopyNotes } from '../components/CopyNotes';\nimport React,"
+  },
+  {
+    "path": "system/Notes/pages/NotesListPage.tsx",
+    "before": "<button\n              disabled={!selectedCount}\n              onClick={handleBatchStick}",
+    "after": "<CopyNotes notes={selectedNotes} english={s.action_delete === \"Delete\"} done={cancelSelection} />\n            <button\n              disabled={!selectedCount}\n              onClick={handleBatchStick}"
+  }
+]

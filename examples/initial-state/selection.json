@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "task": "Open the payment receipt from Demo Bank and its matching text message. Save a single note titled Receipt with the matching amount and currency, separated by one space. Leave other messages, notes and to-dos unchanged.",
+  "apps": [
+    "mobilegym-plusplus/notes",
+    "mobilegym-plusplus/mail",
+    "mobilegym-plusplus/sms"
+  ],
+  "focus": "mobilegym-plusplus/mail"
+}

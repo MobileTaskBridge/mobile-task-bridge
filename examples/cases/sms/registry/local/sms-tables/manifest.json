@@ -1,0 +1,8 @@
+{
+  "level": "L4",
+  "project": "site",
+  "revision": "1",
+  "summary": "行信 · 离线模拟短信收件、条件触发、字段映射与表格追加",
+  "capabilities": ["SMS", "短信自动化", "表格", "字段去重", "模拟来信"],
+  "web": {"label": "行信", "files": ["index.html", "app.js", "style.css"]}
+}

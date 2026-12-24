@@ -1,0 +1,10 @@
+{
+  "receipt": {
+    "setup.py": "f51604455192eb6e8116ba2de29d37563d87abc6e164a9ea9966030535685bde",
+    "evaluator.py": "9f8611010670802bd1192b2bbf8804182c45c4a04726bd702c876c9643d3ee5a"
+  },
+  "c05": {
+    "setup.py": "b11b024d6b2634dbdbe836ec652dec758326601cded1029a37242cddfa9f001a",
+    "evaluator.py": "d4409fc875b90b284f3593ab2132c502169b0186c3d3b405f9a3e43f2a8f3fb7"
+  }
+}

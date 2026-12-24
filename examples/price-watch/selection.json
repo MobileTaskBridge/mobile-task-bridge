@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "task": "我想等降价再买。查一下 Amazon 上黑色 Sony WH-1000XM5 的标价，在笔记里新建一条「Sony WH-1000XM5」，正文只写当前美元价格，保留两位小数，空一格再写 USD。别动购物车和原有笔记。",
+  "apps": [
+    "appsim/amazon",
+    "mobilegym-plusplus/notes"
+  ],
+  "focus": "appsim/amazon",
+  "observe": {
+    "appsim/amazon": [
+      "files/cart_data.json"
+    ]
+  }
+}

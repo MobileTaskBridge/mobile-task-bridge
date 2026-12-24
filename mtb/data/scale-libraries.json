@@ -1,0 +1,151 @@
+{
+  "bold/Phosphor-Bold.woff2": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/bold/Phosphor-Bold.woff2",
+    "sha256": "2153b52cea9e06fc0cc8496048be485b381a0f8bf130adea5a9756fc8f100b87",
+    "size": 150052,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/bold/Phosphor-Bold.woff2"
+  },
+  "bold/style.css": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/bold/style.css",
+    "sha256": "c8a32df67f8bd57f70c6371e15ec232df25ddeba3eb9060d7aaa68101a6ce240",
+    "size": 85821,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/bold/style.css"
+  },
+  "cdn/animate.min.css": {
+    "sha256": "5fbaeb9f8e25d7e0143bae61d4b1802c16ce7390b96ceb2d498b0d96ff4c853f",
+    "size": 71750,
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  },
+  "cdn/fontawesome.min.css": {
+    "sha256": "1edb1725a9ea8ca4dcf2f5508cee183218aa1685e47c1b23056717f754f58ebf",
+    "size": 102025,
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  },
+  "cdn/tailwind.js": {
+    "sha256": "176e894661aa9cdc9a5cba6c720044cbbf7b8bd80d1c9a142a7c24b1b6c50d15",
+    "size": 407279,
+    "url": "https://cdn.tailwindcss.com/3.4.17"
+  },
+  "cdn/webfonts/fa-brands-400.woff2": {
+    "sha256": "748332090c4b8e20f95d0ff59f0be20fa9c889359d3b36d4b886d73376054207",
+    "size": 108020,
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-brands-400.woff2"
+  },
+  "cdn/webfonts/fa-regular-400.woff2": {
+    "sha256": "8e7e5ea1b15f62ab14dbd41768e8fbcd21cc859a4ea5da812457ee714299fb35",
+    "size": 24948,
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-regular-400.woff2"
+  },
+  "cdn/webfonts/fa-solid-900.woff2": {
+    "sha256": "7152a6933ee3d690ec2af3d09da9d701723d16aa3410a6d80f28ff8866f3b880",
+    "size": 150124,
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-solid-900.woff2"
+  },
+  "cdn/webfonts/fa-v4compatibility.woff2": {
+    "sha256": "694a17c3d9d6c05f8aac63c544615552a4b220e9a4de863d87341a6bcfc1bc8d",
+    "size": 4564,
+    "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-v4compatibility.woff2"
+  },
+  "duotone/Phosphor-Duotone.woff2": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/duotone/Phosphor-Duotone.woff2",
+    "sha256": "93d163cd4b1f07736d34bfef80803646ab0322efa947a98e3973a1450e3d20cc",
+    "size": 164420,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/Phosphor-Duotone.woff2"
+  },
+  "duotone/style.css": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/duotone/style.css",
+    "sha256": "fc6d37f7f0f7ffdcdf714c54181fdd27911969e4737d3151b972d4b806e5ae5d",
+    "size": 231484,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css"
+  },
+  "fill/Phosphor-Fill.woff2": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/fill/Phosphor-Fill.woff2",
+    "sha256": "660bd6045c0e0d9756cddb8ba2ece3aad855df7d4a170ef23f7b1c0bf511c430",
+    "size": 131744,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/Phosphor-Fill.woff2"
+  },
+  "fill/style.css": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/fill/style.css",
+    "sha256": "555980683a582c1910a954648b4ae38f58d76e797f02bfdc2c5e817901e6d4fc",
+    "size": 85821,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css"
+  },
+  "icons-outline.woff2": {
+    "fallback": "https://unpkg.com/@fontsource/material-icons-outlined@5.2.5/files/material-icons-outlined-latin-400-normal.woff2",
+    "sha256": "35dca8a7145a17c8d1306f25a3ca091578e15396f0b22d61eb8e73262ac75577",
+    "size": 155276,
+    "url": "https://cdn.jsdelivr.net/npm/@fontsource/material-icons-outlined@5.2.5/files/material-icons-outlined-latin-400-normal.woff2"
+  },
+  "icons-round.woff2": {
+    "fallback": "https://unpkg.com/@fontsource/material-icons-round@5.2.5/files/material-icons-round-latin-400-normal.woff2",
+    "sha256": "c948f1263341699b3c1e9c55d8d0f3e446669d0f2b9d55494c6169222c0243a6",
+    "size": 173620,
+    "url": "https://cdn.jsdelivr.net/npm/@fontsource/material-icons-round@5.2.5/files/material-icons-round-latin-400-normal.woff2"
+  },
+  "light/Phosphor-Light.woff2": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/light/Phosphor-Light.woff2",
+    "sha256": "9c45e81688520e967e2dd93d702eed59d25a3a97d8cc82932b1d17267a279887",
+    "size": 155232,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/light/Phosphor-Light.woff2"
+  },
+  "light/style.css": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/light/style.css",
+    "sha256": "f2e59699faaeee27da9edb86dd18f5ed3bd5113db3e4e388fdd23afcaf308865",
+    "size": 87359,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/light/style.css"
+  },
+  "lucide.js": {
+    "fallback": "https://unpkg.com/lucide@0.544.0/dist/umd/lucide.min.js",
+    "sha256": "72646e574ecc776f056949d914e5f461881e639b236910680e38b097d3561634",
+    "size": 373553,
+    "url": "https://cdn.jsdelivr.net/npm/lucide@0.544.0/dist/umd/lucide.min.js"
+  },
+  "regular/Phosphor.woff2": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/regular/Phosphor.woff2",
+    "sha256": "c2ea45ea05ff5c7df1936770c104725f2a68f43fd343f35f3da23a30b27de32a",
+    "size": 147380,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/Phosphor.woff2"
+  },
+  "regular/style.css": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/regular/style.css",
+    "sha256": "873761b8711147dc516b6102936e9ad005f3a3015349efcde1a496f0326f1051",
+    "size": 78131,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"
+  },
+  "remixicon.css": {
+    "fallback": "https://unpkg.com/remixicon@3.5.0/fonts/remixicon.css",
+    "sha256": "3319df8b9c28451700b6dc398868f64e5554b3cb164d188bf6f0cac6b6e39793",
+    "size": 123381,
+    "url": "https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+  },
+  "remixicon.woff2": {
+    "fallback": "https://unpkg.com/remixicon@3.5.0/fonts/remixicon.woff2",
+    "sha256": "b0d0b7e5101a1b8a54268b9188da520d19d74df9b35714a8ddb5987fad990591",
+    "size": 143720,
+    "url": "https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.woff2"
+  },
+  "symbols.woff2": {
+    "fallback": "https://unpkg.com/@fontsource/material-symbols-rounded@5.2.5/files/material-symbols-rounded-latin-400-normal.woff2",
+    "sha256": "545c7973f643173b8abe776d864bc2062908260ab8f775eb00f8afd4d49b1902",
+    "size": 306332,
+    "url": "https://cdn.jsdelivr.net/npm/@fontsource/material-symbols-rounded@5.2.5/files/material-symbols-rounded-latin-400-normal.woff2"
+  },
+  "tailwind4.js": {
+    "fallback": "https://unpkg.com/@tailwindcss/browser@4.1.17/dist/index.global.js",
+    "sha256": "b88f385271a662db43a77bcdd36770c5d36f6d3e5de019fa195504085ed1d032",
+    "size": 261613,
+    "url": "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.17/dist/index.global.js"
+  },
+  "thin/Phosphor-Thin.woff2": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/thin/Phosphor-Thin.woff2",
+    "sha256": "79f36354836fb87863c7d140e3333446c1d1ec9748a207a09798912d8a3c64d5",
+    "size": 153660,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/thin/Phosphor-Thin.woff2"
+  },
+  "thin/style.css": {
+    "fallback": "https://unpkg.com/@phosphor-icons/web@2.1.2/src/thin/style.css",
+    "sha256": "41e0eae512457cbef8f0106108fbfb995952c24b3e600dca38516990b441c2af",
+    "size": 85821,
+    "url": "https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/thin/style.css"
+  }
+}

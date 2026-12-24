@@ -1,0 +1,22 @@
+[
+  {
+    "path": "apps/Taobao/pages/ItemDetailPage.tsx",
+    "before": "className=\"flex-1 h-10 rounded-l-full bg-gradient-to-r",
+    "after": "style={{ backgroundColor: '#A54A00' }} className=\"flex-1 h-10 rounded-l-full bg-gradient-to-r"
+  },
+  {
+    "path": "apps/Taobao/pages/ItemDetailPage.tsx",
+    "before": "className=\"flex-1 h-10 rounded-r-full bg-gradient-to-r",
+    "after": "style={{ backgroundColor: '#C12C00' }} className=\"flex-1 h-10 rounded-r-full bg-gradient-to-r"
+  },
+  {
+    "path": "apps/Taobao/pages/ItemDetailPage.tsx",
+    "before": "className={`w-full h-11 rounded-full text-white",
+    "after": "style={{ backgroundColor: skuMode === 'cart' ? '#A54A00' : '#C12C00' }} className={`w-full h-11 rounded-full text-white"
+  },
+  {
+    "path": "apps/Taobao/pages/OrderConfirmPage.tsx",
+    "before": "className=\"rounded-full bg-gradient-to-r",
+    "after": "style={{ backgroundColor: '#C12C00' }} className=\"rounded-full bg-gradient-to-r"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "level": "L2",
+  "base": "1f0e97c424b3f9ea415fd40a",
+  "summary": "Add a fallback background color for white text on item, SKU and payment buttons",
+  "capabilities": [
+    "购物按钮对比度",
+    "checkout button contrast"
+  ]
+}

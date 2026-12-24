@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Mobile Task Bridge, cite the software version below and the upstream projects used in your experiment."
+type: software
+repository-code: "https://github.com/MobileTaskBridge/mobile-task-bridge"
+url: "https://mobiletaskbridge.github.io/mobile-task-bridge/"
+title: "Mobile Task Bridge"
+authors:
+  - name: "Mobile Task Bridge contributors"
+version: "0.1.0"
+license: MIT
+abstract: "A toolkit for building Android GUI agent tasks with mock apps from multiple projects. It exports an environment setup script and an evaluator."
+keywords:
+  - Android
+  - GUI agents
+  - task generation
+  - evaluation

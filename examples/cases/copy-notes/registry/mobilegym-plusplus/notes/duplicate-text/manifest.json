@@ -1,0 +1,9 @@
+{
+  "level": "L3",
+  "base": "1d8d9ca855fc73ed1fb37d58",
+  "summary": "Duplicate selected plain text notes in their folders",
+  "capabilities": [
+    "duplicate notes",
+    "创建副本"
+  ]
+}

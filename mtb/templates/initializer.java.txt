@@ -1,0 +1,17 @@
+            // Consume an app-private file only on the setup host's explicit initialization request.
+            if (request.getBooleanExtra("mtb_seed", false)) {
+                File input = new File(getFilesDir(), "mtb-seed.b64");
+                try (BufferedReader r = new BufferedReader(new FileReader(input))) {
+                    String bytes = r.readLine();
+                    if (bytes == null || bytes.length() > 262144 ||
+                        !bytes.matches("[A-Za-z0-9+/=]+") || !input.delete()) return;
+                    script = "(() => {const data=JSON.parse(atob('" + bytes + "'));"
+                        + "if (window.__SIM__) {const os=window.__SIM__.getState().os;"
+                        + "const id=os.activeAppId;"
+                        + "if (data.provider) {"
+                        + "if (!os.providers?.[id]) return false;"
+                        + "window.__SIM__.setState({os:{providers:{[id]:data.provider}}});"
+                        + "} else window.__SIM__.setState({apps:{[id]:data.app}}, {deep:false});}"
+                        + "else window.MTB.seed(data.app); return true;})()";
+                } catch (IOException e) { return; }
+            }

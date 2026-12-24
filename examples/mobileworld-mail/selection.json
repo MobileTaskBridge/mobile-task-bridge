@@ -1,0 +1,5 @@
+{
+  "schema": 1,
+  "task": "Find the code in Case Lab's “Bridge check” email. Send it back to the sender with the subject “RE: Bridge check”. Put only the code in the body and leave out attachments. This should be your most recent outgoing message.",
+  "apps": ["mobileworld/mail"]
+}

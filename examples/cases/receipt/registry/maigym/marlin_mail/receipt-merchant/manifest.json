@@ -1,0 +1,6 @@
+{
+  "level": "L2",
+  "base": "f18e1fbf3708918c5853206f",
+  "summary": "Repair the incomplete synthetic receipt by including its merchant, separate from the processor.",
+  "capabilities": ["receipt merchant", "收款商户"]
+}

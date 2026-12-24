@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "button-contrast",
+  "version": "1",
+  "author": "Mobile Task Bridge contributors",
+  "license": "MIT (project code only) · see NOTICE.md for upstream terms",
+  "level": "L2",
+  "apps": [
+    "mobilegym-plusplus/taobao"
+  ],
+  "title": [
+    "Readable Taobao buttons",
+    "淘宝按钮配色修复"
+  ],
+  "summary": [
+    "Give white button labels a contrasting background on item, variant and payment screens.",
+    "为商品、规格选择和支付页面上的白色按钮文字补上深色背景。"
+  ],
+  "validation": [
+    "Tested as part of prices@1. All 11 Android checkpoints matched offline replay. Separate offline edits tested missing and inconsistent evidence.",
+    "随 prices@1 一起测试。11 次离线复判的结果都与 Android 上的判定一致。我们还删改了部分记录，测试评估器能否识别缺失或相互矛盾的信息。"
+  ],
+  "dependencies": [],
+  "registration": "mobilegym-plusplus/taobao/button-contrast"
+}

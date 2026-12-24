@@ -1,0 +1,5 @@
+{
+  "schema": 1,
+  "task": "Add one French fries trio from McDonald's to my empty Meituan cart. Don't add anything else or place the order.",
+  "apps": ["gma/meituan"]
+}

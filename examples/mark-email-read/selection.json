@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "task": "把收件箱里 Liam 发来的那封征集社区快闪艺术展参展人的邮件标成已读，别改动其他邮件的已读状态。",
+  "apps": [
+    "digiworld/email"
+  ],
+  "restore": {
+    "digiworld/email": true
+  },
+  "observe": {
+    "digiworld/email": [
+      "rows:emails:id,subject,unread,read,folder"
+    ]
+  }
+}

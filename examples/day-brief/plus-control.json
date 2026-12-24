@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "task": "出门前帮我建一条名为「Today」的速查笔记。正文依次写菜鸟第一件待取包裹的取件码、在支付宝账单里搜 GitHub 查到的学生认证指导退款金额（两位小数），再打开 Liam 的征稿邮件，写下主题里 at the 后面的场地名。三项用空格隔开，保留原有数据。",
+  "apps": [
+    "mobilegym-plusplus/cainiao",
+    "mobilegym-plusplus/alipay",
+    "mobilegym-plusplus/mail",
+    "mobilegym-plusplus/notes"
+  ],
+  "focus": "mobilegym-plusplus/cainiao"
+}

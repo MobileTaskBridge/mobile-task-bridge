@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "task": "把 Spotify 当前暂停那首歌的歌名和歌手查出来，在网易云音乐里把同一歌手的同一首歌收藏到“我喜欢的音乐”。不要只新建一个歌单，也不要收藏翻唱版。",
+  "apps": [
+    "mobilegym-plusplus/spotify",
+    "mobilegym-plusplus/wangyiyun"
+  ],
+  "focus": "mobilegym-plusplus/spotify",
+  "fingerprints": {
+    "mobilegym-plusplus/spotify": "2d9e93c139977f4809c65f9b",
+    "mobilegym-plusplus/wangyiyun": "44ebf39656da8d9da04f1fa8"
+  },
+  "locked": true
+}

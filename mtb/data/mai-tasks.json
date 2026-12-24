@@ -1,0 +1,1906 @@
+{
+  "maigym/anvil_remit": {
+    "T01_settings": [],
+    "T02_receives": [
+      "answer"
+    ],
+    "T03_total": [
+      "answer"
+    ],
+    "T04_cheapest_now": [
+      "answer"
+    ],
+    "T05_pln_rate": [
+      "answer"
+    ],
+    "T06_wallet_cap": [
+      "events",
+      "answer"
+    ],
+    "T07_reverse": [
+      "answer"
+    ],
+    "T08_least_send": [
+      "answer"
+    ],
+    "T09_switch_person": [],
+    "T10_promo": [
+      "answer"
+    ],
+    "T11_bad_promo": [
+      "events",
+      "answer"
+    ],
+    "T12_send_lito": [],
+    "T13_auto_route": [
+      "answer"
+    ],
+    "T14_nine_hundred": [],
+    "T15_crossover": [
+      "answer"
+    ],
+    "T16_seventy_five_k": [
+      "answer"
+    ],
+    "T17_deposit": [
+      "answer"
+    ],
+    "T18_too_big": [
+      "answer"
+    ],
+    "T19_two_codes": [
+      "answer"
+    ],
+    "T20_hundred_k": [
+      "answer"
+    ]
+  },
+  "maigym/aperture_cinema": {
+    "T01_settings": [],
+    "T02_query_points": [
+      "answer"
+    ],
+    "T03_cancel": [],
+    "T04_simple_booking": [],
+    "T05_query_row": [
+      "answer"
+    ],
+    "T06_ticket_mix": [],
+    "T07_premium_row": [],
+    "T08_deluxe_screen": [],
+    "T09_snacks": [],
+    "T10_spend_points": [],
+    "T11_query_busiest": [
+      "answer"
+    ],
+    "T12_search_book": [],
+    "T13_day_filter": [],
+    "T14_query_cert": [
+      "answer"
+    ],
+    "T15_full_booking": [],
+    "T16_cancel_then_book": [],
+    "T17_adjacent_seats": [],
+    "T18_budget_four": [],
+    "T19_accessible": [],
+    "T20_repick_seats": [
+      "events"
+    ]
+  },
+  "maigym/bastion_loan": {
+    "T01_settings": [],
+    "T02_now": [
+      "answer"
+    ],
+    "T03_cheapest_target": [
+      "answer"
+    ],
+    "T04_card_clears": [
+      "answer"
+    ],
+    "T05_rules": [
+      "answer"
+    ],
+    "T06_too_little": [
+      "answer"
+    ],
+    "T07_switch_target": [
+      "answer"
+    ],
+    "T08_use_best": [],
+    "T09_take_transfer": [
+      "answer"
+    ],
+    "T10_six_hundred": [
+      "answer"
+    ],
+    "T11_interest_split": [
+      "answer"
+    ],
+    "T12_which_first": [
+      "answer"
+    ],
+    "T13_card_gone": [
+      "answer"
+    ],
+    "T14_transfer_worth": [
+      "answer"
+    ],
+    "T15_best_at_520": [
+      "answer"
+    ],
+    "T16_why_split": [
+      "answer"
+    ],
+    "T17_under_six": [
+      "answer"
+    ],
+    "T18_two_years": [
+      "answer"
+    ],
+    "T19_forty_months": [
+      "answer"
+    ],
+    "T20_cheapest_ever": [
+      "answer"
+    ]
+  },
+  "maigym/bench_workshop": {
+    "T01_settings": [],
+    "T02_fix_cost": [
+      "answer"
+    ],
+    "T03_what_short": [
+      "answer"
+    ],
+    "T04_screws": [
+      "answer"
+    ],
+    "T05_legs": [
+      "answer"
+    ],
+    "T06_no_room": [
+      "events",
+      "answer"
+    ],
+    "T07_max_bench": [
+      "answer"
+    ],
+    "T08_max_table": [
+      "answer"
+    ],
+    "T09_trade": [
+      "answer"
+    ],
+    "T10_order": [
+      "answer"
+    ],
+    "T11_pack_cliff": [
+      "answer"
+    ],
+    "T12_tree": [
+      "answer"
+    ],
+    "T13_gross": [
+      "answer"
+    ],
+    "T14_part_order": [],
+    "T15_where_screws": [
+      "answer"
+    ],
+    "T16_eight_benches": [
+      "answer"
+    ],
+    "T17_budget_forty": [
+      "answer"
+    ],
+    "T18_ten_benches": [
+      "answer"
+    ],
+    "T19_frontier": [
+      "answer"
+    ],
+    "T20_hundred": [
+      "answer"
+    ]
+  },
+  "maigym/cinder_vault": {
+    "T01_settings": [],
+    "T02_query_score": [
+      "answer"
+    ],
+    "T03_2fa": [],
+    "T04_query_reused": [
+      "answer"
+    ],
+    "T05_fix_one": [],
+    "T06_typed": [],
+    "T07_query_weak": [
+      "answer"
+    ],
+    "T08_generate": [
+      "events"
+    ],
+    "T09_gen_options": [
+      "events"
+    ],
+    "T10_forget": [],
+    "T11_bank": [
+      "answer"
+    ],
+    "T12_two_fixes": [],
+    "T13_flagship": [],
+    "T14_search": [
+      "events"
+    ],
+    "T15_category": [
+      "events"
+    ],
+    "T16_over_fifty": [],
+    "T17_reveal": [
+      "events",
+      "answer"
+    ],
+    "T18_2fa_all": [],
+    "T19_query_stale": [
+      "answer"
+    ],
+    "T20_no_reuse": []
+  },
+  "maigym/cirrus_weather": {
+    "T01_settings": [],
+    "T02_today": [
+      "answer"
+    ],
+    "T03_tomorrow": [
+      "answer"
+    ],
+    "T04_hour": [
+      "answer"
+    ],
+    "T05_aqi": [
+      "answer"
+    ],
+    "T06_bad_window": [
+      "events",
+      "answer"
+    ],
+    "T07_commute": [
+      "answer"
+    ],
+    "T08_evening": [
+      "answer"
+    ],
+    "T09_fahrenheit": [
+      "answer"
+    ],
+    "T10_inches": [
+      "answer"
+    ],
+    "T11_wind": [
+      "answer"
+    ],
+    "T12_saturday": [
+      "answer"
+    ],
+    "T13_day_fold": [
+      "answer"
+    ],
+    "T14_nudge": [
+      "answer"
+    ],
+    "T15_prob_vs_amount": [
+      "answer"
+    ],
+    "T16_feels": [
+      "answer"
+    ],
+    "T17_worst_hour": [
+      "answer"
+    ],
+    "T18_dry_window": [],
+    "T19_all_units": [
+      "answer"
+    ],
+    "T20_whole_day": [
+      "answer"
+    ]
+  },
+  "maigym/compass_maps": {
+    "T01_settings": [],
+    "T02_eta": [
+      "answer"
+    ],
+    "T03_fastest_now": [
+      "answer"
+    ],
+    "T04_town": [
+      "answer"
+    ],
+    "T05_multiplier": [
+      "answer"
+    ],
+    "T06_tolls": [
+      "answer"
+    ],
+    "T07_pick_fastest": [],
+    "T08_eleven": [
+      "answer"
+    ],
+    "T09_flip": [
+      "answer"
+    ],
+    "T10_transit": [
+      "answer"
+    ],
+    "T11_leave_by": [],
+    "T12_bike": [
+      "answer"
+    ],
+    "T13_park": [
+      "answer"
+    ],
+    "T14_cheapest_drive": [
+      "answer"
+    ],
+    "T15_half_eight": [
+      "answer"
+    ],
+    "T16_cheapest_ontime": [
+      "answer"
+    ],
+    "T17_bus_wait": [
+      "answer"
+    ],
+    "T18_no_tolls_ontime": [],
+    "T19_worst_hour": [
+      "answer"
+    ],
+    "T20_full_plan": [
+      "answer"
+    ]
+  },
+  "maigym/covey_contacts": {
+    "T01_settings": [],
+    "T02_count": [
+      "answer"
+    ],
+    "T03_strong": [
+      "answer"
+    ],
+    "T04_norm": [
+      "answer"
+    ],
+    "T05_blocked": [
+      "answer"
+    ],
+    "T06_must_pick": [
+      "events",
+      "answer"
+    ],
+    "T07_merge_priya": [],
+    "T08_merge_yuki": [
+      "answer"
+    ],
+    "T09_dismiss_sam": [],
+    "T10_merge_daniel": [],
+    "T11_merge_long": [
+      "answer"
+    ],
+    "T12_groups": [
+      "answer"
+    ],
+    "T13_favourite": [],
+    "T14_filter": [
+      "answer"
+    ],
+    "T15_merge_all_real": [
+      "answer"
+    ],
+    "T16_why_not_sam": [
+      "answer"
+    ],
+    "T17_zero_prefix": [
+      "answer"
+    ],
+    "T19_clean_inbox": [
+      "answer"
+    ],
+    "T20_after_merge_groups": [
+      "answer"
+    ]
+  },
+  "maigym/daniel_phone": {
+    "T01_free": [
+      "answer"
+    ],
+    "T02_largest": [],
+    "T03_empty": [],
+    "T04_owner": [
+      "answer"
+    ],
+    "T05_bak_one": [],
+    "T06_offload_maps": [],
+    "T07_offload_vs_delete": [
+      "answer"
+    ],
+    "T08_no_backup": [
+      "answer"
+    ],
+    "T09_originals": [
+      "answer"
+    ],
+    "T10_move_books": [],
+    "T11_dock": [],
+    "T12_after_trash": [
+      "answer"
+    ],
+    "T13_bak_count": [
+      "answer"
+    ],
+    "T14_bak_do": [],
+    "T15_pools": [
+      "answer"
+    ],
+    "T16_cannot": [
+      "answer"
+    ],
+    "T17_fewest": [],
+    "T18_install": [],
+    "T19_smallest_delete": [],
+    "T20_both": [
+      "answer"
+    ]
+  },
+  "maigym/foxglove_reader": {
+    "T01_look": [],
+    "T02_query_pages": [
+      "answer"
+    ],
+    "T03_turn": [],
+    "T04_bigger": [
+      "answer"
+    ],
+    "T05_chapter_bookmark": [],
+    "T06_anchor": [
+      "answer"
+    ],
+    "T07_highlight": [],
+    "T08_search": [
+      "events"
+    ],
+    "T09_halfway": [],
+    "T10_other_book": [],
+    "T11_query_cpp": [
+      "answer"
+    ],
+    "T12_delete_mark": [],
+    "T13_flagship": [
+      "answer"
+    ],
+    "T14_night": [],
+    "T15_query_chapter": [
+      "answer"
+    ],
+    "T16_three_quarters": [],
+    "T17_taps": [],
+    "T18_query_other": [
+      "answer"
+    ],
+    "T19_three_marks": [],
+    "T20_search_highlight": []
+  },
+  "maigym/gavel_auction": {
+    "T01_settings": [],
+    "T02_query_min": [
+      "answer"
+    ],
+    "T03_watch": [],
+    "T04_outbid": [],
+    "T05_lead_prints": [],
+    "T06_query_pay": [
+      "answer"
+    ],
+    "T07_lead_books": [],
+    "T08_reserve_trap": [
+      "answer"
+    ],
+    "T09_watch_three": [],
+    "T10_query_reserve": [
+      "answer"
+    ],
+    "T11_sort": [],
+    "T12_flagship": [],
+    "T13_category": [
+      "events"
+    ],
+    "T14_query_step": [
+      "answer"
+    ],
+    "T15_raise": [
+      "events"
+    ],
+    "T16_three_leads": [],
+    "T17_no_confirm": [],
+    "T18_query_ladder": [
+      "answer"
+    ],
+    "T19_watch_and_bid": [],
+    "T20_unwatch": []
+  },
+  "maigym/grid_puzzle": {
+    "T01_settings": [],
+    "T02_count": [
+      "answer"
+    ],
+    "T03_clues": [
+      "answer"
+    ],
+    "T04_cell_cands": [
+      "answer"
+    ],
+    "T05_row_missing": [
+      "answer"
+    ],
+    "T06_clue_locked": [
+      "events",
+      "answer"
+    ],
+    "T07_find_wrong": [],
+    "T08_fix_it": [],
+    "T09_hint": [],
+    "T10_notes": [],
+    "T11_check": [
+      "events",
+      "answer"
+    ],
+    "T12_singles_count": [
+      "answer"
+    ],
+    "T13_reset": [],
+    "T14_hidden_row": [],
+    "T15_three_singles": [],
+    "T16_hidden_single": [
+      "answer"
+    ],
+    "T17_row_one": [],
+    "T18_first_box": [],
+    "T19_solve": [],
+    "T20_solve_and_report": [
+      "answer"
+    ]
+  },
+  "maigym/harbour_files": {
+    "T01_settings": [],
+    "T02_free": [
+      "answer"
+    ],
+    "T03_biggest": [
+      "answer"
+    ],
+    "T04_video": [
+      "answer"
+    ],
+    "T05_dupes": [
+      "answer"
+    ],
+    "T06_locked": [
+      "events",
+      "answer"
+    ],
+    "T07_move_whatsapp": [
+      "answer"
+    ],
+    "T08_move_inside": [
+      "answer"
+    ],
+    "T09_copy": [
+      "answer"
+    ],
+    "T10_dedupe": [
+      "answer"
+    ],
+    "T11_delete": [
+      "answer"
+    ],
+    "T12_navigate": [
+      "answer"
+    ],
+    "T13_two_folders": [
+      "answer"
+    ],
+    "T14_total": [
+      "answer"
+    ],
+    "T15_exact_eight": [
+      "answer"
+    ],
+    "T16_one_move": [
+      "answer"
+    ],
+    "T17_no_photos": [
+      "answer"
+    ],
+    "T18_copy_wrong": [
+      "answer"
+    ],
+    "T19_everything": [
+      "answer"
+    ],
+    "T20_clean_and_move": [
+      "answer"
+    ]
+  },
+  "maigym/hearth_home": {
+    "T01_porch_light": [],
+    "T02_units_and_alerts": [],
+    "T03_alarm_and_hall": [],
+    "T04_movie_then_dim": [],
+    "T05_thermostat": [],
+    "T06_automations": [],
+    "T07_query_top_room": [
+      "answer"
+    ],
+    "T08_query_power": [
+      "answer"
+    ],
+    "T09_find_kettle": [
+      "init"
+    ],
+    "T10_add_device": [],
+    "T11_query_activity": [
+      "answer"
+    ],
+    "T12_study_all_off": [],
+    "T13_blinds": [],
+    "T14_bedside_lamp": [],
+    "T15_night_routine": [
+      "init"
+    ],
+    "T16_power_budget": [],
+    "T17_bedtime_time": [],
+    "T18_away_scene": [],
+    "T19_lights_but_hall": [],
+    "T20_secure_the_house": [
+      "init"
+    ]
+  },
+  "maigym/ironwood_gym": {
+    "T01_settings": [],
+    "T02_query_pb": [
+      "answer"
+    ],
+    "T03_add_exercise": [],
+    "T04_first_set": [],
+    "T05_new_pb": [],
+    "T06_units": [
+      "answer"
+    ],
+    "T07_plates": [
+      "answer"
+    ],
+    "T08_rest": [],
+    "T09_undo": [],
+    "T10_move_on": [],
+    "T11_remove": [],
+    "T12_target_sets": [],
+    "T13_query_volume": [
+      "answer"
+    ],
+    "T14_search_add": [],
+    "T15_flagship": [],
+    "T16_discard": [
+      "events"
+    ],
+    "T17_target": [
+      "answer"
+    ],
+    "T18_filter": [
+      "events"
+    ],
+    "T19_any_pb": [],
+    "T20_pull_day": [
+      "answer"
+    ]
+  },
+  "maigym/kestrel_bank": {
+    "T01_freeze": [],
+    "T02_query_payday": [
+      "answer"
+    ],
+    "T03_settings": [],
+    "T04_query_groceries": [
+      "answer"
+    ],
+    "T05_query_refund": [
+      "answer"
+    ],
+    "T06_recategorise": [],
+    "T07_pause_gym": [],
+    "T08_pot_out": [],
+    "T09_new_pot": [],
+    "T10_contactless": [],
+    "T11_query_lowest": [
+      "answer"
+    ],
+    "T12_cancel_stream": [],
+    "T13_move_day": [],
+    "T14_query_count": [
+      "answer"
+    ],
+    "T15_flagship": [],
+    "T16_card_controls": [],
+    "T17_note": [],
+    "T18_lost_card": [],
+    "T19_pot_and_fix": [],
+    "T20_two_moves": [
+      "answer"
+    ]
+  },
+  "maigym/kitbag_pack": {
+    "T01_settings": [],
+    "T02_fee_now": [
+      "answer"
+    ],
+    "T03_over_by": [
+      "answer"
+    ],
+    "T04_band": [
+      "answer"
+    ],
+    "T05_wrong_bag": [
+      "answer"
+    ],
+    "T06_refused": [
+      "answer"
+    ],
+    "T07_fix_rules_only": [
+      "answer"
+    ],
+    "T08_hold_under": [],
+    "T09_zero_total": [],
+    "T10_lightest_move": [
+      "answer"
+    ],
+    "T11_priority_no": [
+      "answer"
+    ],
+    "T12_second_bag_no": [
+      "answer"
+    ],
+    "T13_battery_rule": [],
+    "T14_rules_only_pack": [],
+    "T15_leave_behind": [
+      "answer"
+    ],
+    "T16_cabin_headroom": [
+      "answer"
+    ],
+    "T17_both_extras": [
+      "answer"
+    ],
+    "T18_hold_window": [],
+    "T19_priority_yes": [
+      "answer"
+    ],
+    "T20_spare_room": [
+      "answer"
+    ]
+  },
+  "maigym/larkline_transit": {
+    "T01_settings": [],
+    "T02_query_suspension": [
+      "answer"
+    ],
+    "T03_favourite": [],
+    "T04_plan_direct": [],
+    "T05_query_next": [
+      "answer"
+    ],
+    "T06_time_stepper": [],
+    "T07_arrive_by": [],
+    "T08_step_free": [],
+    "T09_save": [],
+    "T10_delete_saved": [],
+    "T11_buy_single": [],
+    "T12_buy_peak_day": [],
+    "T13_activate": [],
+    "T14_query_fare": [
+      "answer"
+    ],
+    "T15_flagship": [],
+    "T16_query_platform": [
+      "answer"
+    ],
+    "T17_swap": [
+      "events"
+    ],
+    "T18_station_page": [],
+    "T19_any_day_ticket": [],
+    "T20_saved_to_board": [
+      "answer"
+    ]
+  },
+  "maigym/larkspur_fest": {
+    "T01_settings": [],
+    "T02_query_count": [
+      "answer"
+    ],
+    "T03_add_headliner": [],
+    "T04_clash": [
+      "answer"
+    ],
+    "T05_fix": [
+      "events"
+    ],
+    "T06_query_walk": [
+      "answer"
+    ],
+    "T07_remove": [],
+    "T08_query_overlap": [
+      "answer"
+    ],
+    "T09_clear_day": [],
+    "T10_flagship": [],
+    "T11_stage_filter": [
+      "events"
+    ],
+    "T12_query_tight": [
+      "answer"
+    ],
+    "T13_auto_drop": [],
+    "T14_query_minutes": [
+      "answer"
+    ],
+    "T15_fix_keeping": [
+      "events"
+    ],
+    "T16_search": [
+      "events"
+    ],
+    "T17_genre": [
+      "events",
+      "answer"
+    ],
+    "T18_three_clean": [],
+    "T19_day_switch": [],
+    "T20_swap_days": []
+  },
+  "maigym/levain_bake": {
+    "T01_settings": [],
+    "T02_start": [
+      "answer"
+    ],
+    "T03_nights": [
+      "answer"
+    ],
+    "T04_mix_time": [
+      "answer"
+    ],
+    "T05_total": [
+      "answer"
+    ],
+    "T06_too_soon": [
+      "answer"
+    ],
+    "T07_warm": [
+      "answer"
+    ],
+    "T08_ripe": [
+      "answer"
+    ],
+    "T09_cold_bulk": [
+      "answer"
+    ],
+    "T10_later": [
+      "answer"
+    ],
+    "T11_preheat": [
+      "answer"
+    ],
+    "T12_hands": [
+      "answer"
+    ],
+    "T13_three_levers": [
+      "answer"
+    ],
+    "T14_temp_table": [
+      "answer"
+    ],
+    "T15_clean_ten": [],
+    "T16_coldest": [
+      "answer"
+    ],
+    "T17_earliest": [],
+    "T18_eight": [
+      "answer"
+    ],
+    "T19_must_feed": [],
+    "T20_all_three": []
+  },
+  "maigym/lumen_camera": {
+    "T01_settings": [],
+    "T02_off": [
+      "answer"
+    ],
+    "T03_settings_now": [
+      "answer"
+    ],
+    "T04_thresholds": [
+      "answer"
+    ],
+    "T05_shots": [
+      "answer"
+    ],
+    "T06_locked_dial": [
+      "events",
+      "answer"
+    ],
+    "T07_expose": [],
+    "T08_iso_cost": [
+      "answer"
+    ],
+    "T09_shutter_cost": [
+      "answer"
+    ],
+    "T10_ap_mode": [
+      "answer"
+    ],
+    "T11_auto": [
+      "answer"
+    ],
+    "T12_raw": [
+      "answer"
+    ],
+    "T13_park": [
+      "answer"
+    ],
+    "T14_night_market": [
+      "answer"
+    ],
+    "T15_only_clean": [
+      "answer"
+    ],
+    "T16_why_unique": [
+      "answer"
+    ],
+    "T17_ap_priority_fix": [
+      "answer"
+    ],
+    "T18_raw_burst": [
+      "answer"
+    ],
+    "T19_good_frame": [
+      "answer"
+    ],
+    "T20_park_fix": [
+      "answer"
+    ]
+  },
+  "maigym/marlin_mail": {
+    "T01_star_contract": [],
+    "T02_settings": [],
+    "T03_report_spam": [],
+    "T04_archive_newsletters": [],
+    "T05_mark_all_read": [],
+    "T06_query_attachments": [
+      "answer"
+    ],
+    "T07_query_sender": [
+      "answer"
+    ],
+    "T08_compose": [],
+    "T09_reply": [],
+    "T10_add_label": [],
+    "T11_snooze": [],
+    "T12_undo_archive": [
+      "events"
+    ],
+    "T13_new_label": [],
+    "T14_empty_trash": [],
+    "T15_triage_flagship": [],
+    "T16_unread_filter": [
+      "answer"
+    ],
+    "T17_move_keep_star": [],
+    "T18_query_top_label": [
+      "answer"
+    ],
+    "T19_star_then_archive": [],
+    "T20_inbox_budget": []
+  },
+  "maigym/meter_energy": {
+    "T01_settings": [],
+    "T02_last": [
+      "answer"
+    ],
+    "T03_ytd": [
+      "answer"
+    ],
+    "T04_peak_month": [
+      "answer"
+    ],
+    "T05_tariff": [
+      "answer"
+    ],
+    "T06_too_low": [
+      "events",
+      "answer"
+    ],
+    "T07_read_all": [
+      "answer"
+    ],
+    "T08_tier_split": [
+      "answer"
+    ],
+    "T09_water": [
+      "answer"
+    ],
+    "T10_balance": [
+      "answer"
+    ],
+    "T11_tou_on": [
+      "answer"
+    ],
+    "T12_gas_cliff": [
+      "answer"
+    ],
+    "T13_typo": [
+      "answer"
+    ],
+    "T14_absurd": [
+      "events",
+      "answer"
+    ],
+    "T15_tou_decision": [
+      "answer"
+    ],
+    "T16_no_cross": [
+      "answer"
+    ],
+    "T17_max_first_tier": [
+      "answer"
+    ],
+    "T18_budget": [
+      "answer"
+    ],
+    "T19_water_tier": [
+      "answer"
+    ],
+    "T20_forced_tou": [
+      "answer"
+    ]
+  },
+  "maigym/nightjar_clock": {
+    "T01_settings": [],
+    "T02_next": [
+      "answer"
+    ],
+    "T03_sleep": [
+      "answer"
+    ],
+    "T04_why_not": [
+      "answer"
+    ],
+    "T05_count": [
+      "answer"
+    ],
+    "T06_skip_off": [
+      "events",
+      "answer"
+    ],
+    "T07_unskip": [
+      "answer"
+    ],
+    "T08_off_work": [
+      "answer"
+    ],
+    "T09_weekend": [],
+    "T10_london": [
+      "answer"
+    ],
+    "T11_delhi": [
+      "answer"
+    ],
+    "T12_timer_first": [
+      "answer"
+    ],
+    "T13_lap": [
+      "answer"
+    ],
+    "T14_add_city": [
+      "answer"
+    ],
+    "T15_bed_goal": [
+      "answer"
+    ],
+    "T16_seven_hours": [],
+    "T17_ny_meeting": [
+      "answer"
+    ],
+    "T18_la_window": [
+      "answer"
+    ],
+    "T19_oven": [
+      "answer"
+    ],
+    "T20_early_flight": [
+      "answer"
+    ]
+  },
+  "maigym/pigeon_parcels": {
+    "T01_settings": [],
+    "T02_query_van": [
+      "answer"
+    ],
+    "T03_follow": [],
+    "T04_rebook": [],
+    "T05_divert_near": [],
+    "T06_safe_place": [],
+    "T07_refused": [
+      "events",
+      "answer"
+    ],
+    "T08_return": [],
+    "T09_query_window": [
+      "answer"
+    ],
+    "T10_query_expired": [
+      "events",
+      "answer"
+    ],
+    "T11_address": [],
+    "T12_query_locker": [
+      "answer"
+    ],
+    "T13_missing": [],
+    "T14_flagship": [],
+    "T15_cancel_slot": [
+      "events"
+    ],
+    "T16_defaults": [],
+    "T17_return_to_pref": [],
+    "T18_track": [
+      "events"
+    ],
+    "T19_collect_anyhow": [],
+    "T20_unfollow_two": []
+  },
+  "maigym/pipit_lessons": {
+    "T01_settings": [],
+    "T02_query_word": [
+      "answer"
+    ],
+    "T03_clear_practice": [],
+    "T04_one_then_quit": [
+      "events"
+    ],
+    "T05_three_right": [],
+    "T06_query_example": [
+      "answer"
+    ],
+    "T08_flagship": [],
+    "T09_unit_two": [],
+    "T10_word_bank": [],
+    "T12_retry": [
+      "events",
+      "init"
+    ],
+    "T13_query_count": [
+      "answer"
+    ],
+    "T14_practice_run": [],
+    "T15_two_units": [],
+    "T16_words_unit": [],
+    "T17_streak_four": [],
+    "T18_search": [
+      "events"
+    ],
+    "T19_fail_then_perfect": [
+      "events",
+      "init"
+    ],
+    "T20_hard_mode": []
+  },
+  "maigym/pitchside_league": {
+    "T01_settings": [],
+    "T02_query_leader": [
+      "answer"
+    ],
+    "T03_follow": [],
+    "T04_predict_one": [],
+    "T05_query_gap": [
+      "answer"
+    ],
+    "T06_whatif": [],
+    "T07_clear": [
+      "events"
+    ],
+    "T08_query_gd": [
+      "answer"
+    ],
+    "T09_team_page": [],
+    "T10_flagship": [],
+    "T11_query_position": [
+      "answer"
+    ],
+    "T12_predict_all": [],
+    "T13_unfollow": [],
+    "T14_two_views": [],
+    "T15_query_scorer": [
+      "answer"
+    ],
+    "T16_swing": [],
+    "T17_undo_one": [
+      "events"
+    ],
+    "T18_team_form": [
+      "events",
+      "answer"
+    ],
+    "T19_top_two": [],
+    "T20_follow_leader": []
+  },
+  "maigym/quill_messages": {
+    "T01_settings": [],
+    "T02_plan": [
+      "answer"
+    ],
+    "T03_unread": [
+      "answer"
+    ],
+    "T04_draft": [
+      "answer"
+    ],
+    "T05_blocked": [
+      "answer"
+    ],
+    "T06_blocked_send": [
+      "events",
+      "answer"
+    ],
+    "T07_one_char": [
+      "answer"
+    ],
+    "T08_undo_char": [],
+    "T09_english": [
+      "answer"
+    ],
+    "T10_emoji": [
+      "answer"
+    ],
+    "T11_tidy_up": [],
+    "T12_scheduled": [
+      "answer"
+    ],
+    "T13_schedule": [],
+    "T14_block_bank": [],
+    "T15_free_thanks": [],
+    "T16_send_free": [
+      "answer"
+    ],
+    "T17_price_of_chinese": [
+      "answer"
+    ],
+    "T18_over_plan": [
+      "answer"
+    ],
+    "T19_no_cheap_chinese": [
+      "answer"
+    ],
+    "T20_short_chinese": [
+      "answer"
+    ]
+  },
+  "maigym/quorum_vote": {
+    "T01_settings": [],
+    "T02_first_prefs": [
+      "answer"
+    ],
+    "T03_first_out": [
+      "answer"
+    ],
+    "T04_tan_page": [
+      "answer"
+    ],
+    "T05_quorum": [
+      "answer"
+    ],
+    "T06_locked": [
+      "events",
+      "answer"
+    ],
+    "T07_cast_morag": [],
+    "T08_reorder": [],
+    "T09_withdraw": [
+      "answer"
+    ],
+    "T10_round_of_esi": [
+      "answer"
+    ],
+    "T11_tiebreak": [
+      "answer"
+    ],
+    "T12_elect_tan": [],
+    "T13_strike_out": [],
+    "T14_priya_transfer": [
+      "answer"
+    ],
+    "T15_esi_then_tan": [
+      "answer"
+    ],
+    "T16_esi_then_morag": [],
+    "T17_exhausted": [
+      "answer"
+    ],
+    "T18_impossible": [
+      "answer"
+    ],
+    "T19_shortest_change": [
+      "answer"
+    ],
+    "T20_full_ranking": [
+      "answer"
+    ]
+  },
+  "maigym/roost_stays": {
+    "T01_currency_and_optout": [],
+    "T02_wishlist_two": [],
+    "T03_simple_booking": [],
+    "T04_query_cheapest_pet_friendly": [
+      "answer"
+    ],
+    "T05_custom_booking_flagship": [],
+    "T06_cancel_trip": [],
+    "T07_add_card_and_default": [],
+    "T08_constraint_booking": [],
+    "T09_units_and_stepfree": [],
+    "T10_query_nearest_stay": [
+      "answer"
+    ],
+    "T11_wishlist_far_stays": [],
+    "T12_mark_review_helpful": [],
+    "T13_query_worst_review": [
+      "answer"
+    ],
+    "T14_query_location_score": [
+      "answer"
+    ],
+    "T15_reviews_then_book": [],
+    "T16_change_dates_then_book": [
+      "init"
+    ],
+    "T17_expired_promo": [
+      "events"
+    ],
+    "T18_remove_card_set_default": [],
+    "T19_rebook_past_trip": [],
+    "T20_nearby_with_breakfast": []
+  },
+  "maigym/rota_shifts": {
+    "T01_settings": [],
+    "T02_issue_count": [
+      "answer"
+    ],
+    "T03_bill": [
+      "answer"
+    ],
+    "T04_friday": [
+      "answer"
+    ],
+    "T05_supervisors": [
+      "answer"
+    ],
+    "T06_refuse": [
+      "events",
+      "answer"
+    ],
+    "T07_fix_wed": [],
+    "T08_fix_double": [],
+    "T09_fix_nosup": [],
+    "T10_fill_friday": [],
+    "T11_he_max": [
+      "answer"
+    ],
+    "T12_wu_hours": [
+      "answer"
+    ],
+    "T13_monday_only": [],
+    "T14_overtime_now": [
+      "answer"
+    ],
+    "T15_fix_all": [],
+    "T16_cheapest": [
+      "answer"
+    ],
+    "T17_he_min": [
+      "answer"
+    ],
+    "T18_ot_floor": [
+      "answer"
+    ],
+    "T19_sup_capacity": [
+      "answer"
+    ],
+    "T20_rebuild": []
+  },
+  "maigym/sable_privacy": {
+    "T01_settings": [],
+    "T02_bgloc": [
+      "answer"
+    ],
+    "T03_tracking": [
+      "answer"
+    ],
+    "T04_maps": [
+      "answer"
+    ],
+    "T05_broken": [
+      "answer"
+    ],
+    "T06_precise": [
+      "events",
+      "answer"
+    ],
+    "T07_stop_bg": [
+      "answer"
+    ],
+    "T08_maps_bg": [
+      "answer"
+    ],
+    "T09_maps_never": [
+      "answer"
+    ],
+    "T10_camera": [
+      "answer"
+    ],
+    "T11_revoke_tracking": [
+      "answer"
+    ],
+    "T12_by_perm": [
+      "answer"
+    ],
+    "T13_contacts": [
+      "answer"
+    ],
+    "T14_weather": [
+      "answer"
+    ],
+    "T15_keep_nav": [
+      "answer"
+    ],
+    "T16_which_free": [
+      "answer"
+    ],
+    "T17_chatter_strip": [
+      "answer"
+    ],
+    "T18_all_location": [
+      "answer"
+    ],
+    "T19_bank": [
+      "answer"
+    ],
+    "T20_tidy": [
+      "answer"
+    ]
+  },
+  "maigym/saffron_recipes": {
+    "T01_settings": [],
+    "T02_query_time": [
+      "answer"
+    ],
+    "T03_save": [],
+    "T04_scale": [],
+    "T05_merge": [],
+    "T06_query_scale": [
+      "answer"
+    ],
+    "T07_staples": [],
+    "T08_one_ingredient": [],
+    "T09_tick_clear": [
+      "events"
+    ],
+    "T10_empty": [
+      "events"
+    ],
+    "T11_plan_day": [],
+    "T12_plan_servings": [],
+    "T13_week_to_list": [],
+    "T14_cook": [],
+    "T15_flagship": [],
+    "T16_search": [],
+    "T17_filter": [
+      "events",
+      "answer"
+    ],
+    "T18_sort_collection": [],
+    "T19_kilo_tomatoes": [],
+    "T20_congee": []
+  },
+  "maigym/sam_phone": {
+    "T01_most_unread": [],
+    "T02_low_power": [],
+    "T03_sleep_focus": [],
+    "T04_owner": [
+      "answer"
+    ],
+    "T05_bg_off_all": [],
+    "T06_screen_today": [
+      "answer"
+    ],
+    "T07_dies": [
+      "answer"
+    ],
+    "T08_low_only": [
+      "answer"
+    ],
+    "T09_move_sudoku": [],
+    "T10_dock_swap": [],
+    "T11_sleep_count": [
+      "answer"
+    ],
+    "T12_work_count": [
+      "answer"
+    ],
+    "T13_gavel_why": [
+      "answer"
+    ],
+    "T14_allow_zhangwei": [],
+    "T15_mute_and_clear": [],
+    "T16_survive_min": [],
+    "T17_count_without_low": [
+      "answer"
+    ],
+    "T18_do_without_low": [],
+    "T19_compass_saving": [
+      "answer"
+    ],
+    "T20_night": [
+      "answer"
+    ]
+  },
+  "maigym/slate_calc": {
+    "T01_settings": [],
+    "T02_add": [
+      "answer"
+    ],
+    "T03_pct_rule": [
+      "answer"
+    ],
+    "T04_third": [
+      "answer"
+    ],
+    "T05_float": [
+      "answer"
+    ],
+    "T06_div_zero": [
+      "answer"
+    ],
+    "T07_precedence": [
+      "answer"
+    ],
+    "T08_pct_add": [
+      "answer"
+    ],
+    "T09_pct_mul": [
+      "answer"
+    ],
+    "T10_repeat_eq": [
+      "answer"
+    ],
+    "T11_memory": [
+      "answer"
+    ],
+    "T12_tape": [],
+    "T13_disk": [
+      "answer"
+    ],
+    "T14_temp": [
+      "answer"
+    ],
+    "T15_discount": [
+      "answer"
+    ],
+    "T16_markup": [
+      "answer"
+    ],
+    "T17_one_tb": [
+      "answer"
+    ],
+    "T18_pace": [
+      "answer"
+    ],
+    "T19_weight": [
+      "answer"
+    ],
+    "T20_aa": [
+      "answer"
+    ]
+  },
+  "maigym/sonora_music": {
+    "T01_pause_shuffle": [],
+    "T02_quality_explicit": [],
+    "T03_like_current": [],
+    "T04_play_album": [],
+    "T05_queue_add": [],
+    "T06_repeat_one": [],
+    "T07_seek_half": [],
+    "T08_query_album_length": [
+      "answer"
+    ],
+    "T09_query_longest": [
+      "answer"
+    ],
+    "T10_playlist_add": [],
+    "T11_playlist_reorder": [],
+    "T12_queue_reorder": [],
+    "T13_queue_remove": [],
+    "T14_new_playlist": [],
+    "T15_session_flagship": [],
+    "T16_downloads": [],
+    "T17_explicit_filter": [
+      "answer"
+    ],
+    "T18_crossfade_sleep": [],
+    "T19_curate_likes": [],
+    "T20_queue_no_mira": []
+  },
+  "maigym/squirrel_eats": {
+    "T01_set_default_address": [],
+    "T02_toggle_settings": [],
+    "T03_simple_order": [],
+    "T04_query_cheapest_signature": [
+      "answer"
+    ],
+    "T05_custom_order_flagship": [],
+    "T06_cancel_order": [],
+    "T07_add_address_and_default": [],
+    "T08_budget_constraint_order": [],
+    "T09_search_shop": [],
+    "T10_query_expired_coupon": [
+      "answer"
+    ],
+    "T11_reorder": [],
+    "T12_min_order_constraint": [],
+    "T13_query_fastest_eta": [
+      "answer"
+    ],
+    "T14_edit_and_delete_address": [],
+    "T15_switch_shop_cart": [
+      "events"
+    ],
+    "T16_quantity_edit": [],
+    "T17_alipay_remark": [],
+    "T18_spec_coupon_address": [
+      "answer"
+    ],
+    "T19_auto_coupon": [],
+    "T20_clear_reserve_balance": [
+      "events"
+    ]
+  },
+  "maigym/tally_split": {
+    "T01_settings": [],
+    "T02_query_net": [
+      "answer"
+    ],
+    "T03_query_suri": [
+      "answer"
+    ],
+    "T04_add_equal": [],
+    "T05_add_subset": [],
+    "T06_exact_split": [],
+    "T07_shares_split": [],
+    "T08_delete_expense": [],
+    "T09_settle_suri": [],
+    "T10_query_payments": [
+      "answer"
+    ],
+    "T11_query_share": [
+      "answer"
+    ],
+    "T12_query_rounding": [
+      "answer"
+    ],
+    "T13_new_group": [],
+    "T14_flat_expense": [],
+    "T15_flagship": [],
+    "T16_mode_roundtrip": [
+      "events"
+    ],
+    "T17_reduce_suri": [],
+    "T18_settle_flat": [],
+    "T19_delete_and_report": [
+      "answer"
+    ],
+    "T20_zero_out": []
+  },
+  "maigym/tideline_screen": {
+    "T01_settings": [],
+    "T02_total": [
+      "answer"
+    ],
+    "T03_blocked": [
+      "answer"
+    ],
+    "T04_social": [
+      "answer"
+    ],
+    "T05_downtime": [
+      "answer"
+    ],
+    "T06_no_effect": [
+      "answer"
+    ],
+    "T07_why_reels": [
+      "answer"
+    ],
+    "T08_chatter": [
+      "answer"
+    ],
+    "T09_slate": [
+      "answer"
+    ],
+    "T10_raise_social": [
+      "answer"
+    ],
+    "T11_allow": [
+      "answer"
+    ],
+    "T12_streamly": [
+      "answer"
+    ],
+    "T13_downtime_off": [
+      "answer"
+    ],
+    "T14_extra": [
+      "answer"
+    ],
+    "T15_reels_15": [
+      "answer"
+    ],
+    "T16_cheapest_fix": [
+      "answer"
+    ],
+    "T17_all_zero": [
+      "answer"
+    ],
+    "T18_two_hours": [
+      "answer"
+    ],
+    "T19_video_night": [
+      "answer"
+    ],
+    "T20_tidy": [
+      "answer"
+    ]
+  },
+  "maigym/trellis_build": {
+    "T01_settings": [],
+    "T02_finish": [
+      "answer"
+    ],
+    "T03_critical": [
+      "answer"
+    ],
+    "T04_tiling_float": [
+      "answer"
+    ],
+    "T05_holds_up": [
+      "answer"
+    ],
+    "T06_cannot_buy": [
+      "answer"
+    ],
+    "T07_float_trap": [
+      "answer"
+    ],
+    "T08_one_day": [],
+    "T09_two_days": [],
+    "T10_undo": [
+      "answer",
+      "init"
+    ],
+    "T11_weekend_date": [
+      "answer"
+    ],
+    "T12_drop_alone": [
+      "answer"
+    ],
+    "T13_trade_days": [
+      "answer"
+    ],
+    "T14_worst_value": [
+      "answer"
+    ],
+    "T15_twenty_cheap": [
+      "answer"
+    ],
+    "T16_twenty_strict": [
+      "answer"
+    ],
+    "T17_deadline": [
+      "answer"
+    ],
+    "T18_impossible": [
+      "answer"
+    ],
+    "T19_budget": [
+      "answer"
+    ],
+    "T20_eighteen": [
+      "answer"
+    ]
+  },
+  "maigym/umber_photos": {
+    "T01_settings": [],
+    "T02_query_edited": [
+      "answer"
+    ],
+    "T03_favourite": [],
+    "T04_adjust": [],
+    "T05_filter_crop": [],
+    "T06_undo": [
+      "events"
+    ],
+    "T07_reset": [],
+    "T08_copy_paste": [],
+    "T09_bulk_fav": [],
+    "T10_album": [],
+    "T11_bin": [],
+    "T12_restore": [
+      "events"
+    ],
+    "T13_query_most": [
+      "answer"
+    ],
+    "T14_flagship": [
+      "events"
+    ],
+    "T15_compare": [
+      "events"
+    ],
+    "T16_empty_bin": [],
+    "T17_free_look": [],
+    "T18_filter_view": [],
+    "T19_three_chores": [],
+    "T20_query_stack": [
+      "answer"
+    ]
+  },
+  "maigym/willow_meds": {
+    "T01_settings": [],
+    "T02_query_soonest": [
+      "answer"
+    ],
+    "T03_take_one": [],
+    "T04_take_morning": [],
+    "T05_skip": [],
+    "T06_query_days": [
+      "answer"
+    ],
+    "T07_order": [],
+    "T08_receive": [],
+    "T09_order_all": [],
+    "T10_query_caution": [
+      "answer"
+    ],
+    "T11_schedule": [],
+    "T12_undo": [],
+    "T13_prn": [],
+    "T14_flagship": [],
+    "T15_query_adherence": [
+      "answer"
+    ],
+    "T16_evening": [],
+    "T17_free_stock": [],
+    "T18_low_list": [
+      "answer"
+    ],
+    "T19_threshold": [
+      "answer"
+    ],
+    "T20_mixed": []
+  }
+}

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+site/demo/*.jpg binary
+site/demo/*.mp4 binary

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "task": "请在 Marlin Mail 里找到一封有实际付款金额的收据，把该笔付款的金额和币种私聊发给 Slack 上的陈昊，消息中注明付款对象。不要转发整封邮件。",
+  "apps": [
+    "maigym/marlin_mail",
+    "mobilegym-plusplus/slack"
+  ],
+  "focus": "maigym/marlin_mail",
+  "fingerprints": {
+    "maigym/marlin_mail": "f18e1fbf3708918c5853206f",
+    "mobilegym-plusplus/slack": "11c326008ec89a7d63ca9584"
+  },
+  "locked": true
+}

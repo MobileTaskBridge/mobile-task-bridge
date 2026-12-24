@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile Task Bridge"
+  short_description: "为手机任务匹配模拟应用，导出可复跑的 Android 环境和判分器"
+  default_prompt: "请用 $mtb-build-task 核对我的手机任务，选择应用并交付测试过的初始化脚本和判分器。"

@@ -1,0 +1,7 @@
+[
+  {
+    "path": "index.html",
+    "before": "\\n\\nAmount: €89.00\\nCard:",
+    "after": "\\n\\nMerchant: Cedar Press\\nAmount: €89.00\\nCard:"
+  }
+]

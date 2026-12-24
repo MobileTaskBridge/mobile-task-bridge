@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "task": "Set up Pro Expense in English with euros, record a €12 expense named Lunch and leave Home showing it under Recent, with this week's spending at €12 and income at €0.",
+  "apps": ["upstream/pro-expense"],
+  "observe": {"upstream/pro-expense": ["ui:visible"]}
+}

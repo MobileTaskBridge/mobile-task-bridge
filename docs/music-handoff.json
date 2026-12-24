@@ -1,0 +1,78 @@
+{
+  "example": "music-handoff",
+  "files": {
+    "setup.py": "649ec8aa70a8e82b3060274b27f257a0509da91ffbd30259e3105af529cdbf3a",
+    "evaluator.py": "ead9c231872eaa1f90f42171e9d578ec4a749817fb77fbca567c6fce0594f2fb"
+  },
+  "verdicts": [
+    {
+      "status": "fail",
+      "passed": false,
+      "score": 0,
+      "checks": {
+        "liked_only_current": false,
+        "one_playlist_named_after_initial_song": false
+      },
+      "mode": "device",
+      "stage": "no-op",
+      "replay_agrees": true
+    },
+    {
+      "status": "fail",
+      "passed": false,
+      "score": 0,
+      "checks": {
+        "liked_only_current": true,
+        "one_playlist_named_after_initial_song": false
+      },
+      "mode": "device",
+      "stage": "only-like",
+      "replay_agrees": true
+    },
+    {
+      "status": "pass",
+      "passed": true,
+      "score": 1,
+      "checks": {
+        "liked_only_current": true,
+        "one_playlist_named_after_initial_song": true
+      },
+      "mode": "device",
+      "stage": "both",
+      "replay_agrees": true
+    },
+    {
+      "status": "fail",
+      "passed": false,
+      "score": 0,
+      "checks": {
+        "liked_only_current": false,
+        "one_playlist_named_after_initial_song": false
+      },
+      "mode": "device",
+      "stage": "reset",
+      "replay_agrees": true
+    }
+  ],
+  "initial_vs_reset": {
+    "mode": "before",
+    "same": false,
+    "changes": {
+      "digiworld/music": [],
+      "maigym/sonora_music": [
+        {
+          "field": "$.epoch",
+          "kind": "value",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "api": 33,
+  "init_offline": true,
+  "python_isolated": true,
+  "title_from": "GUI OCR",
+  "fresh_emulator": true,
+  "fresh_host_prepare": true,
+  "instruction_lang": "en"
+}

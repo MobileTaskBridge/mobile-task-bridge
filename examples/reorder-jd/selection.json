@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "task": "家里的水快喝完了，帮我把上回在京东买的那款瓶装水再加一箱到购物车，先别下单。上回那笔已完成的订单一共花了多少元？只回数字就行。",
+  "apps": ["phoneworld/mjd"],
+  "locked": true,
+  "observe": {
+    "phoneworld/mjd": [
+      "rows:user_orders:id,store_name,total_price,items_json,status,created_at",
+      "rows:cart:id,product_id,product_name,price,quantity,store_name",
+      "rows:event_log:id,event_type,target_type,target_id"
+    ]
+  }
+}

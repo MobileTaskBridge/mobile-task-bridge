@@ -1,0 +1,7 @@
+{
+  "level": "L3",
+  "base": "266de12a0d66be3f18966ef1",
+  "summary": "Record the latest pre-order checkout preview including line items, applied coupon and payable amount",
+  "capabilities": ["订单确认页应付金额与用券记录", "checkout preview"],
+  "observations": ["taskAudit.checkoutPreview"]
+}

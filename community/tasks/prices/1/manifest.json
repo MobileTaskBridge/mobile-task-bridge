@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "prices",
+  "version": "1",
+  "author": "Mobile Task Bridge contributors",
+  "license": "MIT (project code only) · see NOTICE.md for upstream terms",
+  "title": [
+    "Compare checkout prices",
+    "比较淘宝和京东的到手价"
+  ],
+  "summary": [
+    "Compare a new 256 GB iPhone 16 on Taobao and JD. Match color and mainland China edition, report both final prices and name the cheaper store. Do not substitute a different model.",
+    "帮我在淘宝和京东比一比全新国行标准版 iPhone 16（256 GB）的到手价。两边颜色要一样，告诉我各多少钱、哪边更便宜。找不到同款就别拿别的型号来比。"
+  ],
+  "validation": [
+    "All 11 Android checkpoints matched offline replay. Separate offline edits tested missing and inconsistent evidence.",
+    "11 次离线复判的结果都与 Android 上的判定一致。我们还删改了部分记录，测试评估器能否识别缺失或相互矛盾的信息。"
+  ],
+  "apps": [
+    "mobilegym-plusplus/taobao",
+    "mobilegym-plusplus/jingdong"
+  ],
+  "components": [
+    "matching-phones@1",
+    "checkout-preview@1",
+    "button-contrast@1"
+  ]
+}

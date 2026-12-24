@@ -1,0 +1,31 @@
+{
+  "tasks": [
+    {
+      "id": "pickup",
+      "task": "Mark parcel A27 at the North lobby as collected. Leave every other delivery unchanged.",
+      "selection": {
+        "apps": [
+          "local/parcel-desk"
+        ],
+        "locked": true
+      },
+      "local_apps": [
+        "local/parcel-desk"
+      ],
+      "judge": "judge.py",
+      "changes": [
+        {
+          "level": "L4",
+          "app": "local/parcel-desk",
+          "problem": "Need a test desk with a known parcel and other deliveries.",
+          "scope": "Use one local app with three deliveries. Test wrong and repeated pickups.",
+          "size": "small",
+          "impact": "Offline simulation only.",
+          "reuse": true,
+          "design": "Browse deliveries, inspect parcel locations and mark individual items collected."
+        }
+      ]
+    }
+  ],
+  "gaps": {}
+}

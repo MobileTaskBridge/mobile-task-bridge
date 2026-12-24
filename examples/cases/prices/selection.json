@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "task": "我想在淘宝和京东比价同一规格的 256GB iPhone 16。请分别确认同一颜色的全新国行标准版到手价，把较便宜的平台和两个价格告诉我。买不到完全相同的规格就不要拿别的型号替代。",
+  "apps": [
+    "mobilegym-plusplus/taobao",
+    "mobilegym-plusplus/jingdong"
+  ],
+  "focus": "mobilegym-plusplus/taobao",
+  "fingerprints": {
+    "mobilegym-plusplus/taobao": "1f0e97c424b3f9ea415fd40a",
+    "mobilegym-plusplus/jingdong": "266de12a0d66be3f18966ef1"
+  }
+}

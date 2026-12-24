@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>App catalog · Mobile Task Bridge</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/about/style.css">
+  <link rel="stylesheet" href="/about/scenes.css">
+  <script defer src="/about/scenes.js"></script>
+  <script defer src="/about/site.js"></script>
+  <script defer src="/icons.js"></script>
+  <script defer src="/search.js"></script>
+  <script defer src="/labels.js"></script>
+  <script defer src="/samples.js"></script>
+  <script defer src="/sources.js"></script>
+  <script defer src="/tasks.js"></script>
+  <script defer src="/history.js"></script>
+  <link rel="stylesheet" href="/cases.css">
+  <script defer src="/cases.js"></script>
+  <link rel="stylesheet" href="/community.css">
+  <link rel="stylesheet" href="/share.css">
+  <script defer src="/community.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to catalog</a>
+  <header id="top"></header>
+  <div id="connection" role="alert" hidden></div>
+  <main class="frame" id="workspace" tabindex="-1">
+    <section id="completion" hidden></section>
+    <section id="overview" hidden></section>
+    <section id="task-start" hidden></section>
+    <div id="board">
+      <div id="library">
+        <section id="title"><h1>Mobile Task Bridge</h1><p>Loading local catalog…</p></section>
+        <div id="controls"></div>
+        <div id="editor"></div>
+        <section id="cases" hidden></section>
+        <div id="counts" aria-live="polite"></div>
+        <div id="results"></div>
+        <div id="more"></div>
+      </div>
+      <aside id="workbench" tabindex="-1" aria-label="Selected apps">
+        <section id="selection" class="panel"></section>
+        <div id="helper"></div>
+      </aside>
+    </div>
+    <div id="quick" hidden></div>
+  </main>
+  <footer id="footer" class="frame"></footer>
+  <input id="import" type="file" accept="application/json,.json" hidden>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>Enable JavaScript to browse this catalog. 需要启用 JavaScript 才能使用本地目录。</noscript>
+</body>
+</html>

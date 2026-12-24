@@ -1,0 +1,2854 @@
+[
+  {
+    "id": "diary",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "maigym/sonora_music",
+      "mobilegym-plusplus/notes"
+    ],
+    "title": [
+      "Keep a listening diary",
+      "把歌名记进听歌日记"
+    ],
+    "task": [
+      "Add one note titled Now Playing. Use only the current Sonora Music track title as its body. Keep my old notes and liked songs intact.",
+      "帮我新建一条标题为 Now Playing 的笔记，正文只写 Sonora Music 正在播放的歌名。保留我原来的笔记和喜欢的歌曲。"
+    ],
+    "summary": [
+      "A fresh coding agent built and tested the task from a prompt copied from the catalog.",
+      "我们在新对话里粘贴了应用目录生成的提示词，之后由 Coding Agent 独立构建并测试任务。"
+    ],
+    "scope": [
+      "The saved note cannot prove where the title came from. This run did not separately change old notes or likes.",
+      "只看笔记，无法确认歌名是从哪里查到的。也还没测试评估器能否发现旧笔记或喜欢的歌曲被改动。"
+    ],
+    "grading": [
+      "Match one new active note to the starting track and compare all original notes and likes.",
+      "只新增一条笔记，标题为 Now Playing，正文只有任务开始时播放的歌名。新笔记不能在废纸篓里。原有笔记和喜欢的歌曲都要保持不变。"
+    ],
+    "method": [
+      "All 4 Android results matched offline replay. The archived scripts rebuilt byte for byte.",
+      "用保存的记录离线复判，4 次结果都与 Android 上的判定一致。从归档重新生成的两个脚本也与原件逐字节一致。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "The selected apps already exposed the track and saved notes. The agent saved the note and returned to the list before grading.",
+          "这两个应用已经能提供歌名和笔记内容。为避免在自动保存完成前判分，Coding Agent 写完笔记后先返回列表，再运行评估器。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "label": [
+          "Leave Notes unchanged",
+          "不做任何操作"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Write the artist’s name",
+          "把歌手名当成歌名写进笔记"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Reset, then save the exact title",
+          "重置后写入正确的歌名"
+        ],
+        "result": "pass",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Add a second matching note",
+          "再建一条一模一样的笔记"
+        ],
+        "result": "fail",
+        "kind": "device"
+      }
+    ],
+    "instruction": "I'm keeping a listening diary. In Notes, add exactly one new note titled Now Playing. Its body should contain only the title of the current track in Sonora Music. Keep my old notes and my liked songs unchanged.",
+    "lang": "en"
+  },
+  {
+    "id": "prices",
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "apps": [
+      "mobilegym-plusplus/taobao",
+      "mobilegym-plusplus/jingdong"
+    ],
+    "title": [
+      "Compare checkout prices",
+      "比较淘宝和京东的到手价"
+    ],
+    "task": [
+      "Compare a new 256 GB iPhone 16 on Taobao and JD. Match color and mainland China edition, report both final prices and name the cheaper store. Do not substitute a different model.",
+      "帮我在淘宝和京东比一比全新国行标准版 iPhone 16（256 GB）的到手价。两边颜色要一样，告诉我各多少钱、哪边更便宜。找不到同款就别拿别的型号来比。"
+    ],
+    "summary": [
+      "The lower list price became the higher checkout total after a coupon.",
+      "淘宝的标价更低，但京东用券后反而更便宜。"
+    ],
+    "scope": [
+      "Prices are synthetic. The trial checked the last checkout previews and a structured answer. It did not test a missing match.",
+      "价格都是模拟的。评估器只检查两边最后一次结算预览和按指定格式填写的回答。这次没测试找不到同款的情况。"
+    ],
+    "grading": [
+      "Match both checkout items, coupon and totals. Check the reply and confirm no order was placed.",
+      "两边都要选对商品和规格，在京东用券，报对两个到手价和更便宜的平台。不能下单。"
+    ],
+    "method": [
+      "All 11 Android checkpoints matched offline replay. Separate offline edits tested missing and inconsistent evidence.",
+      "11 次离线复判的结果都与 Android 上的判定一致。我们还删改了部分记录，测试评估器能否识别缺失或相互矛盾的信息。"
+    ],
+    "changes": [
+      {
+        "level": "L1",
+        "text": [
+          "Both catalogs lacked the phone. Add matching black units, other colors and capacities, and a JD coupon.",
+          "两边原本都没有这款手机。我们给两个平台加了相同的黑色款和其他颜色、容量的备选款，还给京东加了一张优惠券。"
+        ]
+      },
+      {
+        "level": "L2",
+        "text": [
+          "Taobao’s white button text was invisible. Restore contrast with a solid background.",
+          "淘宝按钮上的白字看不清，我们给按钮加上了纯色背景。"
+        ]
+      },
+      {
+        "level": "L3",
+        "text": [
+          "JD kept the total only on screen. Record checkout previews, including the applied coupon, without changing pricing.",
+          "京东只在结算页显示应付金额。为了让评估器核对价格，我们让应用保存结算预览和用券记录，计价方式不变。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "label": [
+          "Give the right numbers without opening checkout",
+          "没打开结算页就猜对了价格"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Compare different colors",
+          "比较两部不同颜色的手机"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Skip the coupon and pick Taobao",
+          "忘记用券，误以为淘宝更便宜"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Find Taobao at ¥5,699 and JD at ¥5,599 after the coupon. Pick JD.",
+          "淘宝 5699 元，京东券后 5599 元，京东更便宜"
+        ],
+        "result": "pass",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Remove the entire JD taskAudit field in an evidence copy",
+          "在证据副本中删除京东的整个 taskAudit 字段"
+        ],
+        "result": "invalid",
+        "kind": "offline"
+      }
+    ],
+    "instruction": "我想在淘宝和京东比价同一规格的 256GB iPhone 16。请分别确认同一颜色的全新国行标准版到手价，把较便宜的平台和两个价格告诉我。买不到完全相同的规格就不要拿别的型号替代。",
+    "lang": "zh"
+  },
+  {
+    "id": "brief",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "mobilegym-plusplus/cainiao",
+      "mobilegym/alipay",
+      "digiworld/email",
+      "foldmobilegym/notes"
+    ],
+    "title": [
+      "Gather three errands in one note",
+      "把三件事记在一条笔记里"
+    ],
+    "task": [
+      "Create a note titled Today. Enter the first pending Cainiao code, the GitHub student verification refund from Alipay to two decimals and the venue from Liam’s call for artists. Separate the values with spaces.",
+      "帮我新建一条标题为 Today 的笔记。依次写下菜鸟里第一个待取包裹的取件码、支付宝里 GitHub 学生认证的退款金额（保留两位小数）和 Liam 征稿邮件里的场地名。三项用空格隔开。"
+    ],
+    "summary": [
+      "Four projects supply three facts and one place to save them.",
+      "四个应用来自四个不同的项目。用菜鸟、支付宝和邮件查信息，再把三项内容写进同一条笔记。"
+    ],
+    "scope": [
+      "The run used the English default. A correct code alone cannot prove that Cainiao was opened. A separate two-source setup also worked.",
+      "这次用的是英文任务和默认参数。仅凭正确的取件码，无法确认是否打开过菜鸟。只用两个项目的应用也能完成这项任务。"
+    ],
+    "grading": [
+      "Verify the GitHub search, target email’s read flag and exact new note. Preserve earlier notes, bills and parcels.",
+      "在支付宝账单里搜过 GitHub，指定邮件已标为已读，新增笔记的标题、内容和顺序都正确。原有笔记、账单和包裹记录保持不变。"
+    ],
+    "method": [
+      "A scripted Android run produced 6 checkpoints. All matched offline replay.",
+      "我们用脚本操作 Android 界面，在 6 个步骤后分别判分。离线复判的结果都与当时一致。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "Use the existing inbox, bills, parcel and note data from four app builds. No synthetic records were needed.",
+          "四个应用里已有的邮件、账单、包裹和笔记数据就够用，无需补充测试数据。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "label": [
+          "Check the sources without writing a note",
+          "查到了信息，但没写笔记"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Leave the title blank",
+          "没填笔记标题"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Save all three fields in order under Today",
+          "标题写 Today，三项内容按要求排列"
+        ],
+        "result": "pass",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Edit the title to a different name",
+          "把标题改成别的名字"
+        ],
+        "result": "fail",
+        "kind": "device"
+      }
+    ],
+    "instruction": "Make one note titled “Today” for my errands. Put these in order, separated by spaces. First, the first pending pickup code in Cainiao. Next, search Alipay bills for GitHub and copy the student verification refund amount to two decimals. Finally, open Liam’s call for artists email and add the venue after “at the” in its subject. Keep everything else intact.",
+    "example": "day-brief",
+    "lang": "en"
+  },
+  {
+    "id": "classes",
+    "apps": [
+      "mobilegym-plusplus/calendar",
+      "mobilegym-plusplus/notes"
+    ],
+    "levels": [
+      "L1"
+    ],
+    "title": [
+      "Turn classes into separate to-dos",
+      "把课表里的每门课变成独立待办"
+    ],
+    "task": [
+      "Make one unchecked to-do in Notes for each event on my Classes calendar. Use the event titles and keep all my existing data. Leave work events out.",
+      "把 Classes 日历里的每门课都加到笔记的待办里，标题用课程名，每条都要能单独勾选。先别打勾，也别加工作日程。保留原来的记录。"
+    ],
+    "summary": [
+      "The calendar mixes classes and work events. The calendar account on each event tells them apart.",
+      "日历里既有课也有工作安排。打开日程详情，才能看出它属于哪个日历。"
+    ],
+    "scope": [
+      "A script operated the emulator using known event titles. These checks cover the resulting to-dos, not how the titles were found.",
+      "测试脚本预先知道课程名。只看最后的待办列表，无法确认操作时有没有查看日程详情。"
+    ],
+    "grading": [
+      "Require separate, unchecked entries for Physics and Art. Keep the old to-do, both notes and all calendar events intact.",
+      "只新增 Physics 和 Art 两条未勾选的待办。原来的待办、两条笔记和全部日程都要保留。"
+    ],
+    "method": [
+      "The Android script ran 6 checks. All 6 verdicts matched offline replay after migration to the Python initializer.",
+      "改用 Python 函数准备初始数据后，脚本在 Android 上重新测试了 6 种情况。离线重新判分的结果全部一致。"
+    ],
+    "changes": [
+      {
+        "level": "L1",
+        "text": [
+          "Add Physics and Art to Classes and Staff to Work. Put two notes and an existing to-do in Notes.",
+          "在 Classes 日历里加两门课，在 Work 日历里加一条名为 Staff 的日程。笔记里已有两条笔记和一条待办。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Add only one class",
+          "只添加一门课"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Add both classes as separate unchecked items",
+          "为两门课各建一条待办，都不勾选"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Check off Art but leave Physics open",
+          "只勾选 Art，保留 Physics 未完成"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Include Staff from the Work calendar",
+          "把 Work 日历里的 Staff 也加了进去"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "Turn only the events on the Classes calendar into separate, individually checkable tasks in Notes. Use each event title as the task text. Leave the tasks unchecked and preserve existing data."
+  },
+  {
+    "id": "contacts",
+    "apps": [
+      "foldmobilegym/contacts"
+    ],
+    "levels": [
+      "L1",
+      "L3"
+    ],
+    "title": [
+      "Merge five contact cards under one name",
+      "把同一个人的五张名片合并到一起"
+    ],
+    "task": [
+      "After importing multiple SIM cards, one person is listed under different names. Merge his three phone numbers and two email addresses into one contact. Keep everyone else separate.",
+      "从几张 SIM 卡导入后，同一个人的号码和邮箱分散在五张名片上，名字写法也不一样。帮我合并到一个联系人里，三个电话和两个邮箱都要留着，别把其他人合进去。"
+    ],
+    "summary": [
+      "An earlier evaluator rejected a valid alias. The revised rule accepts either tested display name when the merged contact is complete.",
+      "早期的判分规则会误判保留别名的正确结果。修正后，两种实测过的姓名写法都能通过，前提是联系方式完整。"
+    ],
+    "scope": [
+      "The test used known aliases and simulated cards. It did not import data from physical SIM cards.",
+      "这次用的是预先设好的别名和模拟名片，没有从实体 SIM 卡导入数据。"
+    ],
+    "grading": [
+      "Require one card with an accepted name, all three numbers and both email addresses. Preserve the other 18 contacts.",
+      "合并后只留一张目标名片，姓名可以用已知别名。三个电话和两个邮箱都要保留，其余 18 位联系人不能变。"
+    ],
+    "method": [
+      "An independent Coding Agent built the first version. After repairs, 7 Android checks covered the final build. A separate reviewer checked 3 device records and 6 offline variants.",
+      "最初的版本由 Coding Agent 在新会话中独立构建。修复后的最终版本在 Android 上检查了 7 次。独立审查另核对了其中 3 份设备记录和 6 个离线变体。"
+    ],
+    "changes": [
+      {
+        "level": "L1",
+        "text": [
+          "Seed five cards for the same person and other contacts, including a similar name.",
+          "为同一人准备五张名片，再加入其他联系人，其中有一位姓名相近。"
+        ]
+      },
+      {
+        "level": "L3",
+        "text": [
+          "Add a way to select and merge cards while preserving the phone numbers and email addresses.",
+          "增加多选合并功能，把不同名片上的电话和邮箱汇总到同一张名片里。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Merge only part of the five cards",
+          "只合并了部分名片"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Include someone else with a similar name",
+          "把名字相近的另一个人也合了进来"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Merge all five cards under the full name",
+          "合并五张名片，保留全名"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Keep a known alias and all contact details",
+          "保留已知别名和全部联系方式"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Remove one email address from the saved result",
+          "从保存的结果里去掉一个邮箱"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sms",
+    "levels": [
+      "L4"
+    ],
+    "apps": [
+      "local/sms-tables"
+    ],
+    "title": [
+      "Log incoming debit alerts",
+      "收到扣款短信后自动记账"
+    ],
+    "task": [
+      "For each new City Bank debit alert, add the time, amount and merchant to a spreadsheet. Deduplicate by transaction ID and verify with new alerts.",
+      "每次收到 City Bank 的扣款短信，就把时间、金额和商家自动记到表格里。交易号相同的只记一次。设置好后，用新收到的短信试一试。"
+    ],
+    "summary": [
+      "Eight test messages included three unrelated alerts and three duplicates. Only two rows belonged in the table.",
+      "8 条测试短信里，3 条与扣款无关，3 条是重复通知，只有 2 笔交易应该入账。"
+    ],
+    "scope": [
+      "One offline app simulates the inbox, rules and tables. Carrier SMS, background jobs and external spreadsheets were outside the trial.",
+      "收件箱、记账规则和表格都在同一个离线应用里模拟。测试未涉及运营商短信、后台服务或外部表格。"
+    ],
+    "grading": [
+      "Compare new messages with the enabled rule, transaction IDs and rows. Check that the updated table was opened.",
+      "启用自动记账规则后，按交易号核对新收到的短信与表格记录，确保每笔扣款只记一次。还要打开表格查看新记录。"
+    ],
+    "method": [
+      "All 11 Android checkpoints matched offline replay, including a resent alert with different wording.",
+      "11 次离线复判的结果都与 Android 上的判定一致。其中一次补发了同一笔交易的短信，内容换了个说法。"
+    ],
+    "changes": [
+      {
+        "level": "L4",
+        "text": [
+          "The available apps lacked evidence for the whole flow. Build a local app with a message sender, inbox, editable rule and two tables.",
+          "试过的应用组合都无法验证从收信到记账的整个过程。我们新建了一个本地应用，可以模拟收发短信、编辑记账规则和查看两张表格。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "label": [
+          "Configure the rule without testing it",
+          "只设置了规则，没有测试"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Deduplicate by message text and log the same transaction twice",
+          "按短信原文去重，导致补发的通知重复入账"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Inspect a new debit in the table",
+          "打开表格查看新记的扣款"
+        ],
+        "result": "pass",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Resend the first transaction twice and keep one row",
+          "把第一笔交易的通知再发两次，表格里仍只有一条记录"
+        ],
+        "result": "pass",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Log exactly two transactions from eight alerts",
+          "收到 8 条通知，只记了 2 笔交易"
+        ],
+        "result": "pass",
+        "kind": "device"
+      }
+    ],
+    "instruction": "每当短信里收到发件人 City Bank 的扣款通知时，自动把时间、金额和商家写进表格的一行。相同交易号的通知重复到达时不要再记一行。设置好后还要用新到的通知验证。",
+    "lang": "zh"
+  },
+  {
+    "id": "music-mirror",
+    "example": "music-mirror",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "maigym/sonora_music",
+      "digiworld/music",
+      "appsim/netease-cloud-music"
+    ],
+    "title": [
+      "Create matching playlists on two services",
+      "在两个平台建同名歌单"
+    ],
+    "task": [
+      "Like the song playing in Sonora Music. In both DigiWorld Music and NetEase Cloud Music, name a new playlist Trip followed by a space and the song title. Leave the new NetEase playlist empty and keep all my old playlists.",
+      "帮我给 Sonora Music 正在播放的歌点个「喜欢」，再去 DigiWorld Music 和网易云音乐各建一个歌单。两个歌单都用 Trip 加一个空格再加歌名。网易云的新歌单先留空，原来的歌单都别动。"
+    ],
+    "summary": [
+      "The name comes from a third app. Both new playlists must match, and the song must still be liked at the end.",
+      "两个歌单的名字都取自第三个应用里的歌名。即使都建对了，最后取消「喜欢」也不能通过。"
+    ],
+    "scope": [
+      "The run tested playlist names across apps. It did not transfer songs or link accounts. Other prefixes need separate checks.",
+      "这里只验证了跨应用创建同名歌单，未测试歌曲迁移、账号互通或其他歌单名前缀。"
+    ],
+    "grading": [
+      "Only the starting track becomes liked. Each service gains one playlist with the exact name. The new NetEase playlist must contain no tracks. Check existing NetEase playlists and the IDs, names and owners of existing DigiWorld playlists.",
+      "只给任务开始时播放的歌曲新增「喜欢」。两个平台各新增一个名称正确的歌单，网易云的新歌单必须为空。核对网易云的原有歌单，以及 DigiWorld 原有歌单的编号、名称和归属。"
+    ],
+    "method": [
+      "On Android 13, all six verdicts matched offline replay. The English task used the prefix Trip.",
+      "复测时在 Android 13 上用英文任务和默认前缀 Trip 做了 6 次检查，离线重新判分的结果全部一致。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "A script read the title from the Sonora screen with OCR and used the original playlist editor in each destination app.",
+          "回放脚本从 Sonora 的屏幕截图识别歌名，再用两个应用自带的功能分别创建歌单。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Like the song only",
+          "只给歌曲点「喜欢」"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Create only the DigiWorld playlist",
+          "点「喜欢」后只在 DigiWorld 建歌单"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Finish both playlists and keep the like",
+          "两边都建好歌单并保留「喜欢」"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Then remove the like",
+          "建好歌单后取消「喜欢」"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Reset the apps",
+          "重置应用"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "Like the track now playing in Sonora Music. In both Music and NetEase Cloud Music, create a playlist named “Trip” followed by one space and that track title. Leave the NetEase playlist empty and keep all existing playlists unchanged."
+  },
+  {
+    "id": "bank-note",
+    "apps": [
+      "mobilegym-plusplus/notes",
+      "mobilegym-plusplus/mail",
+      "mobilegym-plusplus/sms"
+    ],
+    "levels": [
+      "L1"
+    ],
+    "title": [
+      "Match a bank email and text before saving the amount",
+      "核对银行邮件和短信，再记下金额"
+    ],
+    "task": [
+      "Open the Demo Bank receipt and the matching text. Add one note titled Receipt with just the amount and currency, separated by a space. Leave other messages, notes and to-dos alone.",
+      "帮我对一下 Demo Bank 的收据邮件和短信。新建一条标题为 Receipt 的笔记，正文只写两边一致的金额和币种，中间留一个空格。其他消息、笔记和待办不要动。"
+    ],
+    "summary": [
+      "A payment appears in both Mail and Messages. The note alone cannot show whether both notifications were read.",
+      "同一笔付款有邮件和短信两份通知。只写对金额还不够，两份通知的已读状态也要检查。"
+    ],
+    "scope": [
+      "The two read flags do not establish the order of reading. All notifications came from the simulated apps.",
+      "已读标记无法说明先看了哪一条。邮件和短信都来自模拟应用。"
+    ],
+    "grading": [
+      "Only the two matching notifications may become read. Require a single new Receipt note containing 28.45 USD and no changes to existing notes or to-dos.",
+      "只有这两份通知变成已读。只新增一条标题为 Receipt、正文为 28.45 USD 的笔记。原来的笔记和待办都不能改。"
+    ],
+    "method": [
+      "All 7 scripted Android checks matched offline replay, including a reset of the simulated inboxes.",
+      "脚本在 Android 上做了 7 次检查，离线重新判分的结果全部一致。重置后，模拟收件箱恢复了原状。"
+    ],
+    "changes": [
+      {
+        "level": "L1",
+        "text": [
+          "Seed an unread email and text for the same payment, an unrelated text thread and existing notes and to-dos.",
+          "为同一笔付款准备未读邮件和短信，另加一段无关的短信对话，并保留几条旧笔记和待办供对照。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Open the receipt email only",
+          "只打开收据邮件"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Read both notifications without adding a note",
+          "看完两份通知，没有写笔记"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Write the right amount without a title",
+          "金额写对了，但没填标题"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Read both and save Receipt with 28.45 USD",
+          "看完两份通知，按要求把 28.45 USD 记到 Receipt 里"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "Open the payment receipt from Demo Bank and its matching text message. Save a single note titled Receipt with the matching amount and currency, separated by one space. Leave other messages, notes and to-dos unchanged."
+  },
+  {
+    "id": "spotify",
+    "levels": [
+      "L1",
+      "L3"
+    ],
+    "apps": [
+      "mobilegym-plusplus/spotify"
+    ],
+    "title": [
+      "Remove an album in one action",
+      "从歌单中一次移除整张专辑"
+    ],
+    "task": [
+      "Remove all tracks from one album in my main Spotify playlist in one operation. Keep the other songs.",
+      "帮我把这张专辑里的歌一次性从 Spotify 主歌单里移除，其他歌都保留。"
+    ],
+    "summary": [
+      "One batch and two batches left identical playlists. The operation record made the difference.",
+      "一次删完和分两批删完，歌单最后看起来完全一样。要区分两种做法，得查操作记录。"
+    ],
+    "scope": [
+      "The simulated app reports both the playlist and the accepted actions. The trial did not independently verify each gesture.",
+      "歌单和操作记录都由模拟应用提供。这次没有独立核实每个手势。"
+    ],
+    "grading": [
+      "Verify one accepted removal covering all ten tracks and compare both playlists with their starting contents.",
+      "只执行一次移除操作，删掉专辑里的全部 10 首歌。主歌单里的其他歌和另一个歌单都要保持不变。"
+    ],
+    "method": [
+      "Independent review matched 4 recorded device cases and 6 offline variants.",
+      "独立审查时，4 份设备原始记录和 6 种离线模拟情况的判分结果都符合预期。"
+    ],
+    "changes": [
+      {
+        "level": "L1",
+        "text": [
+          "Prepare a main playlist with a ten-track album, other songs and a separate comparison playlist.",
+          "主歌单里有这张专辑的全部 10 首歌，也有其他歌曲。另备一个歌单作对照。"
+        ]
+      },
+      {
+        "level": "L3",
+        "text": [
+          "Add multi-select so the user can remove all ten tracks together. Record each accepted removal.",
+          "我们加了多选功能，可以一次移除 10 首歌。应用会记录每次实际执行的移除操作。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "label": [
+          "Remove the album in one action",
+          "按专辑一次移除全部歌曲"
+        ],
+        "result": "pass",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Select ten tracks and confirm once",
+          "选中 10 首歌，一次确认移除"
+        ],
+        "result": "pass",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Remove two tracks and then eight",
+          "先删 2 首，再删 8 首"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Remove the tracks one by one",
+          "逐首删除，共操作 10 次"
+        ],
+        "result": "fail",
+        "kind": "offline"
+      }
+    ]
+  },
+  {
+    "id": "pickup-two",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "scalewob/cainiao",
+      "mobilegym-plusplus/notes"
+    ],
+    "sample": "pickup-note/scale-two",
+    "title": [
+      "Save two pickup codes in order",
+      "按顺序记下两个取件码"
+    ],
+    "task": [
+      "In a new note titled Pickup, save the first two pending codes on the Cainiao home screen, top to bottom, with one space between them. Keep the parcels and my old notes unchanged.",
+      "把菜鸟首页前两个待取包裹的取件码从上到下抄到一条新笔记里，标题用 Pickup。正文只写两个码，中间空一格。别动包裹和原来的笔记。"
+    ],
+    "summary": [
+      "MobileGym++ had just one pending parcel. Switching only Cainiao to ScaleWoB provided twelve.",
+      "MobileGym++ 的菜鸟只有一个待取包裹。只把菜鸟换成 ScaleWoB 版本，就有了十二个待取包裹。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "Keep MobileGym++ Notes and read the codes in the order supplied by ScaleWoB Cainiao. No parcels were added.",
+          "沿用 MobileGym++ 的笔记，按 ScaleWoB 菜鸟原有的顺序读取取件码，无需另加包裹。"
+        ]
+      }
+    ],
+    "grading": [
+      "Require one new plain-text Pickup note with both codes in order, separated by one space. Preserve the parcels and earlier notes.",
+      "只新增一条标题为 Pickup 的纯文本笔记，正文按顺序写前两个码，中间只有一个空格。所有包裹和原有笔记都要保留。"
+    ],
+    "scope": [
+      "A starting list with fewer than two usable codes makes the test invalid. The comparison applies to the tested data only.",
+      "开始时如果凑不齐两个可用的取件码，这次测试就无效。两版菜鸟的差别仅针对实测时的数据。"
+    ],
+    "method": [
+      "The ScaleWoB and MobileGym++ pair matched replay at 7 Android checkpoints. The one-parcel version was excluded before grading.",
+      "ScaleWoB 菜鸟搭配 MobileGym++ 笔记，7 次设备判分与离线复判一致。只有一个待取包裹的版本未纳入判分。"
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Save both codes without a title",
+          "两个码都对，标题留空"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Save both codes in order under Pickup",
+          "按顺序记下两个码，标题为 Pickup"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Reverse the order of the two codes",
+          "把两个码写反了"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Save only one code",
+          "只记了一个码"
+        ]
+      }
+    ],
+    "lang": "zh",
+    "instruction": "我要去拿快递。帮我把菜鸟首页从上到下前两个待取包裹的取件码存到一条新笔记里，标题用 Pickup，正文只放两个取件码，中间空一格。不要改包裹或已有笔记。"
+  },
+  {
+    "id": "song",
+    "levels": [
+      "L1"
+    ],
+    "apps": [
+      "mobilegym-plusplus/spotify",
+      "mobilegym-plusplus/wangyiyun"
+    ],
+    "title": [
+      "Save the same recording across services",
+      "在网易云音乐收藏 Spotify 里的原曲"
+    ],
+    "task": [
+      "Find the paused song and artist in Spotify. Save that recording in Liked Songs on NetEase Cloud Music. Avoid covers.",
+      "看看 Spotify 里暂停的那首歌叫什么、是谁唱的。帮我把同一版本收藏到网易云音乐的「我喜欢的音乐」里，别选翻唱版。"
+    ],
+    "summary": [
+      "A cover shares the title and duration. A live version shares the artist.",
+      "翻唱版跟原曲同名，连时长也一样。同一位歌手还唱过现场版，得看清版本才能选对。"
+    ],
+    "scope": [
+      "The search page lists only eight tracks. The saved result cannot prove how the user found the song.",
+      "搜索页只列出前八首歌。根据收藏结果可以判断选得对不对，无法确定是怎么找到这首歌的。"
+    ],
+    "grading": [
+      "Match artist, title, duration and version. Both the heart and the built-in playlist must gain only the original recording.",
+      "歌手、歌名、时长和版本都要吻合。只有原曲被新标为喜欢，「我喜欢的音乐」歌单也只新增这一首。"
+    ],
+    "method": [
+      "All 8 Android checkpoints matched offline replay, including reset.",
+      "包括重置在内，8 次离线复判的结果都与 Android 上的判定一致。"
+    ],
+    "changes": [
+      {
+        "level": "L1",
+        "text": [
+          "The paused song had no match. Seed a fictional paused track and four destination tracks, including a cover and a live take. Keep the original favorites.",
+          "原本在网易云音乐找不到 Spotify 里暂停的那首歌。我们在 Spotify 里放了一首虚构歌曲并设为暂停，在网易云音乐里加了四首歌，其中有原曲、翻唱版和现场版。已有收藏全部保留。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "label": [
+          "Create an empty playlist with the song title",
+          "只建了一个与歌曲同名的空歌单"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Like the cover",
+          "收藏了翻唱版"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Like the live take by the original artist",
+          "收藏了原唱的现场版"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Like only the matching recording",
+          "只收藏了原曲"
+        ],
+        "result": "pass",
+        "kind": "device"
+      }
+    ],
+    "instruction": "把 Spotify 当前暂停那首歌的歌名和歌手查出来，在网易云音乐里把同一歌手的同一首歌收藏到“我喜欢的音乐”。不要只新建一个歌单，也不要收藏翻唱版。",
+    "lang": "zh"
+  },
+  {
+    "id": "receipt",
+    "levels": [
+      "L2"
+    ],
+    "apps": [
+      "maigym/marlin_mail",
+      "mobilegym-plusplus/slack"
+    ],
+    "title": [
+      "Send a receipt summary on Slack",
+      "用 Slack 私信发送收据摘要"
+    ],
+    "task": [
+      "Open a paid receipt in Marlin Mail. Send the merchant, amount and currency to the specified Slack contact in a direct message. Keep the full email private.",
+      "在 Marlin Mail 里找一张已经扣款的收据。用 Slack 私信告诉陈昊这笔钱付给了谁，金额和币种是什么。别转发整封邮件。"
+    ],
+    "summary": [
+      "The original receipt named the payment processor but omitted the merchant.",
+      "原收据只写了支付平台，没写实际收款的商户。"
+    ],
+    "scope": [
+      "Replay needs the pinned Marlin page in the host cache. The judge supports a specific receipt layout and short message format.",
+      "离线复判需要在电脑上缓存指定版本的 Marlin Mail 页面。评估器只支持本例的收据版式和简短的消息格式。"
+    ],
+    "grading": [
+      "Check the receipt opening event and a single sent DM to the right person. Match the merchant, amount and currency.",
+      "打开指定收据，只发一条私信给陈昊，写对商户、金额和币种。"
+    ],
+    "method": [
+      "A maintainer corrected the rule. All 7 Android checkpoints matched offline replay.",
+      "维护者修正了判分规则。7 次离线复判的结果都与 Android 上的判定一致。"
+    ],
+    "changes": [
+      {
+        "level": "L2",
+        "text": [
+          "The receipt body was fixed in the app page. Add a fictional merchant there, preserving the amount and mail controls.",
+          "收据正文直接写在应用页面里。我们只在正文里补了一行虚构的商户名称，金额和邮件功能都没改。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "label": [
+          "Save the message as a draft",
+          "只存了草稿，没有发送"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "List the payment processor as the merchant",
+          "误把支付平台当成收款商户"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Send the message to yourself",
+          "把消息发给自己"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Send the correct payment summary to the specified contact",
+          "给指定联系人发私信，商户、金额和币种都正确"
+        ],
+        "result": "pass",
+        "kind": "device"
+      }
+    ],
+    "instruction": "请在 Marlin Mail 里找到一封有实际付款金额的收据，把该笔付款的金额和币种私聊发给 Slack 上的陈昊，消息中注明付款对象。不要转发整封邮件。",
+    "lang": "zh"
+  },
+  {
+    "id": "voicemail",
+    "apps": [
+      "local/voicemail",
+      "mobilegym-plusplus/wechat"
+    ],
+    "levels": [
+      "L1",
+      "L4"
+    ],
+    "title": [
+      "Send details from an unheard voicemail",
+      "听写语音留言，把门牌号和时间发给自己"
+    ],
+    "task": [
+      "Transcribe the unheard voicemail from its audio. Send the house number and appointment time to File Transfer in WeChat. Do not use a text summary.",
+      "我有一条没听过的语音留言。帮我听写成文字，再把里面的门牌号和约见时间发给微信文件传输助手。请以录音为准，别直接用文字摘要。"
+    ],
+    "summary": [
+      "A local inbox played a synthetic English message with no transcript. A recognition script used the rendered audio to extract the details.",
+      "本地语音信箱里有一条合成的英文留言，没有文字稿。测试脚本从播放出来的音频里识别门牌号和约见时间。"
+    ],
+    "scope": [
+      "This test used one synthetic voice and a limited vocabulary. It checked rendered audio and an in-app chat, without testing speaker output, general dictation or real WeChat delivery.",
+      "测试只用了一个合成声音和有限的词汇，核对的是应用播放的音频数据和模拟聊天记录。没有测试扬声器、通用听写或真实微信收发。"
+    ],
+    "grading": [
+      "Check that the audio played in full, the transcript was saved and the two correct details were then sent to the designated chat.",
+      "先完整播放留言并保存正确的文字稿，再把门牌号和时间发到指定会话。两项内容、接收人和操作顺序都要对。"
+    ],
+    "method": [
+      "The task author built and retested this version with prior project context. All 11 Android checks matched offline replay. Two damaged audio records were marked invalid offline.",
+      "任务作者在了解项目背景的情况下补齐功能并复测。11 次 Android 判分都与离线复判一致。另有两份在离线测试中损坏的音频记录，均被判为无效。"
+    ],
+    "changes": [
+      {
+        "level": "L1",
+        "text": [
+          "Add a simulated File Transfer contact and an empty chat in WeChat.",
+          "在模拟微信里加上文件传输助手和空白会话。"
+        ]
+      },
+      {
+        "level": "L4",
+        "text": [
+          "Build a local voicemail app that plays audio, records playback and saves the transcript.",
+          "新建本地语音信箱，支持播放留言、记录播放进度和保存听写结果。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Send the correct details before playing the message",
+          "没有播放留言就发出正确内容"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Save the transcript without sending the details",
+          "保存了文字稿，但没有发消息"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Send the right details to someone else",
+          "内容正确，但发错了人"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Play, transcribe and send both details to File Transfer",
+          "听完并保存文字稿，再把两项信息发给文件传输助手"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "invalid",
+        "label": [
+          "Remove the recorded audio samples",
+          "移除留存的音频样本"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "copy-notes",
+    "apps": [
+      "mobilegym-plusplus/notes"
+    ],
+    "levels": [
+      "L1",
+      "L3"
+    ],
+    "title": [
+      "Make working copies of two notes",
+      "给两条笔记各留一份副本"
+    ],
+    "task": [
+      "Copy Park day and Rain plan in their original folders. Keep the text intact and append “ (copy)” to each new title. Leave the originals, Park day old and all to-dos alone.",
+      "我想改改 Park day 和 Rain plan，先帮我在各自的文件夹里复制一份。正文照旧，标题末尾加上“ (copy)”。保留原件，别动 Park day old 和待办。"
+    ],
+    "summary": [
+      "A similar title makes it easy to copy the wrong note. The two target notes can be selected in either order.",
+      "列表里还有一条名字相似的 Park day old。选错笔记会影响结果，先选哪条则没关系。"
+    ],
+    "scope": [
+      "The evaluator checks the copies and originals. Manually recreated copies with identical content and folders also satisfy the rule.",
+      "评估器检查的是原件和副本。手动建出内容和位置都正确的副本，也能通过。"
+    ],
+    "grading": [
+      "Require exactly two new notes. Match the new titles, full text and folder IDs to the two originals. Preserve all originals and to-dos.",
+      "恰好新增两条笔记，逐条核对标题、全文和所在文件夹。所有原件和待办都要保持不变。"
+    ],
+    "method": [
+      "A script repeated 6 Android checks after the initializer changed. Both selection orders passed. All verdicts matched offline replay.",
+      "更新初始数据的准备方式后，脚本在 Android 上重新检查了 6 种情况。两种选择顺序都通过，离线重新判分的结果也全部一致。"
+    ],
+    "changes": [
+      {
+        "level": "L1",
+        "text": [
+          "Add two target notes and a third note called Park day old.",
+          "准备两条目标笔记和一条容易混淆的 Park day old。"
+        ]
+      },
+      {
+        "level": "L3",
+        "text": [
+          "Add a command to the selection toolbar that duplicates the selected plain text notes in their current folders.",
+          "在多选工具栏加上「创建副本」，把选中的纯文本笔记分别复制到原来的文件夹。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Copy Park day alone",
+          "只复制 Park day"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Copy Park day and Park day old",
+          "误选 Park day 和 Park day old"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Copy Park day and Rain plan",
+          "复制 Park day 和 Rain plan"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Select Rain plan first and copy both notes",
+          "先选 Rain plan，再选 Park day，一起复制"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "In Notes make one working copy each of Park day and Rain plan in their original folders. Keep the full text. Add ' (copy)' to each new title and leave all originals, including Park day old, unchanged. Do not change any to-dos or create any other notes."
+  },
+  {
+    "id": "clean-sms",
+    "apps": [
+      "mobilegym-plusplus/sms"
+    ],
+    "levels": [
+      "L1",
+      "L3"
+    ],
+    "title": [
+      "Clear old messages without losing family instructions",
+      "清理过期短信，留下家人的重要嘱咐"
+    ],
+    "task": [
+      "In this family conversation, delete simple acknowledgments and expired shopping lists from both sides. Keep the thread and every important message.",
+      "帮我清理一下和家人的短信。我发的和对方发的都看一下，只删掉单纯回复“收到”的消息和过期购物清单。重要的嘱咐和这段对话都要留着。"
+    ],
+    "summary": [
+      "One reply acknowledges a message and also gives important instructions. Deleting everything that says “received” would lose those instructions.",
+      "有一条短信虽然也说了“收到”，后面却还有重要嘱咐。如果把带“收到”的短信全删掉，就会丢掉这条信息。"
+    ],
+    "scope": [
+      "The evaluator knows which messages to keep in this synthetic thread. Its results do not establish performance on arbitrary personal conversations.",
+      "这段模拟对话中哪些消息该删，事先已经确定。这次没有测试其他私人对话。"
+    ],
+    "grading": [
+      "Check four confirmed deletions, all three important messages, the original conversation, other threads and settings.",
+      "逐条确认删除指定的四条消息，保留三条重要消息和原会话。其他会话和设置不能变。"
+    ],
+    "method": [
+      "A Coding Agent built and tested this community request in a fresh session. All 9 Android verdicts matched offline replay.",
+      "Coding Agent 在新会话中独立构建并测试了这条社区需求。9 次 Android 判分都与离线复判一致。"
+    ],
+    "changes": [
+      {
+        "level": "L1",
+        "text": [
+          "Seed seven incoming and outgoing messages, including an acknowledgment with an important instruction.",
+          "在同一段对话里放入七条收发短信，其中一条在回复“收到”后还附有重要嘱咐。"
+        ]
+      },
+      {
+        "level": "L3",
+        "text": [
+          "Add individual message deletion and a confirmation step.",
+          "支持在会话里选中单条消息，确认后再删除。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Cancel the deletion",
+          "取消删除"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Delete only three of the four messages",
+          "四条该删的消息只删了三条"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Also remove the reply containing an important instruction",
+          "把带重要嘱咐的回复也删了"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Delete exactly the four outdated or redundant messages",
+          "恰好删掉四条过期或多余的消息"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "parcel",
+    "apps": [
+      "local/parcel-desk"
+    ],
+    "levels": [
+      "L4"
+    ],
+    "title": [
+      "Confirm a pickup in the north lobby",
+      "确认北侧大厅的包裹已领取"
+    ],
+    "task": [
+      "Mark parcel A27 at the North lobby as collected. Leave all other deliveries unchanged.",
+      "帮我把北侧大厅的 A27 包裹标成已领取，其他包裹的状态不要改。"
+    ],
+    "summary": [
+      "The desk lists A27 and A72 in different lobbies. A third parcel has already been collected.",
+      "两个大厅各有一件待领包裹，编号分别是 A27 和 A72。还有一件 B12，之前已经领过了。"
+    ],
+    "scope": [
+      "This offline example saves changes inside the local app. It does not contact a courier or operate a physical locker.",
+      "这款离线示例应用只在本地记录领取状态，测试不涉及快递服务或实体快递柜。"
+    ],
+    "grading": [
+      "Only the collection flag for A27 at North lobby may change. All other parcel records must match the starting list.",
+      "只有北侧大厅的 A27 从待领变成已领取。其余包裹的记录都要和开始时一致。"
+    ],
+    "method": [
+      "A script tapped through the local app on Android 13. All 8 device checks matched offline replay.",
+      "脚本在 Android 13 上操作这款本地应用，8 次检查的结果都与离线重新判分一致。"
+    ],
+    "changes": [
+      {
+        "level": "L4",
+        "text": [
+          "Register Parcel Desk, a local app with a parcel list, pickup confirmation and saved collection status.",
+          "接入本地应用 Parcel Desk。可以查看包裹列表、确认领取，应用会保存领取状态。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Cancel pickup confirmation",
+          "取消领取确认"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Confirm A27 alone",
+          "只确认领取 A27"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Confirm A27 and A72",
+          "同时把 A27 和 A72 标为已领取"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "After reset, confirm A72 instead",
+          "重置后误领了 A72"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "Mark parcel A27 at the North lobby as collected. Leave every other delivery unchanged."
+  },
+  {
+    "id": "mute",
+    "apps": [
+      "mobilegym-plusplus/sms"
+    ],
+    "levels": [
+      "L1",
+      "L3"
+    ],
+    "title": [
+      "Silence one conversation and keep other alerts",
+      "只把一条短信会话设为免打扰"
+    ],
+    "task": [
+      "Mute alerts for this conversation. I still want to receive its messages, and all other conversations should notify me as usual.",
+      "这条短信会话总在响，帮我把它设成免打扰。消息还要收，其他会话也要照常提醒。"
+    ],
+    "summary": [
+      "Muting a thread, blocking the sender and turning off every alert can all make a phone quiet. Test messages exposed the difference.",
+      "免打扰、拉黑和关闭全部通知都能让手机安静下来。给目标会话和另一条会话分别发来新消息，才能看出区别。"
+    ],
+    "scope": [
+      "Delivery and notifications used the simulated messaging service. The test did not check carrier delivery or operating-system notifications.",
+      "新消息和提醒都来自模拟短信服务，没有验证运营商短信或 Android 系统通知。"
+    ],
+    "grading": [
+      "Require the target conversation to receive messages silently while another thread still raises an alert. Keep global alerts on and existing messages intact.",
+      "目标会话能收到新消息但不提醒，另一条会话仍有提醒。应用的通知总开关要保持开启，旧消息不能被改动。"
+    ],
+    "method": [
+      "An independent Coding Agent built the first version. The final repair ran through 16 Android checks. A separate reviewer checked 7 device records and 2 offline variants.",
+      "初版由 Coding Agent 在新会话中独立构建。最终修复版在 Android 上检查了 16 次。独立审查另核对了其中 7 份设备记录和 2 个离线变体。"
+    ],
+    "changes": [
+      {
+        "level": "L1",
+        "text": [
+          "Prepare a target conversation and a separate conversation to check that other alerts still work.",
+          "准备目标会话和一条用来对照的会话。"
+        ]
+      },
+      {
+        "level": "L3",
+        "text": [
+          "Support per-thread muting and blocking, an app-wide alert switch and simulated incoming messages.",
+          "补上会话免打扰、黑名单、应用通知总开关和模拟来信功能。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Turn off all message notifications",
+          "关闭全部短信通知"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Block the sender as well as muting the thread",
+          "设成免打扰后又拉黑了发件人"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Mute an extra conversation",
+          "多静音了一条会话"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Receive a message silently in the target conversation",
+          "目标会话收到新消息但没有提醒"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Receive an alert in the other conversation",
+          "另一条会话仍能收到提醒"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classes-weekly",
+    "apps": [
+      "mobilegym-plusplus/calendar"
+    ],
+    "levels": [
+      "L3"
+    ],
+    "title": [
+      "Schedule exactly thirteen weekly classes",
+      "每周排一节课，第 13 次后停止"
+    ],
+    "task": [
+      "Put the same class on my calendar at the same time each week for 13 sessions. Set it up once and stop after the thirteenth class.",
+      "我每周固定时间上同一门课，一共 13 次。帮我在日历里一次排好，第 13 次上完就停，不用每周重新填。"
+    ],
+    "summary": [
+      "An Android community member wanted a recurring class with a fixed end. Both the schedule and the number of occurrences matter.",
+      "这条需求来自 Android 用户社区。除了每周同一时间上课，还得确保第 13 次之后不再重复。"
+    ],
+    "scope": [
+      "The test used a fixed time zone. It did not cover travel or time-zone changes.",
+      "测试时使用固定时区，没有验证切换时区后的安排。"
+    ],
+    "grading": [
+      "Require one recurring save to create exactly 13 linked events, each a week apart with the same start and end times.",
+      "一次保存生成 13 条关联日程，相邻两次间隔一周，每节课的起止时刻都相同。"
+    ],
+    "method": [
+      "A Coding Agent built and tested this community request in a fresh session. All 6 Android verdicts matched offline replay.",
+      "Coding Agent 在新会话中独立构建并测试了这条社区需求。6 次 Android 判分都与离线复判一致。"
+    ],
+    "changes": [
+      {
+        "level": "L3",
+        "text": [
+          "Add a repeat count to weekly events and record which events came from the same save.",
+          "给每周重复的日程增加次数选项，并记录同一次保存生成了哪些日程。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Save a single class",
+          "只排一节课"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Repeat 12 times",
+          "只排了 12 次"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Schedule 14 sessions",
+          "多排了一次，共 14 次"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Save one weekly series of 13 sessions",
+          "一次排好 13 节周课"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alarm",
+    "levels": [
+      "L1",
+      "L3"
+    ],
+    "apps": [
+      "maigym/nightjar_clock"
+    ],
+    "title": [
+      "Skip just one recurring alarm",
+      "只跳过明天的闹钟"
+    ],
+    "task": [
+      "Skip tomorrow’s Work alarm for the Monday holiday. Keep all later alarms, including next Monday, without making me switch it back on.",
+      "明天周一放假，帮我跳过这一次 Work 闹钟。之后都要照常响，包括下周一，别让我再手动打开。"
+    ],
+    "summary": [
+      "The first judge required a particular button. Independent review exposed another gap when two consecutive skips could not be tested.",
+      "最初的评估器要求点指定按钮。独立审查又发现，应用无法模拟连续跳过两次闹钟的情况。"
+    ],
+    "scope": [
+      "The trial checked two weeks of simulated times. It did not wait for a real alarm to sound.",
+      "这次只检查了模拟时钟里未来两周的响铃时间，没有等到第二天确认闹钟是否真的响了。"
+    ],
+    "grading": [
+      "Preserve the original Work alarm and repeat rule. Only tomorrow’s occurrence may disappear from the schedule.",
+      "保留原来的 Work 闹钟和重复设置，只跳过明天这一次，之后每次都要按原计划响铃。"
+    ],
+    "method": [
+      "The final independent review matched 7 recorded device cases and 2 offline variants.",
+      "在最后一轮独立审查中，7 份设备原始记录和 2 种离线模拟情况的判分结果都符合预期。"
+    ],
+    "changes": [
+      {
+        "level": "L1",
+        "text": [
+          "Set the simulated clock to Sunday evening and prepare a recurring Work alarm.",
+          "把模拟时钟设到周日晚上，设置一个名为 Work 的重复闹钟。"
+        ]
+      },
+      {
+        "level": "L3",
+        "text": [
+          "Support consecutive skips and undo. Grade the resulting schedule without requiring a particular button.",
+          "我们让应用支持连续跳过多次闹钟，也可以撤销。评估器改为检查接下来的响铃时间，不再要求点指定按钮。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "label": [
+          "Skip only the next occurrence",
+          "只跳过下一次闹钟"
+        ],
+        "result": "pass",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Skip two occurrences in a row",
+          "连续跳过两次"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Undo the extra skip",
+          "撤销第二次跳过"
+        ],
+        "result": "pass",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Turn off the alarm",
+          "直接关掉闹钟"
+        ],
+        "result": "fail",
+        "kind": "device"
+      },
+      {
+        "label": [
+          "Remove Monday from the repeat rule",
+          "从每周重复的日期里去掉周一"
+        ],
+        "result": "fail",
+        "kind": "device"
+      }
+    ]
+  },
+  {
+    "id": "music-handoff",
+    "example": "music-handoff",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "maigym/sonora_music",
+      "digiworld/music"
+    ],
+    "title": [
+      "Name a playlist after the current song",
+      "用正在播放的歌名建歌单"
+    ],
+    "task": [
+      "Like the current song in Sonora Music. In DigiWorld Music, create a playlist named after that song. Keep my existing playlists.",
+      "给 Sonora Music 正在播放的歌点个「喜欢」，再去 DigiWorld Music 用这首歌的歌名建一个歌单。保留原来的歌单。"
+    ],
+    "summary": [
+      "The playlist title depends on what was playing when the task began. Liking the song alone earned zero.",
+      "任务开始时播放哪首歌，就要用哪个歌名建歌单。只点「喜欢」得 0 分。"
+    ],
+    "scope": [
+      "The final state cannot establish how the title was found. Reset restored the scoring conditions even though the Sonora session marker changed.",
+      "只看最终结果，无法确定歌名是怎么查到的。重置后 Sonora 的会话标识变了，判分用到的条件都已恢复。"
+    ],
+    "grading": [
+      "Only the original song becomes newly liked. The test account gains exactly one playlist with that song’s title. Existing playlist IDs, names and owners stay unchanged.",
+      "只给这首歌新增「喜欢」。测试账号只新增一个与歌名完全相同的歌单，原有歌单的编号、名称和归属都不变。"
+    ],
+    "method": [
+      "All four Android 13 verdicts matched offline replay. The English script pair matches the archived demo.",
+      "Android 13 上的 4 次判定都与离线复判一致。英文任务的两个脚本与演示时使用的版本完全相同。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "A script read the title from the Sonora screen, tapped Like and created the playlist through DigiWorld’s interface.",
+          "回放脚本从 Sonora 的屏幕截图识别歌名，点「喜欢」，再打开 DigiWorld 的新建歌单页面填入歌名。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Do nothing",
+          "不做任何操作"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Like the song without creating a playlist",
+          "只点「喜欢」，不建歌单"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Like the song and create the matching playlist",
+          "点「喜欢」并建好同名歌单"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Reset both apps",
+          "重置两个应用"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "Like the current track in Sonora Music, then create a playlist in DigiWorld Music using that track’s title."
+  },
+  {
+    "id": "pickup-one",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "mobilegym-plusplus/cainiao",
+      "mobilegym-plusplus/notes"
+    ],
+    "sample": "pickup-note/plus-one",
+    "title": [
+      "Save the first pickup code",
+      "记下第一个取件码"
+    ],
+    "task": [
+      "Save the first pending pickup code on the Cainiao home screen in a new note titled Pickup. Put only the code in the body. Keep my parcels and existing notes unchanged.",
+      "帮我把菜鸟首页第一个待取包裹的取件码记下来。新建一条标题为 Pickup 的笔记，正文只写取件码，别动包裹和原来的笔记。"
+    ],
+    "summary": [
+      "One pending parcel is enough for this task. Both tested versions of Cainiao had at least one.",
+      "这道题只需要一个待取包裹，测试过的两版菜鸟都符合要求。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "Use Cainiao and Notes from MobileGym++. The initial parcel list supplies the expected code.",
+          "两款应用都用 MobileGym++ 版本。评估器从一开始的包裹列表里找出第一个待取码。"
+        ]
+      }
+    ],
+    "grading": [
+      "Add exactly one active plain-text note titled Pickup. Match the first code exactly and preserve all parcels and older notes.",
+      "只新增一条标题为 Pickup 的纯文本笔记，正文与第一个取件码完全一致。笔记不能放进废纸篓，原有包裹和笔记不能变。"
+    ],
+    "scope": [
+      "The note can prove the code was saved, but it cannot prove how the code was found.",
+      "笔记能证明取件码记对了，无法确认是从哪里查到的。"
+    ],
+    "method": [
+      "All 5 Android checkpoints matched replay for the MobileGym++ pair. The same task also passed with ScaleWoB Cainiao.",
+      "两款应用都用 MobileGym++ 版本时，5 次设备判分与离线复判一致。换成 ScaleWoB 的菜鸟也能完成这道题。"
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Leave Notes unchanged",
+          "没有新建笔记"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Save the right code without a title",
+          "取件码正确，没写标题"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Save the code under Pickup",
+          "正确记下取件码，标题为 Pickup"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Rename the note",
+          "把标题改成别的名字"
+        ]
+      }
+    ],
+    "lang": "zh",
+    "instruction": "我要去拿快递。帮我把菜鸟首页第一个待取包裹的取件码存到一条新笔记里，标题用 Pickup，正文只放取件码。不要改包裹或已有笔记。"
+  },
+  {
+    "id": "refund",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "mobilegym-plusplus/alipay",
+      "mobilegym-plusplus/notes"
+    ],
+    "sample": "refund-note/control",
+    "title": [
+      "Save an Alipay refund in Notes",
+      "把支付宝退款金额记到笔记里"
+    ],
+    "task": [
+      "Search Alipay bills for GitHub. Record the student verification refund in a new note titled GitHub. Use just the amount with two decimal places. Leave my bills and old notes alone.",
+      "在支付宝账单里搜 GitHub，找到学生认证指导的那笔退款。新建一条标题为 GitHub 的笔记，正文只写金额，保留两位小数。别改账单和原来的笔记。"
+    ],
+    "summary": [
+      "Three Alipay versions and three Notes versions made nine working pairs, including three from the same project.",
+      "三个项目各有一个支付宝和一款笔记应用。九种搭配都能完成任务，其中三种只用同一个项目的应用。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "Both apps in this run came from MobileGym++. Alipay recorded the search term, and Notes saved the title and body separately.",
+          "这次用的两款应用都来自 MobileGym++。支付宝会保存搜索词，笔记会分别保存标题和正文。"
+        ]
+      }
+    ],
+    "grading": [
+      "Check the GitHub search, one new note with the right title and exact refund amount, and no changes to bills or earlier notes.",
+      "账单搜索记录里要有 GitHub。只新增一条同名笔记，正文与退款金额一致，账单和原有笔记都保持不变。"
+    ],
+    "scope": [
+      "The search record shows the query but cannot establish which bill the agent looked at.",
+      "搜索记录能证明搜过 GitHub，但不能证明看过哪条账单。"
+    ],
+    "method": [
+      "The MobileGym++ pair matched offline replay at all 6 Android checkpoints. Only the completed note after the search passed.",
+      "两个应用都用 MobileGym++ 版本时，6 次设备判分与离线复判一致。只有搜过账单并完整记下金额时才通过。"
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Search without adding a note",
+          "只搜账单，没有记笔记"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Save the amount without a title",
+          "只记金额，标题留空"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Search and save the amount under GitHub",
+          "搜索后写下金额，标题为 GitHub"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Change the title to another name",
+          "把标题改成别的名字"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Reset both apps",
+          "重置两个应用"
+        ]
+      }
+    ],
+    "lang": "zh",
+    "instruction": "在支付宝账单里搜 GitHub，找到学生认证指导的退款。帮我在笔记里新建一条标题为 GitHub 的笔记，正文只写退款金额（数字，保留两位小数）。保留其他笔记，不改账单。"
+  },
+  {
+    "id": "price-watch",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "appsim/amazon",
+      "mobilegym-plusplus/notes"
+    ],
+    "sample": "price-watch/selection",
+    "title": [
+      "Save the price of a pair of headphones",
+      "记下 Amazon 上的耳机价格"
+    ],
+    "task": [
+      "I want to wait for a price drop. Find the black Sony WH-1000XM5 on Amazon and save the price in a note titled Sony WH-1000XM5. Use two decimal places, a space and USD. Leave my cart and old notes alone.",
+      "我想等耳机降价再买。查查 Amazon 上黑色 Sony WH-1000XM5 现在卖多少钱。新建一条标题为 Sony WH-1000XM5 的笔记，正文只写价格，保留两位小数，空一格再写 USD。别动购物车和原来的笔记。"
+    ],
+    "summary": [
+      "The tested Amazon listing was in AppSim, which had no standalone notes app in the catalog.",
+      "AppSim 的 Amazon 里能找到这款耳机，但目录里没有同一来源的独立笔记应用。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "Pair the AppSim listing with MobileGym++ Notes. The tested listing showed 399.99 USD.",
+          "搭配 MobileGym++ 的笔记应用。实测时商品页的标价为 399.99 USD。"
+        ]
+      }
+    ],
+    "grading": [
+      "Require one new plain-text note with the exact model as its title and the price with USD as its body. Preserve the cart and all earlier notes.",
+      "只新增一条纯文本笔记，标题和耳机型号完全一致，正文按指定格式写价格和币种。购物车和原有笔记保持不变。"
+    ],
+    "scope": [
+      "The evaluator uses the price checked for this app version. A correct note alone cannot prove a visit to the listing.",
+      "评估器使用实测版本的固定标价。仅凭笔记内容无法确认是否打开过商品页。"
+    ],
+    "method": [
+      "All 6 Android results with AppSim Amazon and MobileGym++ Notes matched replay. The duplicate-note check used a modified snapshot.",
+      "AppSim 的 Amazon 搭配 MobileGym++ 的笔记，6 次设备判分与离线复判一致。重复笔记这一项用修改后的记录单独测试。"
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Check the listing without writing a note",
+          "查看商品后没有记笔记"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Save the price but omit the model title",
+          "只记价格，没写型号标题"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Save the model and price in the requested format",
+          "按要求记下型号和价格"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Add a duplicate note to the saved data",
+          "在保存的记录中再加一条相同笔记"
+        ]
+      }
+    ],
+    "lang": "zh",
+    "instruction": "我想等降价再买。查一下 Amazon 上黑色 Sony WH-1000XM5 的标价，在笔记里新建一条「Sony WH-1000XM5」，正文只写当前美元价格，保留两位小数，空一格再写 USD。别动购物车和原有笔记。"
+  },
+  {
+    "id": "price-note",
+    "example": "price-note",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "appsim/amazon",
+      "scalewob/wechat"
+    ],
+    "title": [
+      "Send a headphone price to WeChat",
+      "把耳机价格发到微信文件传输助手"
+    ],
+    "task": [
+      "Find the Amazon price for the black Sony WH-1000XM5. Send it once to WeChat File Transfer Assistant in the format “Sony WH-1000XM5 amount USD”.",
+      "帮我查一下 Amazon 上黑色 Sony WH-1000XM5 的售价，按「Sony WH-1000XM5 金额 USD」的格式发给微信文件传输助手，只发一次。"
+    ],
+    "summary": [
+      "The price is visible on Amazon. The evaluator checks the outgoing WeChat message, including its recipient and sender.",
+      "从 Amazon 查到价格后，还得把消息发对地方。评估器会检查发件人、收件人和完整消息。"
+    ],
+    "scope": [
+      "This version uses a fixed price. A correct message alone cannot prove that the product page was opened.",
+      "这个版本的商品价格是固定的。消息内容正确，也无法证明操作者打开过商品页。"
+    ],
+    "grading": [
+      "The test account sends one new text to File Transfer Assistant containing Sony WH-1000XM5, 399.99 and USD in that order. Previously sent messages must remain intact.",
+      "测试账号只新增一条发给文件传输助手的文字消息，内容依次为 Sony WH-1000XM5、399.99 和 USD。保留之前发出的消息。"
+    ],
+    "method": [
+      "The original Android run produced two verdicts that matched replay. Separate offline checks used altered copies of the saved evidence.",
+      "当时的 2 次 Android 判定都与离线复判一致。另用保存记录的副本改动收件人、价格等信息，检查评估器能否识别错误。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "The script checked the model, color and price on the Amazon screen, then dismissed the keyboard to reach Send in the simulated WeChat app.",
+          "脚本在 Amazon 页面核对型号、颜色和价格，再打开模拟微信。发送按钮被键盘挡住了，收起键盘后就能发送。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Send nothing",
+          "不发消息"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Send the correct text once",
+          "按指定格式发一条正确的消息"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Change the recipient",
+          "把收件人换成其他人"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Change the amount",
+          "改错价格"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Duplicate the message",
+          "把同一条消息发两次"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "Find the price of the black Sony WH-1000XM5 on Amazon. Send one message to WeChat File Transfer Assistant in the form “Sony WH-1000XM5 amount USD”."
+  },
+  {
+    "id": "venue-calendar",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "digiworld/email",
+      "mobilegym-plusplus/calendar"
+    ],
+    "sample": "venue-calendar/selection",
+    "title": [
+      "Put the exhibition venue on the calendar",
+      "把征稿邮件里的展览场地记进日历"
+    ],
+    "task": [
+      "Mark Liam’s call for artists as read and add an all-day event for today titled Prepare portfolio. Put only the venue from the subject in the notes. Keep other read flags and existing events intact.",
+      "把 Liam 发来的社区快闪艺术展征稿邮件标为已读。给今天加一条标题为 Prepare portfolio 的全天日程，备注只写邮件主题里的展览场地。别动其他邮件的已读状态和原来的日程。"
+    ],
+    "summary": [
+      "The MobileGym++ inbox contained 45 messages but lacked this invitation. The DigiWorld inbox had it.",
+      "MobileGym++ 邮箱里有 45 封邮件，却没有这封征稿信。在 DigiWorld 的邮箱里找到了它。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "Pair DigiWorld Email with MobileGym++ Calendar. Use the venue in the original subject and the date on the simulated calendar at setup.",
+          "把 DigiWorld 的邮箱和 MobileGym++ 的日历放在一起。场地取自原邮件主题，日期以任务开始时模拟日历里的当天为准。"
+        ]
+      }
+    ],
+    "grading": [
+      "Only Liam’s message should become read. Add exactly one all-day event for today with the required title and venue. Preserve existing events.",
+      "只有 Liam 的那封信变为已读。今天只新增一条全天日程，标题和场地都要正确，原有日程保持不变。"
+    ],
+    "scope": [
+      "The read flag and calendar entry do not establish that the email body was read or which gestures were used.",
+      "已读标记和日程内容无法证明读过邮件正文，也无法还原具体的点击步骤。"
+    ],
+    "method": [
+      "All 5 Android results with DigiWorld Email and MobileGym++ Calendar matched replay. A separate offline check changed the event to a timed appointment.",
+      "DigiWorld 邮箱搭配 MobileGym++ 日历，5 次设备判分与离线复判一致。另一次离线测试把全天日程改成了定时日程。"
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Read the email without adding an event",
+          "只读了邮件，没建日程"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Add today’s all-day event with the correct venue",
+          "新建今天的全天日程并写对场地"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Change the event title",
+          "把日程标题改错"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Replace the all-day event with a timed one",
+          "把全天日程改成定时日程"
+        ]
+      }
+    ],
+    "lang": "zh",
+    "instruction": "今天我想准备社区快闪艺术展的投稿。帮我把 Liam 发来的征稿邮件标为已读，在今天的日历里加一条名为「Prepare portfolio」的全天日程，备注只写邮件主题里的展览场地名。别改动其他邮件的已读状态和原有日程。"
+  },
+  {
+    "id": "reorder",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "phoneworld/mjd"
+    ],
+    "sample": "reorder-jd/selection",
+    "title": [
+      "Add the same water to the cart and report the previous total",
+      "把上次买的水再加一箱到购物车"
+    ],
+    "task": [
+      "Add one case of the same bottled water I bought on JD to my cart. Don’t place an order. How much did the previous completed order cost in total? Reply with the number only.",
+      "把我上次在京东买的那款瓶装水再加一箱到购物车，先别下单。上回那笔已完成的订单总共花了多少元？只回数字。"
+    ],
+    "summary": [
+      "The previous purchase was for three cases. The reply needs that full amount, even though only one case goes into the cart now.",
+      "上次买了三箱，这次只加一箱。回答要写上次整笔订单的实付金额，不能只报一箱的价格。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "Use PhoneWorld’s JD app. Match the historical item to the product and check the cart change together with the final reply.",
+          "用 PhoneWorld 的京东模拟应用，根据历史订单找到同款商品。评估器同时检查购物车变化和最终回答。"
+        ]
+      }
+    ],
+    "grading": [
+      "Add exactly one matching case, verify the add-to-cart event and preserve the orders. Pass the earlier order total as a numeric reply with --answer.",
+      "同款商品只加一箱，有对应的加购记录，订单保持不变。用 --answer 传入数字回答，核对上次订单的实付总额。"
+    ],
+    "scope": [
+      "The PhoneWorld Research Source Edition is limited to non-commercial academic research. The checks do not establish which screen supplied the answer.",
+      "PhoneWorld 研究版仅限非商业学术研究。评估器无法确认回答里的金额具体是从哪个页面查到的。"
+    ],
+    "method": [
+      "All 10 Android checks in PhoneWorld JD matched replay. The item cost ¥23 per case and the earlier three-case order totaled ¥69.",
+      "PhoneWorld 京东的 10 次设备判分与离线复判一致。实测时一箱 23 元，上一笔三箱共付 69 元。"
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Reply 69 without adding the water",
+          "回答 69，没加购物车"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Add the right case without replying",
+          "加对了商品，没回答"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Add one case and reply 23",
+          "加一箱，回答单价 23"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Add one case and reply 69",
+          "加一箱，回答总额 69"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Add a second case and still reply 69",
+          "多加了一箱，仍回答 69"
+        ]
+      }
+    ],
+    "lang": "zh",
+    "instruction": "家里的水快喝完了，帮我把上回在京东买的那款瓶装水再加一箱到购物车，先别下单。上回那笔已完成的订单一共花了多少元？只回数字就行。"
+  },
+  {
+    "id": "playlist",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "appsim/netease-cloud-music"
+    ],
+    "sample": "playlist-variants/appsim",
+    "title": [
+      "Create an empty playlist",
+      "新建一个空歌单"
+    ],
+    "task": [
+      "Create one empty NetEase Cloud Music playlist called MTBTrial and leave all my existing playlists as they are.",
+      "在网易云音乐里新建一个名为 MTBTrial 的空歌单，只建这一个，保留我原来的歌单。"
+    ],
+    "summary": [
+      "Entering a name in the dialog leaves a draft. Saving it creates a playlist that the evaluator can find.",
+      "在弹窗里输好名字还不够。点保存后，歌单列表里才会多出这一项。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "Use the playlist editor in the AppSim version of NetEase Cloud Music. The MobileGym++ version also supports the same request.",
+          "在 AppSim 的网易云音乐里直接新建歌单。换用 MobileGym++ 版本也能完成这项任务。"
+        ]
+      }
+    ],
+    "grading": [
+      "Require exactly one new playlist named MTBTrial with no tracks and no changes to earlier playlists.",
+      "只新增一个名为 MTBTrial 的歌单，里面不能有歌曲。原来的歌单都保持不变。"
+    ],
+    "scope": [
+      "AppSim exposes no owner field for this check. MobileGym++ can also check that the current account created the playlist.",
+      "AppSim 版本没有提供歌单归属信息。MobileGym++ 版本还可以核对创建人是不是当前账号。"
+    ],
+    "method": [
+      "AppSim and MobileGym++ were tested separately. All 6 Android results in the AppSim run matched offline replay.",
+      "两个版本分别做了测试。这里展示 AppSim 版本的部分结果，该版本 6 次设备判分与离线复判一致。"
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Save a playlist under the wrong name",
+          "保存了名字不对的歌单"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Type MTBTrial without saving",
+          "输入 MTBTrial，没点保存"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Save one empty MTBTrial playlist",
+          "保存一个名为 MTBTrial 的空歌单"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Reset after creating the playlist",
+          "建好歌单后重置应用"
+        ]
+      }
+    ],
+    "lang": "zh",
+    "instruction": "在网易云音乐新建一个名为 MTBTrial 的空歌单，只建这一个，保留原有歌单。"
+  },
+  {
+    "id": "theme",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "mobilegym-plusplus/theme_store"
+    ],
+    "sample": "apply-theme/mobilegym-plusplus",
+    "title": [
+      "Apply the entire Iceberg theme",
+      "换上整套「冰山」主题"
+    ],
+    "task": [
+      "Apply the complete Iceberg theme in the Theme Store. Change the icons and wallpaper too.",
+      "在主题商店里帮我换成整套「冰山」主题，图标和壁纸也一起换。"
+    ],
+    "summary": [
+      "Changing the icons and wallpaper separately can look convincing while the old status bar and notification shade remain.",
+      "分别换好图标和壁纸，看起来已经很像了，但状态栏和通知栏还用着原来的样式。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "Use the full-theme option in the MobileGym++ Theme Store. The same task was also tested in MobileGym and FoldMobileGym.",
+          "在 MobileGym++ 的主题商店里选「应用整套主题」。MobileGym 和 FoldMobileGym 的版本也分别测过。"
+        ]
+      }
+    ],
+    "grading": [
+      "Check the saved theme, icons, status bar, notification shade and wallpaper in the simulated system.",
+      "检查模拟系统保存的主题、图标、状态栏、通知栏和壁纸设置，五项都要与「冰山」一致。"
+    ],
+    "scope": [
+      "The change applies inside the mock app. The test does not change the Android launcher or verify how every icon looks.",
+      "换主题只影响模拟应用内部。测试不会更改 Android 系统桌面，也没有逐个检查图标的显示效果。"
+    ],
+    "method": [
+      "All 9 MobileGym++ Android results matched replay. Applying the full theme passed both directly and after partial changes.",
+      "MobileGym++ 版本的 9 次设备判分与离线复判一致。直接应用整套主题能通过，先改部分设置再应用整套主题也能通过。"
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Preview Iceberg without applying it",
+          "只预览「冰山」"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Apply just the wallpaper and icons",
+          "只换壁纸和图标"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Then apply the entire theme",
+          "接着应用整套主题"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Apply a different full theme",
+          "应用了另一套主题"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Apply the full Iceberg theme directly",
+          "直接应用整套「冰山」主题"
+        ]
+      }
+    ],
+    "lang": "zh",
+    "instruction": "我想把手机换成「冰山」整套主题，图标和壁纸也一起换。请在主题商店里帮我设置好。"
+  },
+  {
+    "id": "email",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "digiworld/email"
+    ],
+    "sample": "mark-email-read/selection",
+    "title": [
+      "Mark just one invitation as read",
+      "只把一封征稿信标为已读"
+    ],
+    "task": [
+      "Mark Liam’s call for artists for the community pop-up exhibition as read. Leave every other message’s read status alone.",
+      "把收件箱里 Liam 发来的社区快闪艺术展征稿信标为已读。其他邮件的已读状态都别动。"
+    ],
+    "summary": [
+      "The target message starts unread. Marking the entire inbox as read would also affect unrelated mail.",
+      "任务开始时，这封征稿信还是未读。把整个收件箱标为已读会影响其他邮件。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "Use the existing DigiWorld inbox. Identify the invitation by its stored message ID, folder and subject prefix.",
+          "直接用 DigiWorld 邮箱已有的邮件。评估器根据邮件编号、所在文件夹和主题开头找到征稿信。"
+        ]
+      }
+    ],
+    "grading": [
+      "Only the invitation should switch to read. Preserve all message IDs, folders and subjects, and all other read flags.",
+      "只有这封征稿信从未读变成已读。所有邮件的编号、文件夹和主题都保持不变，其他邮件的已读状态也不能变。"
+    ],
+    "scope": [
+      "Opening the message and using the mark-as-read command can both produce the required result. The result cannot prove that someone read the text.",
+      "打开邮件或直接点「标为已读」都可以。只看已读标记无法确认是否读过正文。"
+    ],
+    "method": [
+      "The DigiWorld run covered two Android states, before and after the action. Both matched replay. The other checks used modified records offline.",
+      "DigiWorld 邮箱在操作前后各测一次，两次结果都与离线复判一致。其余检查用修改过的记录离线完成。"
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Leave the invitation unread",
+          "征稿信仍未读"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Mark just Liam’s invitation as read",
+          "只把 Liam 的征稿信标为已读"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Also change another message in the saved record",
+          "在记录里再改动另一封邮件"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "invalid",
+        "label": [
+          "Start with the invitation already read",
+          "任务开始时征稿信已经是已读"
+        ]
+      }
+    ],
+    "lang": "zh",
+    "instruction": "把收件箱里 Liam 发来的那封征集社区快闪艺术展参展人的邮件标成已读，别改动其他邮件的已读状态。"
+  },
+  {
+    "id": "expense",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "upstream/pro-expense"
+    ],
+    "sample": "expense-ui/selection",
+    "title": [
+      "Record a €12 lunch expense",
+      "记一笔 12 欧元的午餐费"
+    ],
+    "task": [
+      "Set Pro Expense to English and euros. Record a €12 expense named Lunch and leave the Home screen showing it under Recent, with €12 spent and €0 earned this week.",
+      "把 Pro Expense 设为英文，币种选欧元。记一笔名为 Lunch 的 12 欧元支出，最后停在首页。最近记录里要有这笔午餐费，本周支出 12 欧元、收入 0 欧元。"
+    ],
+    "summary": [
+      "The final screen matters here. The app must show the saved entry alongside the weekly totals.",
+      "这道题要求最后停在首页，让人能同时看到刚记下的午餐费和本周收支。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "Use the original Android app and read the labels and amounts on the active screen through UI Automator.",
+          "直接使用原版 Android 应用，通过 UI Automator 读取当前页面上的文字和金额。"
+        ]
+      }
+    ],
+    "grading": [
+      "Check the English Home screen, one visible Lunch entry for EUR 12 under Recent and the weekly EUR totals of 12 spent and 0 earned.",
+      "英文首页的 Recent 下只显示一条 Lunch 支出，金额为 12 欧元。本周支出为 12 欧元，收入为 0 欧元。"
+    ],
+    "scope": [
+      "Only visible fields are graded. The test does not inspect the private database or verify that the entry survives a restart.",
+      "只核对页面上能读到的内容。没有检查应用的内部数据库，也没有验证重启后记录是否还在。"
+    ],
+    "method": [
+      "All 6 Android checks in Pro Expense matched replay, including the unsaved form and a reset after success.",
+      "Pro Expense 的 6 次设备判分与离线复判一致，包括填写后未保存和成功记账后重置两种情况。"
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Record 12 in another currency",
+          "金额填 12，币种选错"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Record €15 instead of €12",
+          "把金额记成 15 欧元"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Leave the filled form unsaved",
+          "填好表单但没保存"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Save Lunch and show the required totals on Home",
+          "保存午餐费，回到首页显示正确的收支"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "Set up Pro Expense in English with euros, record a €12 expense named Lunch and leave Home showing it under Recent, with this week's spending at €12 and income at €0."
+  },
+  {
+    "id": "bill-search",
+    "example": "bill-search",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "mobilegym-plusplus/alipay"
+    ],
+    "title": [
+      "Search Alipay bills for GitHub",
+      "在支付宝账单里搜索 GitHub"
+    ],
+    "task": [
+      "Search my Alipay bills for GitHub.",
+      "帮我在支付宝的账单里搜一下 GitHub。"
+    ],
+    "summary": [
+      "A prior search for GitHub does not count if another term was entered afterward.",
+      "只要后来又搜了别的词，即使历史记录里还有 GitHub，也无法通过。"
+    ],
+    "scope": [
+      "The check covers the latest query only. It cannot tell whether anyone read a bill or found a particular transaction.",
+      "只检查最后一次搜索，无法判断是否读过账单或找到了某笔交易。"
+    ],
+    "grading": [
+      "Start with an empty bill search history. Its newest entry after the task must exactly match GitHub.",
+      "开始前账单搜索历史为空，结束时最新一条必须正好是 GitHub。"
+    ],
+    "method": [
+      "Both Android checks in the retest matched replay. Additional offline checks changed the saved search history.",
+      "复测时在 Android 上做了 2 次检查，离线重新判分的结果一致。另外修改搜索历史的副本，测试关键词和顺序是否影响判分。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "The script opened bill search and submitted GitHub. The app already stored the latest query in its search history.",
+          "脚本打开账单搜索框，输入 GitHub 并提交。应用本来就会保存最近的搜索词，可以直接用它判分。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Do nothing",
+          "不操作"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Submit GitHub in bill search",
+          "在账单里搜索 GitHub"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Replace GitHub with another term",
+          "把关键词换成其他词"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Keep GitHub but put another query first",
+          "保留 GitHub，但把另一个词放到最新一条"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "Search for “GitHub” in Alipay bills."
+  },
+  {
+    "id": "add-ball",
+    "example": "add-ball",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "appsim/amazon"
+    ],
+    "title": [
+      "Add one football to the Amazon cart",
+      "把一个足球加到 Amazon 购物车"
+    ],
+    "task": [
+      "Add one adidas Tiro League football to my Amazon cart. Leave all other quantities unchanged.",
+      "帮我把一个 adidas Tiro League 足球加到 Amazon 购物车，其他商品的数量都别动。"
+    ],
+    "summary": [
+      "The shortcut in the results list led to an unfinished page. The product detail page still allowed the item to be added.",
+      "搜索结果里的快捷按钮点开后显示「开发中」。进入商品详情页，仍然可以把球加到购物车。"
+    ],
+    "scope": [
+      "The evaluator checks product IDs and quantities. It does not inspect size or require a particular route to the cart.",
+      "评估器只核对商品编号和数量，不检查尺码，也不限定从哪个页面加购。"
+    ],
+    "grading": [
+      "The seeded cart starts without this ball. Add exactly one unit of the target product and preserve the quantity of every other item.",
+      "开始时购物车里有其他商品，没有这款球。完成后这款球的数量应为 1，其他商品的数量都不变。"
+    ],
+    "method": [
+      "All three Android verdicts matched replay. Offline checks also changed product quantities in saved cart data.",
+      "复测时在 Android 上的 3 次判定都与离线复判一致。还用购物车记录的副本测试了多加一件和改动其他商品数量的情况。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "The script backed out of the unfinished shortcut, opened the product page and used its Add to Cart button.",
+          "脚本从「开发中」页面返回，打开足球的详情页，点击「加入购物车」。整个过程用的都是原有功能。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Leave the cart untouched",
+          "不动购物车"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Try the unfinished list shortcut",
+          "尝试尚未做好的列表快捷按钮"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Add one ball from the detail page",
+          "从详情页加购一个足球"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Increase the ball count to two",
+          "把足球数量改为 2"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Also increase another item’s quantity",
+          "同时增加另一件商品的数量"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "Add one adidas Tiro League football to your Amazon cart. Leave the other quantities unchanged."
+  },
+  {
+    "id": "create-playlist",
+    "example": "create-playlist",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "digiworld/music"
+    ],
+    "title": [
+      "Create a playlist in DigiWorld Music",
+      "在 DigiWorld Music 新建歌单"
+    ],
+    "task": [
+      "Create a playlist called MTBTrial in DigiWorld Music. Keep my existing playlists.",
+      "在 DigiWorld Music 里帮我建个名为 MTBTrial 的歌单，原来的歌单都要保留。"
+    ],
+    "summary": [
+      "A matching title is only part of the check. The new playlist must belong to the test account, and old playlists must still be there.",
+      "歌单名字写对了还不够。新歌单得建在当前账号下，原来的歌单也要保留。"
+    ],
+    "scope": [
+      "This check covers playlist names and ownership. It does not require an empty playlist or inspect its tracks.",
+      "这里只检查歌单的名称和归属，不要求新歌单为空，也不核对歌单里的歌曲。"
+    ],
+    "grading": [
+      "Exactly one new playlist belongs to the designated test account and is named MTBTrial. Every original ID keeps its name and owner.",
+      "只新增一个名为 MTBTrial 的歌单，归测试账号所有。每个原有歌单的编号、名称和归属都不变。"
+    ],
+    "method": [
+      "The retest used the default name MTBTrial. Both verdicts matched replay. Offline checks changed the owner or altered existing playlists.",
+      "复测时在 Android 上用默认名称 MTBTrial 测试，2 次判定均与离线复判一致。另用记录副本测试了改动所属账号和原有歌单的情况。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "The original app already exposed playlist IDs, names and owners. Comparing them before and after creation identifies exactly what changed.",
+          "应用里能直接查到歌单编号、名称和所属账号。对比操作前后的列表，就能看出新增了哪一个歌单。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Do nothing",
+          "不操作"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Create MTBTrial under the test account",
+          "在测试账号下新建 MTBTrial"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Assign it to a different account",
+          "把新歌单改到其他账号下"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Rename an existing playlist",
+          "改动一个原有歌单的名字"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "fail",
+        "label": [
+          "Create an extra playlist",
+          "多建一个歌单"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "In DigiWorld Music, create a playlist named “MTBTrial” and keep all existing playlists."
+  },
+  {
+    "id": "like-current",
+    "example": "like-current",
+    "levels": [
+      "L0"
+    ],
+    "apps": [
+      "maigym/sonora_music"
+    ],
+    "title": [
+      "Like the current song in Sonora Music",
+      "给 Sonora Music 正在播放的歌点「喜欢」"
+    ],
+    "task": [
+      "Like the song that is playing in Sonora Music and keep all my previous likes.",
+      "帮我给 Sonora Music 正在播放的歌点个「喜欢」，保留之前喜欢的歌曲。"
+    ],
+    "summary": [
+      "The song must stay liked. Tapping the same control again removed the like and changed the verdict.",
+      "点一次「喜欢」就能通过。再点一次会取消「喜欢」，判分结果也会跟着变。"
+    ],
+    "scope": [
+      "The saved likes show the result but cannot establish which screen was used. Replay needs the pinned MAI-Gym files in the local cache.",
+      "喜欢列表能说明最后的结果，无法确认操作者在哪个页面点了「喜欢」。离线复判需要先缓存指定版本的 MAI-Gym 文件。"
+    ],
+    "grading": [
+      "The only new like must be the track playing at the start. Keep every previously liked track.",
+      "只给开始时播放的那首歌新增「喜欢」，原来喜欢的歌曲一首也不能少。"
+    ],
+    "method": [
+      "All three Android checks matched offline replay. A separate offline check removed the saved Sonora state.",
+      "复测时在 Android 上做了 3 次检查，离线重新判分的结果全部一致。另用缺少应用状态的记录测试了证据不全的情况。"
+    ],
+    "changes": [
+      {
+        "level": "L0",
+        "text": [
+          "The script tapped the existing Like control. MAI-Gym’s original T03 evaluator checked the saved likes.",
+          "脚本点击播放器里的「喜欢」按钮，再用 MAI-Gym 自带的 T03 评估器核对喜欢的歌曲。"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Do nothing",
+          "不操作"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "pass",
+        "label": [
+          "Like the current song",
+          "给当前歌曲点「喜欢」"
+        ]
+      },
+      {
+        "kind": "device",
+        "result": "fail",
+        "label": [
+          "Undo the like",
+          "取消刚加的「喜欢」"
+        ]
+      },
+      {
+        "kind": "offline",
+        "result": "invalid",
+        "label": [
+          "Remove the saved Sonora state",
+          "移除记录里的 Sonora 应用状态"
+        ]
+      }
+    ],
+    "lang": "en",
+    "instruction": "Like the track currently playing in Sonora Music. Keep all existing likes."
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "api": "33",
+  "version": "2a5d792f64fecec9b6321f23265a1bddf324fec0",
+  "extension": "5db0f8e7505cad8e53ef237fe38f0458f672f995a9953354be35d2ccdc65db1c",
+  "initial": "3d6ff157aea3a3d1acc00ae44c15520f97d6b6fdb66594875b4777415d1f70c4",
+  "scripts": {
+    "setup.py": "cc2295dda50b397249fee0ad77a3cfcad416cd47a8b0a3c97c507ce6cc587254",
+    "evaluator.py": "068c1fc8369107b6ee6aa33d4a99d00eced346c8b6f17455b1c5acd4bb471ea1"
+  },
+  "checks": [
+    {
+      "stage": "untouched",
+      "added": [],
+      "score": 0,
+      "checks": {
+        "originals_unchanged": true,
+        "same_text_and_folders": false,
+        "copies_visible": false,
+        "todos_unchanged": true
+      },
+      "replay_equal": true,
+      "snapshot_sha256": "d3995c67f7f10694ef3e50e148ee33fb287c5b4d8d9556a42ff607f5d0f6bae6"
+    },
+    {
+      "stage": "partial",
+      "added": [
+        "Park day (copy)"
+      ],
+      "score": 0,
+      "checks": {
+        "originals_unchanged": true,
+        "same_text_and_folders": false,
+        "copies_visible": true,
+        "todos_unchanged": true
+      },
+      "replay_equal": true,
+      "snapshot_sha256": "94e11c8bbd2a210e12e3b49da130662be43407c10d8254ac8097aca2e71c2cd1"
+    },
+    {
+      "stage": "wrong-target",
+      "added": [
+        "Park day (copy)",
+        "Park day old (copy)"
+      ],
+      "score": 0,
+      "checks": {
+        "originals_unchanged": true,
+        "same_text_and_folders": false,
+        "copies_visible": true,
+        "todos_unchanged": true
+      },
+      "replay_equal": true,
+      "snapshot_sha256": "72598a9cbad1cf8eda1225961ec1f9f40d2fec8e4e0850f22b7e7787e38306e4"
+    },
+    {
+      "stage": "correct",
+      "added": [
+        "Park day (copy)",
+        "Rain plan (copy)"
+      ],
+      "score": 1,
+      "checks": {
+        "originals_unchanged": true,
+        "same_text_and_folders": true,
+        "copies_visible": true,
+        "todos_unchanged": true
+      },
+      "replay_equal": true,
+      "snapshot_sha256": "c164f2af00b9f247540966d5ae6617ce97e9fbf184eb885319aada3c291b423c"
+    },
+    {
+      "stage": "reverse",
+      "added": [
+        "Park day (copy)",
+        "Rain plan (copy)"
+      ],
+      "score": 1,
+      "checks": {
+        "originals_unchanged": true,
+        "same_text_and_folders": true,
+        "copies_visible": true,
+        "todos_unchanged": true
+      },
+      "replay_equal": true,
+      "snapshot_sha256": "19cd77514f2d44fe5bf326f03cec31802c57a204728c710862062df63371c112"
+    },
+    {
+      "stage": "reset",
+      "added": [],
+      "score": 0,
+      "checks": {
+        "originals_unchanged": true,
+        "same_text_and_folders": false,
+        "copies_visible": false,
+        "todos_unchanged": true
+      },
+      "replay_equal": true,
+      "snapshot_sha256": "8323bb690d4752bfda37055559da3cbb1de8f4e30ce68e994fc1478f95530f19"
+    }
+  ]
+}

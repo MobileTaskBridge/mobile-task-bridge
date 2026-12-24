@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "task": "我想把手机换成「冰山」整套主题，图标和壁纸也一起换。请在主题商店里帮我设置好。",
+  "apps": [
+    "mobilegym/theme_store"
+  ],
+  "focus": "mobilegym/theme_store"
+}

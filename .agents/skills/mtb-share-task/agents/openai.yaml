@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile Task Bridge · Share a task"
+  short_description: "Prepare a versioned task or component for private review"
+  default_prompt: "Use $mtb-share-task to stage one archived export for my review before sharing it."

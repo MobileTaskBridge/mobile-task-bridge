@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "task": "Turn only the events on the Classes calendar into separate, individually checkable tasks in Notes. Use each event title as the task text. Leave the tasks unchecked and preserve existing data.",
+  "apps": [
+    "mobilegym-plusplus/calendar",
+    "mobilegym-plusplus/notes"
+  ]
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "level": "L4",
+    "app": "local/voicemail",
+    "problem": "Only voicemail settings were found. No playable inbox or playback evidence was verified.",
+    "scope": "Build a two-page inbox and player with five synthetic messages. Check playback, incorrect selections and reset.",
+    "size": "large",
+    "impact": "Offline audio and a simulated inbox. No carrier integration. Requires a separate playback check.",
+    "reuse": false,
+    "design": "Browse by caller, filter unheard items, replay, archive and delete. Other messages have similar speakers and times."
+  },
+  {
+    "level": "L1",
+    "app": "mobilegym-plusplus/wechat",
+    "problem": "The recipient is absent from the test account.",
+    "scope": "Add one synthetic assistant contact and one empty chat. Check reset and the wrong chat.",
+    "size": "small",
+    "impact": "Preserve existing conversations. No real file transfer.",
+    "reuse": false
+  }
+]

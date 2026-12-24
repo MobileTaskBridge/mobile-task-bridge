@@ -1,0 +1,73 @@
+name: Checks
+"on":
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.11', '3.12']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Test CLI, sample exports and public metadata
+        run: |
+          python -m unittest discover -s tests
+          python -m mtb community check --root community
+          python tools/check_public.py
+          python tools/check_samples.py
+      - name: Check static site generation
+        run: python tools/build_site.py --out out/site --repository "https://github.com/$GITHUB_REPOSITORY"
+      - name: Build and smoke-test portable ZIP
+        run: python tools/build_release.py --out out/release
+      - name: Package the public preview
+        if: matrix.python == '3.11' && github.repository_id == '1509764657' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: out/site
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --only-binary=:all: playwright==1.66.1
+      - run: python -m playwright install --with-deps --only-shell chromium
+      - run: python tools/check_ui.py
+      - run: python tools/check_site.py
+
+  pages:
+    needs: [offline, browser]
+    # Only the primary public repository can deploy. Its ID survives a rename.
+    if: github.repository_id == '1509764657' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    steps:
+      - name: Publish the checked static site
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

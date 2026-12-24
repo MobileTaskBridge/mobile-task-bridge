@@ -1,0 +1,11 @@
+{
+  "level": "L4",
+  "project": "site",
+  "revision": "1.0",
+  "summary": "Offline parcel desk with pickup confirmation",
+  "capabilities": ["parcel pickup", "领取包裹"],
+  "web": {
+    "label": "Parcel Desk",
+    "files": ["index.html", "style.css", "app.js"]
+  }
+}

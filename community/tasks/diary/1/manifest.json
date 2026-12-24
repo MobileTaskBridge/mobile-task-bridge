@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "diary",
+  "version": "1",
+  "author": "Mobile Task Bridge contributors",
+  "license": "MIT (project code only) · see NOTICE.md for upstream terms",
+  "title": [
+    "Keep a listening diary",
+    "把歌名记进听歌日记"
+  ],
+  "summary": [
+    "Add one note titled Now Playing. Use only the current Sonora Music track title as its body. Keep my old notes and liked songs intact.",
+    "帮我新建一条标题为 Now Playing 的笔记，正文只写 Sonora Music 正在播放的歌名。保留我原来的笔记和喜欢的歌曲。"
+  ],
+  "validation": [
+    "All 4 Android results matched offline replay. The archived scripts rebuilt byte for byte.",
+    "用保存的记录离线复判，4 次结果都与 Android 上的判定一致。从归档重新生成的两个脚本也与原件逐字节一致。"
+  ],
+  "apps": [
+    "maigym/sonora_music",
+    "mobilegym-plusplus/notes"
+  ],
+  "components": []
+}

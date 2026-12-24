@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "matching-phones",
+  "version": "1",
+  "author": "Mobile Task Bridge contributors",
+  "license": "MIT (project code only) · see NOTICE.md for upstream terms",
+  "level": "L1",
+  "apps": [
+    "mobilegym-plusplus/taobao",
+    "mobilegym-plusplus/jingdong"
+  ],
+  "title": [
+    "Matching phone listings",
+    "两个平台的同款手机"
+  ],
+  "summary": [
+    "Add comparable iPhone listings to Taobao and JD, plus a JD coupon.",
+    "给淘宝和京东添加同款手机，再给京东加一张优惠券。"
+  ],
+  "validation": [
+    "Tested as part of prices@1. All 11 Android checkpoints matched offline replay. Separate offline edits tested missing and inconsistent evidence.",
+    "随 prices@1 一起测试。11 次离线复判的结果都与 Android 上的判定一致。我们还删改了部分记录，测试评估器能否识别缺失或相互矛盾的信息。"
+  ],
+  "dependencies": []
+}

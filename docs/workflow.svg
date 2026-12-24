@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1032" height="208" viewBox="0 0 1032 208" role="img" aria-labelledby="title desc">
+  <title id="title">Building and running the listening diary task</title>
+  <desc id="desc">The coding agent builds and validates a task. Run setup.py to prepare the emulator. The GUI agent reads the song title and writes it in Notes. Run evaluator.py to score its work.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #183538 }
+    .k { font-size: 14px; font-weight: 650; fill: #06685d; letter-spacing: 0.7px }
+    .head { font-size: 20px; font-weight: 650 }
+    .sub { font-size: 16px; fill: #405e60 }
+    .file { font: 600 20px ui-monospace, 'SFMono-Regular', Consolas, monospace; fill: #a4efd7 }
+    .script .k { fill: #a4efd7 }
+    .script .sub { fill: #e3f6f3 }
+  </style>
+  <rect width="1032" height="208" rx="18" fill="#f0f7f5"/>
+  <g transform="translate(18 18)">
+    <rect width="234" height="172" rx="13" fill="white" stroke="#d5e6e2"/>
+    <text class="k" x="18" y="35">01   CODING AGENT</text>
+    <text class="head" x="18" y="78">Build the task</text>
+    <text class="sub" x="18" y="116">Pair two apps. Write</text>
+    <text class="sub" x="18" y="140">and test the grader.</text>
+  </g>
+  <g class="script" transform="translate(272 18)">
+    <rect width="234" height="172" rx="13" fill="#123c39" stroke="#123c39"/>
+    <text class="k" x="18" y="35">02   PREPARE</text>
+    <text class="file" x="18" y="78">setup.py</text>
+    <text class="sub" x="18" y="116">Load the apps and save</text>
+    <text class="sub" x="18" y="140">the starting state.</text>
+  </g>
+  <g transform="translate(526 18)">
+    <rect width="234" height="172" rx="13" fill="white" stroke="#d5e6e2"/>
+    <text class="k" x="18" y="35">03   GUI AGENT</text>
+    <text class="head" x="18" y="78">Use the apps</text>
+    <text class="sub" x="18" y="116">Read the song title.</text>
+    <text class="sub" x="18" y="140">Add one note.</text>
+  </g>
+  <g class="script" transform="translate(780 18)">
+    <rect width="234" height="172" rx="13" fill="#123c39" stroke="#123c39"/>
+    <text class="k" x="18" y="35">04   SCORE</text>
+    <text class="file" x="18" y="78">evaluator.py</text>
+    <text class="sub" x="18" y="116">Check the new note</text>
+    <text class="sub" x="18" y="140">and prior records.</text>
+  </g>
+  <g transform="translate(262 104)">
+    <circle r="13" fill="#d0ede3" stroke="#f0f7f5" stroke-width="2"/>
+    <path d="M-5 0h10m-4-4 4 4-4 4" fill="none" stroke="#06685d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(516 104)">
+    <circle r="13" fill="#d0ede3" stroke="#f0f7f5" stroke-width="2"/>
+    <path d="M-5 0h10m-4-4 4 4-4 4" fill="none" stroke="#06685d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(770 104)">
+    <circle r="13" fill="#d0ede3" stroke="#f0f7f5" stroke-width="2"/>
+    <path d="M-5 0h10m-4-4 4 4-4 4" fill="none" stroke="#06685d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

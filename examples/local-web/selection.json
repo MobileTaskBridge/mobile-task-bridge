@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "task": "Mark parcel A27 at the North lobby as collected. Leave every other delivery unchanged.",
+  "apps": ["local/parcel-desk"],
+  "locked": true
+}

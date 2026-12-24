@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "task": "我要去拿快递。帮我把菜鸟首页第一个待取包裹的取件码存到一条新笔记里，标题用 Pickup，正文只放取件码。不要改包裹或已有笔记。",
+  "apps": [
+    "mobilegym-plusplus/cainiao",
+    "mobilegym-plusplus/notes"
+  ],
+  "focus": "mobilegym-plusplus/cainiao"
+}

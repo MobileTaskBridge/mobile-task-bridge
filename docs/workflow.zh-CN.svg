@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1032" height="208" viewBox="0 0 1032 208" role="img" aria-labelledby="title desc">
+  <title id="title">听歌日记的构建与评测</title>
+  <desc id="desc">Coding Agent 编写并验证任务，setup.py 准备模拟器。GUI Agent 读曲名并写笔记，evaluator.py 核对结果。</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #183538 }
+    .k { font-size: 14px; font-weight: 650; fill: #06685d; letter-spacing: 0.7px }
+    .head { font-size: 20px; font-weight: 650 }
+    .sub { font-size: 16px; fill: #405e60 }
+    .file { font: 600 20px ui-monospace, 'SFMono-Regular', Consolas, monospace; fill: #a4efd7 }
+    .script .k { fill: #a4efd7 }
+    .script .sub { fill: #e3f6f3 }
+  </style>
+  <rect width="1032" height="208" rx="18" fill="#f0f7f5"/>
+  <g transform="translate(18 18)">
+    <rect width="234" height="172" rx="13" fill="white" stroke="#d5e6e2"/>
+    <text class="k" x="18" y="35">01   CODING AGENT</text>
+    <text class="head" x="18" y="78">构建听歌日记任务</text>
+    <text class="sub" x="18" y="116">选择音乐和笔记应用</text>
+    <text class="sub" x="18" y="140">编写并验证判分规则</text>
+  </g>
+  <g class="script" transform="translate(272 18)">
+    <rect width="234" height="172" rx="13" fill="#123c39" stroke="#123c39"/>
+    <text class="k" x="18" y="35">02   准备环境</text>
+    <text class="file" x="18" y="78">setup.py</text>
+    <text class="sub" x="18" y="116">安装应用，记下当前歌名</text>
+    <text class="sub" x="18" y="140">保存原有笔记和喜欢列表</text>
+  </g>
+  <g transform="translate(526 18)">
+    <rect width="234" height="172" rx="13" fill="white" stroke="#d5e6e2"/>
+    <text class="k" x="18" y="35">03   被测 GUI AGENT</text>
+    <text class="head" x="18" y="78">操作模拟器</text>
+    <text class="sub" x="18" y="116">从播放器读出歌名</text>
+    <text class="sub" x="18" y="140">再新建一条笔记</text>
+  </g>
+  <g class="script" transform="translate(780 18)">
+    <rect width="234" height="172" rx="13" fill="#123c39" stroke="#123c39"/>
+    <text class="k" x="18" y="35">04   核对结果</text>
+    <text class="file" x="18" y="78">evaluator.py</text>
+    <text class="sub" x="18" y="116">核对歌名和笔记数量</text>
+    <text class="sub" x="18" y="140">确认原有数据没变</text>
+  </g>
+  <g transform="translate(262 104)">
+    <circle r="13" fill="#d0ede3" stroke="#f0f7f5" stroke-width="2"/>
+    <path d="M-5 0h10m-4-4 4 4-4 4" fill="none" stroke="#06685d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(516 104)">
+    <circle r="13" fill="#d0ede3" stroke="#f0f7f5" stroke-width="2"/>
+    <path d="M-5 0h10m-4-4 4 4-4 4" fill="none" stroke="#06685d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(770 104)">
+    <circle r="13" fill="#d0ede3" stroke="#f0f7f5" stroke-width="2"/>
+    <path d="M-5 0h10m-4-4 4 4-4 4" fill="none" stroke="#06685d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

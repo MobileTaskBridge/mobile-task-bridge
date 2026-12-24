@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "task": "每当短信里收到发件人 City Bank 的扣款通知时，自动把时间、金额和商家写进表格的一行。相同交易号的通知重复到达时不要再记一行。设置好后还要用新到的通知验证。",
+  "apps": [
+    "local/sms-tables"
+  ],
+  "focus": "local/sms-tables",
+  "locked": true,
+  "fingerprints": {
+    "local/sms-tables": "611b1c20b780c51c465601758c34ea70b44e48a83ddfe501e27714d37ea88ebc"
+  }
+}

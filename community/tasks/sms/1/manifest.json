@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sms",
+  "version": "1",
+  "author": "Mobile Task Bridge contributors",
+  "license": "MIT (project code only) · see NOTICE.md for upstream terms",
+  "title": [
+    "Log incoming debit alerts",
+    "收到扣款短信后自动记账"
+  ],
+  "summary": [
+    "For each new City Bank debit alert, add the time, amount and merchant to a spreadsheet. Deduplicate by transaction ID and verify with new alerts.",
+    "每次收到 City Bank 的扣款短信，就把时间、金额和商家自动记到表格里。交易号相同的只记一次。设置好后，用新收到的短信试一试。"
+  ],
+  "validation": [
+    "All 11 Android checkpoints matched offline replay, including a resent alert with different wording.",
+    "11 次离线复判的结果都与 Android 上的判定一致。其中一次补发了同一笔交易的短信，内容换了个说法。"
+  ],
+  "apps": [
+    "local/sms-tables"
+  ],
+  "components": [
+    "sms-tables@1"
+  ]
+}

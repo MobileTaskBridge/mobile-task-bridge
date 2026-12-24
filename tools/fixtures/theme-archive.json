@@ -1,0 +1,40 @@
+{
+  "bytes": 1952615278,
+  "counts": {
+    "DISCLAIMER.md": 1,
+    "LICENSE": 1,
+    "NOTICE": 1,
+    "README.md": 1,
+    "bilibili": 78140,
+    "ebay": 184,
+    "map": 68337,
+    "redbook": 16683,
+    "spotify": 2554,
+    "themes": 14129,
+    "wallpapers": 3
+  },
+  "missing_previews": {
+    "10f363e1-34d8-483a-a8a5-58876318d6b8/preview/preview_aod_0.jpg": null,
+    "1ee964f0-19fe-4c6c-9f40-c76ca671113e/preview/preview_aod_0.jpg": null,
+    "812a09a3-8d68-47d9-979c-5aa42296d294/preview/preview_aod_0.jpg": null,
+    "a4fd4545-cdad-41d8-b051-0de64a887041/preview/preview_aod_0.jpg": null,
+    "d435a5eb-299b-4fb5-a96a-8d102f968f18/preview/preview_aod_0.jpg": null,
+    "d65d9c3b-0ff3-4b90-ac8e-3f3355e52943/preview/preview_aod_0.jpg": null,
+    "e615a77d-d3a8-4a34-ad83-51508187f661/preview/preview_aod_0.jpg": null
+  },
+  "sha256": "933a8499c71450f135eda70f9107af72b56b42181fc62de76ed1aa4c513a603c",
+  "sizes": {
+    "DISCLAIMER.md": 6253,
+    "LICENSE": 21489,
+    "NOTICE": 962,
+    "README.md": 2669,
+    "bilibili": 683451385,
+    "ebay": 5778564,
+    "map": 223203771,
+    "redbook": 581858042,
+    "spotify": 338894395,
+    "themes": 248553290,
+    "wallpapers": 3532
+  },
+  "url": "https://github.com/Purewhiter/mobilegym/releases/download/data-v0.1.0/mobilegym-data-v0.1.0.tar.gz"
+}

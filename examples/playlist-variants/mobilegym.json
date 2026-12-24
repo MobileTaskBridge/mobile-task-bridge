@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "task": "在网易云音乐新建一个名为 MTBTrial 的空歌单，只建这一个，保留原有歌单。",
+  "apps": [
+    "mobilegym-plusplus/wangyiyun"
+  ]
+}

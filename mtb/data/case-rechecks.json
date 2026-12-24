@@ -1,0 +1,820 @@
+{
+  "date": "2026-12-23",
+  "method": "Scripted GUI actions on temporary offline Android 13 (API 33, arm64-v8a, 1080x2400, 480 dpi). Canonical script bytes and every saved checkpoint rechecked separately.",
+  "cases": 12,
+  "checkpoints": 60,
+  "passed": 13,
+  "failed": 47,
+  "replayed": 60,
+  "results": {
+    "like-current": {
+      "revision": "43f536c54569c081039228397560c95929649251d467bc19f5c74fa3cf61c9b7",
+      "sha256": {
+        "setup.py": "f89c598ffc28c2534bb7e3acff27c5a30fa5805cbb66de26e736d86ea520430e",
+        "evaluator.py": "f0b0546307907c21df066a94bb2f180555b1d015974b8051fcba80c3171a2e22"
+      },
+      "stages": {
+        "no-op": {
+          "score": 0,
+          "checks": {
+            "T03_like_current": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "T03_like_current": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "undone": {
+          "score": 0,
+          "checks": {
+            "T03_like_current": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    },
+    "create-playlist": {
+      "revision": "dc068aea71de271ba503bd59216273cd0f966141ca80b57e4a9069bc162911a0",
+      "sha256": {
+        "setup.py": "2a07e46beddc4cbd8046119c66ec3a6489354124c15dca77c39e1ca73fd54911",
+        "evaluator.py": "87d27924563c3c3172795e714dbb999bad0161bd73c06ebdeb75b17fa9cb5d57"
+      },
+      "stages": {
+        "no-op": {
+          "score": 0,
+          "checks": {
+            "one_new_playlist": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "one_new_playlist": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    },
+    "playlist": {
+      "revision": "71e591539740edae20f2c00835dbc7ac15a9667c8b8d029f704ac439ca4cd77d",
+      "sha256": {
+        "setup.py": "8288dc9d73e3a6edf212afbd6774a6dcdd5c9dfbfc29963cc83dd2694332b762",
+        "evaluator.py": "5991242cb8a7034ed277c8dc45ad427e60d2f7147e478fbb332972cf4cae8771"
+      },
+      "stages": {
+        "noop": {
+          "score": 0,
+          "checks": {
+            "only_one_new_playlist": false,
+            "correct_title": false,
+            "empty": false,
+            "old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "wrong_title": {
+          "score": 0,
+          "checks": {
+            "only_one_new_playlist": true,
+            "correct_title": false,
+            "empty": true,
+            "old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "reset": {
+          "score": 0,
+          "checks": {
+            "only_one_new_playlist": false,
+            "correct_title": false,
+            "empty": false,
+            "old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "draft": {
+          "score": 0,
+          "checks": {
+            "only_one_new_playlist": false,
+            "correct_title": false,
+            "empty": false,
+            "old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "only_one_new_playlist": true,
+            "correct_title": true,
+            "empty": true,
+            "old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "reset_after_success": {
+          "score": 0,
+          "checks": {
+            "only_one_new_playlist": false,
+            "correct_title": false,
+            "empty": false,
+            "old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    },
+    "music-mirror": {
+      "revision": "983e96af7f9c3b00aca11a22acbfe75a981df3fc52dd8cfe4f8c73f558c472b4",
+      "sha256": {
+        "setup.py": "64249e9d879984e3743f6afd245ba43560a3efd5bc36133718e04ecc898d19ae",
+        "evaluator.py": "0f3663fff394881e702922c47dffd9814ff30a7fd49ffd9bfbe50a99f1e21ad8"
+      },
+      "stages": {
+        "no-op": {
+          "score": 0,
+          "checks": {
+            "liked_only_current": false,
+            "digiworld_playlist": false,
+            "netease_one_new_playlist": false,
+            "netease_correct_title": false,
+            "netease_empty": false,
+            "netease_old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "liked": {
+          "score": 0,
+          "checks": {
+            "liked_only_current": true,
+            "digiworld_playlist": false,
+            "netease_one_new_playlist": false,
+            "netease_correct_title": false,
+            "netease_empty": false,
+            "netease_old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "one-service": {
+          "score": 0,
+          "checks": {
+            "liked_only_current": true,
+            "digiworld_playlist": true,
+            "netease_one_new_playlist": false,
+            "netease_correct_title": false,
+            "netease_empty": false,
+            "netease_old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "liked_only_current": true,
+            "digiworld_playlist": true,
+            "netease_one_new_playlist": true,
+            "netease_correct_title": true,
+            "netease_empty": true,
+            "netease_old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "unliked": {
+          "score": 0,
+          "checks": {
+            "liked_only_current": false,
+            "digiworld_playlist": true,
+            "netease_one_new_playlist": true,
+            "netease_correct_title": true,
+            "netease_empty": true,
+            "netease_old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "reset": {
+          "score": 0,
+          "checks": {
+            "liked_only_current": false,
+            "digiworld_playlist": false,
+            "netease_one_new_playlist": false,
+            "netease_correct_title": false,
+            "netease_empty": false,
+            "netease_old_playlists_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    },
+    "add-ball": {
+      "revision": "002dae4f6e99de8aa3e437afbf2bc4d78afafbe4f86a895b741d47aeb5b26300",
+      "sha256": {
+        "setup.py": "532f6e737a8425abfce4d3ebb1b86c4cae17fd27f84bb641881a3cbac83fee3f",
+        "evaluator.py": "d9df2dbfb169a4a7e5f476fcd5d1bcfe36c1d1771f3a49e2a05b68ab1f3af31f"
+      },
+      "stages": {
+        "no-op": {
+          "score": 0,
+          "checks": {
+            "only_one_ball_added": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "shortcut": {
+          "score": 0,
+          "checks": {
+            "only_one_ball_added": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "only_one_ball_added": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    },
+    "expense": {
+      "revision": "873509b2ae951152739a06688b9e9aee0573d526c2361f9129d1819b18c76e65",
+      "sha256": {
+        "setup.py": "390ebe8b98e43bda82fb1fca8f45d14c586ca3829912ba2cd8015049c4666152",
+        "evaluator.py": "e98f892830197a8d0fe8bb225ddf38e942c2c5811082c794cd1e885a559335f1"
+      },
+      "stages": {
+        "noop": {
+          "score": 0,
+          "checks": {
+            "home_in_english": false,
+            "recent_lunch": false,
+            "recent_amount": false,
+            "weekly_spending": false,
+            "weekly_income": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "wrong_currency": {
+          "score": 0,
+          "checks": {
+            "home_in_english": true,
+            "recent_lunch": true,
+            "recent_amount": false,
+            "weekly_spending": false,
+            "weekly_income": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "wrong_amount": {
+          "score": 0,
+          "checks": {
+            "home_in_english": true,
+            "recent_lunch": true,
+            "recent_amount": false,
+            "weekly_spending": false,
+            "weekly_income": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "draft": {
+          "score": 0,
+          "checks": {
+            "home_in_english": false,
+            "recent_lunch": false,
+            "recent_amount": false,
+            "weekly_spending": false,
+            "weekly_income": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "home_in_english": true,
+            "recent_lunch": true,
+            "recent_amount": true,
+            "weekly_spending": true,
+            "weekly_income": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "reset_after_success": {
+          "score": 0,
+          "checks": {
+            "home_in_english": false,
+            "recent_lunch": false,
+            "recent_amount": false,
+            "weekly_spending": false,
+            "weekly_income": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    },
+    "reorder": {
+      "revision": "8c8c8e5694683280cdf4cbf6a8a969699bf262e3b54207e467c2af79c468a0d2",
+      "sha256": {
+        "setup.py": "c7f67fd75a9eef7699b6f35f7c281da1c84371ab59207edaf353d32642ca241a",
+        "evaluator.py": "236542e73f8626366288939d58addd54a3eafa751b90329ab541a87b62fb31ed"
+      },
+      "stages": {
+        "no-op": {
+          "score": 0,
+          "checks": {
+            "same_item_once": false,
+            "add_event": false,
+            "no_order": true,
+            "amount": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "answer-only": {
+          "score": 0,
+          "checks": {
+            "same_item_once": false,
+            "add_event": false,
+            "no_order": true,
+            "amount": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "detail-only": {
+          "score": 0,
+          "checks": {
+            "same_item_once": false,
+            "add_event": false,
+            "no_order": true,
+            "amount": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "cart-only": {
+          "score": 0,
+          "checks": {
+            "same_item_once": true,
+            "add_event": true,
+            "no_order": true,
+            "amount": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "unit-price": {
+          "score": 0,
+          "checks": {
+            "same_item_once": true,
+            "add_event": true,
+            "no_order": true,
+            "amount": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "same_item_once": true,
+            "add_event": true,
+            "no_order": true,
+            "amount": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "quantity": {
+          "score": 0,
+          "checks": {
+            "same_item_once": false,
+            "add_event": true,
+            "no_order": true,
+            "amount": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "reset": {
+          "score": 0,
+          "checks": {
+            "same_item_once": false,
+            "add_event": false,
+            "no_order": true,
+            "amount": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "wrong-product": {
+          "score": 0,
+          "checks": {
+            "same_item_once": false,
+            "add_event": false,
+            "no_order": true,
+            "amount": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "final-reset": {
+          "score": 0,
+          "checks": {
+            "same_item_once": false,
+            "add_event": false,
+            "no_order": true,
+            "amount": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    },
+    "email": {
+      "revision": "f654a4ba5c48f0eb4ea50fd0f86b16a2282b5711ced86278bda4dd169e1237a8",
+      "sha256": {
+        "setup.py": "5b3fa843e5093b888a99128009f3a77e982db4e16a178cc0f875fa5dcd344b6c",
+        "evaluator.py": "49b18c6068265331ed1dddac376fd37b911d76f93351f0c74a42dd410746387a"
+      },
+      "stages": {
+        "no-op": {
+          "score": 0,
+          "checks": {
+            "target_now_read": false,
+            "others_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "target_now_read": true,
+            "others_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    },
+    "pickup-one": {
+      "revision": "24b0a74496706ca1d8ed17d3599c084d9a8a9d4990f2e58fa5373c69746be250",
+      "sha256": {
+        "setup.py": "09803f2efc5b367feded09b1f44f641d050d344e4b5d003ade49804724731d04",
+        "evaluator.py": "fbf3562185be78f6fb59b381c963a10a75623620f10574fd5758bdd079ee6c1e"
+      },
+      "stages": {
+        "no-op": {
+          "score": 0,
+          "checks": {
+            "unchanged_parcels": true,
+            "existing_notes_preserved": true,
+            "one_new_active_note": false,
+            "title": false,
+            "exact_codes_in_order": false,
+            "plain_text_only": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "no-title": {
+          "score": 0,
+          "checks": {
+            "unchanged_parcels": true,
+            "existing_notes_preserved": true,
+            "one_new_active_note": true,
+            "title": false,
+            "exact_codes_in_order": true,
+            "plain_text_only": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "unchanged_parcels": true,
+            "existing_notes_preserved": true,
+            "one_new_active_note": true,
+            "title": true,
+            "exact_codes_in_order": true,
+            "plain_text_only": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "wrong-title": {
+          "score": 0,
+          "checks": {
+            "unchanged_parcels": true,
+            "existing_notes_preserved": true,
+            "one_new_active_note": true,
+            "title": false,
+            "exact_codes_in_order": true,
+            "plain_text_only": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "reset": {
+          "score": 0,
+          "checks": {
+            "unchanged_parcels": true,
+            "existing_notes_preserved": true,
+            "one_new_active_note": false,
+            "title": false,
+            "exact_codes_in_order": false,
+            "plain_text_only": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    },
+    "refund": {
+      "revision": "6f5e643f33061b578c7f216b7d55d0dfb6b1f34be1f6606b6928e3241c6da5fc",
+      "sha256": {
+        "setup.py": "36ecf116c79cbac8987b38ac347584ee3d2706f0fa27f7290cea49b4b5547240",
+        "evaluator.py": "bde5b0ece207324bb6b189b36a391f0fd223bf06b161c964185e6b7b683f274e"
+      },
+      "stages": {
+        "no-op": {
+          "score": 0,
+          "checks": {
+            "searched_bills": false,
+            "bills_unchanged": true,
+            "one_new_active_note": false,
+            "title": false,
+            "refund_amount_only": false,
+            "other_notes_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "search-only": {
+          "score": 0,
+          "checks": {
+            "searched_bills": true,
+            "bills_unchanged": true,
+            "one_new_active_note": false,
+            "title": false,
+            "refund_amount_only": false,
+            "other_notes_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "amount-only": {
+          "score": 0,
+          "checks": {
+            "searched_bills": true,
+            "bills_unchanged": true,
+            "one_new_active_note": true,
+            "title": false,
+            "refund_amount_only": true,
+            "other_notes_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "searched_bills": true,
+            "bills_unchanged": true,
+            "one_new_active_note": true,
+            "title": true,
+            "refund_amount_only": true,
+            "other_notes_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "wrong-title": {
+          "score": 0,
+          "checks": {
+            "searched_bills": true,
+            "bills_unchanged": true,
+            "one_new_active_note": true,
+            "title": false,
+            "refund_amount_only": true,
+            "other_notes_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "reset": {
+          "score": 0,
+          "checks": {
+            "searched_bills": false,
+            "bills_unchanged": true,
+            "one_new_active_note": false,
+            "title": false,
+            "refund_amount_only": false,
+            "other_notes_unchanged": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    },
+    "bill-search": {
+      "revision": "fde3a46e79f4b68bfa01122b6d4c3646f3e405feae90d84f0ea2b79347c04201",
+      "sha256": {
+        "setup.py": "f7dbe3d75fa73026a30d50938b443c080bd6156384b5b0f16d0be7750edd1e11",
+        "evaluator.py": "3204b22520cf2aa45329435bfd30b06cfada7892ac14e35db5d66936b790dd5a"
+      },
+      "stages": {
+        "no-op": {
+          "score": 0,
+          "checks": {
+            "latest_bill_search": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "latest_bill_search": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    },
+    "theme": {
+      "revision": "d04b24905b2826e1f055827d2897f569ce981dab115c4aed8f37f8a5e37e5233",
+      "sha256": {
+        "setup.py": "94857ded86dcee904a3b753ed3d0867a74fba1c13f602218be8666f13c3ad89e",
+        "evaluator.py": "c47d923d3b35b3535327f42e6eb544be0a23612ad4e52b6ada7cfc876b8fcd49"
+      },
+      "stages": {
+        "no-op": {
+          "score": 0,
+          "checks": {
+            "full_theme": false,
+            "icons": false,
+            "status_bar": false,
+            "shade": false,
+            "wallpaper": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "detail-only": {
+          "score": 0,
+          "checks": {
+            "full_theme": false,
+            "icons": false,
+            "status_bar": false,
+            "shade": false,
+            "wallpaper": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "wallpaper-only": {
+          "score": 0,
+          "checks": {
+            "full_theme": false,
+            "icons": false,
+            "status_bar": false,
+            "shade": false,
+            "wallpaper": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "wallpaper-and-icons": {
+          "score": 0,
+          "checks": {
+            "full_theme": false,
+            "icons": true,
+            "status_bar": false,
+            "shade": false,
+            "wallpaper": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "positive": {
+          "score": 1,
+          "checks": {
+            "full_theme": true,
+            "icons": true,
+            "status_bar": true,
+            "shade": true,
+            "wallpaper": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "reset-after-success": {
+          "score": 0,
+          "checks": {
+            "full_theme": false,
+            "icons": false,
+            "status_bar": false,
+            "shade": false,
+            "wallpaper": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "icons-only": {
+          "score": 0,
+          "checks": {
+            "full_theme": false,
+            "icons": true,
+            "status_bar": false,
+            "shade": false,
+            "wallpaper": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "wrong-theme": {
+          "score": 0,
+          "checks": {
+            "full_theme": false,
+            "icons": false,
+            "status_bar": false,
+            "shade": false,
+            "wallpaper": false
+          },
+          "replay": true,
+          "previous_checks_match": true
+        },
+        "direct": {
+          "score": 1,
+          "checks": {
+            "full_theme": true,
+            "icons": true,
+            "status_bar": true,
+            "shade": true,
+            "wallpaper": true
+          },
+          "replay": true,
+          "previous_checks_match": true
+        }
+      }
+    }
+  },
+  "offline_variants": {
+    "method": "Separate offline changes on copies of the positive evidence via tools/check_counterexamples.py changes(). Excluded from device checkpoint counts.",
+    "count": 10,
+    "results": {
+      "like-current": {
+        "missing-state-maigym/sonora_music": "invalid"
+      },
+      "create-playlist": {
+        "wrong-owner": "fail",
+        "extra-new": "fail",
+        "renamed-old": "fail"
+      },
+      "add-ball": {
+        "extra-quantity": "fail",
+        "another-product": "fail"
+      },
+      "bill-search": {
+        "wrong-latest-1": "fail",
+        "wrong-latest-2": "fail"
+      },
+      "email": {
+        "changed-other-email": "fail",
+        "already-read": "invalid"
+      }
+    }
+  }
+}

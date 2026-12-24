@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sms-tables",
+  "version": "1",
+  "author": "Mobile Task Bridge contributors",
+  "license": "MIT (project code only) · see NOTICE.md for upstream terms",
+  "level": "L4",
+  "apps": [
+    "local/sms-tables"
+  ],
+  "title": [
+    "SMS Tables",
+    "行信"
+  ],
+  "summary": [
+    "Simulate incoming messages, edit rules and inspect spreadsheet rows in one offline app.",
+    "在一个离线应用里模拟收信、编辑自动记账规则、检查表格记录。"
+  ],
+  "validation": [
+    "Tested as part of sms@1. All 11 Android checkpoints matched offline replay, including a resent alert with different wording.",
+    "随 sms@1 一起测试。11 次离线复判的结果都与 Android 上的判定一致。其中一次补发了同一笔交易的短信，内容换了个说法。"
+  ],
+  "dependencies": [],
+  "registration": "local/sms-tables"
+}

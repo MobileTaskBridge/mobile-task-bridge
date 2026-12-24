@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "classes",
+  "version": "1",
+  "author": "Mobile Task Bridge contributors",
+  "license": "MIT (project code only) · see NOTICE.md for upstream terms",
+  "title": [
+    "Turn classes into separate to-dos",
+    "把课表里的每门课变成独立待办"
+  ],
+  "summary": [
+    "Make one unchecked to-do in Notes for each event on my Classes calendar. Use the event titles and keep all my existing data. Leave work events out.",
+    "把 Classes 日历里的每门课都加到笔记的待办里，标题用课程名，每条都要能单独勾选。先别打勾，也别加工作日程。保留原来的记录。"
+  ],
+  "validation": [
+    "The Android script ran 6 checks. All 6 verdicts matched offline replay after migration to the Python initializer.",
+    "改用 Python 函数准备初始数据后，脚本在 Android 上重新测试了 6 种情况。离线重新判分的结果全部一致。"
+  ],
+  "apps": [
+    "mobilegym-plusplus/calendar",
+    "mobilegym-plusplus/notes"
+  ],
+  "components": [
+    "class-schedule@1"
+  ]
+}
