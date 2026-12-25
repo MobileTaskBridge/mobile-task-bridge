@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [中文文档](#中文文档)
 
-[**Start with the listening diary**](first-task.md) to inspect the two exported scripts, choose apps in the local workspace and prepare an Android emulator.
+[**Build your first task**](first-task.md) with your coding agent. Set up Android Studio or the command-line tools, then run and grade the pickup task.
 
 ## Build and test a task
 
@@ -28,7 +28,7 @@
 
 [项目简介](../README.zh-CN.md) · [English](#mobile-task-bridge-documentation)
 
-第一次使用？从[**听歌日记**](first-task.md#中文说明)开始，查看导出的两份脚本，试试在本地网页选应用，再准备 Android 模拟器。
+从[**构建第一个任务**](first-task.md#中文说明)开始。配置 Android 工具，把取件码任务交给 coding agent，再到模拟器上试跑和判分。
 
 ### 构建和测试任务
 
