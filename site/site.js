@@ -177,23 +177,32 @@ function renderOverview(root, zh, embedded, readOnly=false) {
       <div class="intro-top">
         <div class="intro-kicker">Mobile Task Bridge<span> / v0.1.0</span></div>
         <h1>${tr('Build Android environments and evaluators from natural language tasks','<span>用自然语言描述任务，</span><span>自动构建</span> <span>Android 环境和评估器</span>')}</h1>
+      </div>
+      <div class="intro-summary">
         <p>${tr('Compare mock apps from GUI agent research projects like ScaleWoB, MobileGym++, MAI-Gym and GMA alongside open-source Android apps. Your coding agent picks versions, combines them on one emulator and tests the grading rules.',
           '这里收录了 ScaleWoB、MobileGym++、MAI-Gym、GMA 等 GUI agent 研究项目里的模拟应用，以及开源 Android 应用。你的 coding agent 会按任务挑选版本，把应用装进同一台模拟器，编写并验证判分规则。')}</p>
         <div class="intro-actions intro-main">
+          <button class="intro-watch" type="button" aria-haspopup="dialog">
+            <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+              <circle cx="16" cy="16" r="16" fill="#096957"/>
+              <path d="M12 10.7q0-1.7 1.5-.9l9 5.2q1.5 1 0 2l-9 5.2q-1.5.8-1.5-.9z" fill="white"/>
+            </svg>
+            ${tr('Watch demo','观看演示')} <span>2:40</span>
+          </button>
           ${embedded?action('catalog',tr('App Catalog','应用目录')):go(route('catalog'),tr('App Catalog','应用目录'))}
           ${embedded?action('sources',tr('Sources','来源库')):go(route('sources'),tr('Sources','来源库'))}
-        <button class="intro-watch" type="button" aria-haspopup="dialog">
-          <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
-            <circle cx="16" cy="16" r="16" fill="#096957"/>
-            <path d="M12 10.7q0-1.7 1.5-.9l9 5.2q1.5 1 0 2l-9 5.2q-1.5.8-1.5-.9z" fill="white"/>
-          </svg>
-          ${tr('Watch demo','观看演示')} <span>2:40</span>
-        </button>
         </div>
-        <div class="intro-stories" role="group" aria-label="${tr('Example tasks','示例任务')}">
+      </div>
+    </div>
+
+    <section class="intro-trial" aria-label="${tr('Interactive examples','交互示例')}">
+      <div class="intro-stories">
+        <div role="group" aria-label="${tr('Example tasks','示例任务')}">
           ${Object.entries(stories).map(([id,item])=>`<button data-story="${id}">${item.name}</button>`).join('')}
-          ${embedded&&!readOnly?`<button data-act="guide">+ ${tr('Custom task','自定义任务')}</button>`:''}
         </div>
+        ${embedded&&!readOnly?`<button data-act="guide">+ ${tr('Custom task','自定义任务')}</button>`:''}
+      </div>
+      <div class="intro-request">
         <blockquote id="intro-task"></blockquote>
         <div class="intro-explain"><strong></strong><span></span></div>
         <div class="intro-actions">
@@ -205,23 +214,27 @@ function renderOverview(root, zh, embedded, readOnly=false) {
         </div>
         <details class="intro-example"><summary>${tr('Read prompt','查看完整提示词')}</summary><code id="intro-prompt"></code></details>
       </div>
-      <div class="intro-figure">
+      <div class="intro-figure" id="intro-figure">
         <div class="mtb-scene" aria-hidden="true"></div>
         <div class="intro-sources"></div>
+        <small>${tr('Illustrations · Recorded Android scores','界面为示意图，判分来自 Android 实测')}</small>
       </div>
-    </div>
-    <div class="intro-results">
-      <div><b id="intro-story"></b><small>${tr('Illustrations · Recorded Android scores','界面为示意图，判分来自 Android 实测')}</small></div>
-      <div class="intro-tabs" role="group" aria-label="${tr('Compare actions','对比不同操作')}"></div>
-      <div class="intro-verdict" aria-live="polite" aria-atomic="true">
-        <i aria-hidden="true"></i><div><b></b><small></small></div>
+      <div class="intro-results">
+        <div class="intro-result-heading">
+          <b id="intro-story"></b>
+          <small>${tr('Switch actions to compare results.','切换操作，对照画面和得分')}</small>
+        </div>
+        <div class="intro-tabs" role="group" aria-label="${tr('Compare actions','对比不同操作')}"></div>
+        <div class="intro-verdict" id="intro-verdict" aria-live="polite" aria-atomic="true">
+          <i aria-hidden="true"></i><b></b><small></small>
+        </div>
       </div>
-    </div>
-    <dl class="intro-numbers">${numbers.map(([n,label])=>`<div><dt>${label}</dt><dd>${n}</dd></div>`).join('')}</dl>
+    </section>
 
-    <section class="intro-section intro-inventory">
+    <section class="intro-section intro-inventory" aria-labelledby="intro-resources-label">
+      <div class="intro-kicker" id="intro-resources-label">01 &nbsp; / &nbsp; ${tr('App catalog','应用资源')}</div>
+      <dl class="intro-numbers">${numbers.map(([n,label])=>`<div><dt>${label}</dt><dd>${n}</dd></div>`).join('')}</dl>
       <div>
-        <div class="intro-kicker">01 &nbsp; / &nbsp; ${tr('App catalog','应用资源')}</div>
         <h2>${tr('Why keep several versions of one app?','<span>同一款应用，</span><span>为什么要收录多个版本？</span>')}</h2>
         <p>${tr('A task that asks for two pickup codes needs two pending parcels. These are the versions we checked on Android. Switching one app gave us enough data to run the original task.',
           '要抄两个取件码，菜鸟里至少得有两个待取包裹。我们在 Android 上检查了两套环境的初始数据。只换其中一个应用，就能按原要求完成任务。')}</p>
@@ -391,7 +404,7 @@ function renderOverview(root, zh, embedded, readOnly=false) {
     one('#intro-prompt').textContent=introPrompt(tr,story)
     if(embedded) one('#intro-detail').dataset.case=id
     const tabs=one('.intro-tabs')
-    tabs.innerHTML=story.outcomes.map(([key,,label])=>`<button data-check="${key}">${label}</button>`).join('')
+    tabs.innerHTML=story.outcomes.map(([key,,label])=>`<button data-check="${key}" aria-controls="intro-figure intro-verdict">${label}</button>`).join('')
     function showCheck([key,score,,reason]) {
       for(const btn of tabs.children) btn.setAttribute('aria-pressed',Number(btn.dataset.check)===key)
       one('.mtb-scene').innerHTML=bridgeScene(id,key,zh)

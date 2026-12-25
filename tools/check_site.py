@@ -96,6 +96,19 @@ def check(browser, address, screens, root):
         expect(one('#overview #intro-task')).to_be_visible()
         expect(one('#top .repo-link')).to_have_attribute('href', REPOSITORY)
         expect(one('nav .current')).to_have_text('项目介绍' if index else 'Overview')
+        # The task, phone screens and verdict form one example. Counts belong to the catalog.
+        expect(one('.intro-trial #intro-task')).to_be_visible()
+        expect(one('.intro-trial .intro-results')).to_be_visible()
+        expect(one('.intro-inventory .intro-numbers dd')).to_have_count(4)
+        assert one('.intro-trial').evaluate("""trial=>{
+            const box=s=>trial.querySelector(s).getBoundingClientRect()
+            const task=box('.intro-request'), phone=box('.intro-figure'), grade=box('.intro-results')
+            const stats=document.querySelector('.intro-numbers').getBoundingClientRect()
+            const separate=stats.top>trial.getBoundingClientRect().bottom
+            if(innerWidth<=900) return separate && task.bottom<=phone.top && phone.bottom<=grade.top
+            return separate && task.bottom<=grade.top && grade.right<=phone.left &&
+                phone.top<=task.top && grade.bottom<=phone.bottom
+        }""")
         inspect('overview')
         watch = one('.intro-watch')
         expect(watch).to_contain_text('观看演示' if index else 'Watch demo')
@@ -152,6 +165,7 @@ def check(browser, address, screens, root):
             buttons = one('.intro-tabs button')
             assert buttons.evaluate_all('els=>els.map(el=>Number(el.dataset.check))') == stages
             frames = set()
+            controls_top = buttons.first.evaluate('el=>el.getBoundingClientRect().top+scrollY')
             for pos, stage in enumerate(stages):
                 check_result = case['checks'][stage]
                 assert check_result['kind'] == 'device'
@@ -159,7 +173,8 @@ def check(browser, address, screens, root):
                 expect(buttons.nth(pos)).to_have_attribute('aria-pressed', 'true')
                 score = int(check_result['result'] == 'pass')
                 expect(one('.intro-verdict b')).to_contain_text(f'{score} / 1')
-                frames.add(one('.mtb-scene').inner_html())
+                assert abs(buttons.first.evaluate('el=>el.getBoundingClientRect().top+scrollY') - controls_top) < 1
+                frames.add(one('.intro-trial .mtb-scene').inner_html())
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
             assert len(frames) == len(stages)
         if width >= 901:

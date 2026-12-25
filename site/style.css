@@ -32,15 +32,35 @@
 .mtb-intro a:hover { text-decoration:underline; text-underline-offset:3px }
 .intro-kicker { display:flex; align-items:center; gap:10px; font:600 13px/1.5 ui-monospace,Menlo,monospace; letter-spacing:.02em; color:var(--green); margin-bottom:13px }
 .intro-kicker span { white-space:nowrap; color:var(--muted); font-weight:500 }
-.intro-hero { display:grid; grid-template-columns:minmax(0,1.07fr) minmax(0,1fr); gap:3%; align-items:center; padding:36px 0 26px }
-.intro-figure { min-width:0; padding:12px 0 20px; background:var(--sub); border-radius:var(--panel-radius) }
+.intro-hero { display:grid; grid-template-columns:minmax(0,1.07fr) minmax(0,1fr); gap:3%; align-items:center; padding:36px 0 }
+.intro-top { min-width:0; container-type:inline-size }
+.intro-summary p { margin:0; line-height:1.6 }
+.intro-trial {
+  --inset:clamp(20px,2.2vw,30px);
+  display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);
+  grid-template-areas:"stories stories" "request figure" "results figure";
+  border:1px solid var(--edge,#c7d4d6); border-radius:var(--panel-radius);
+}
+.intro-stories { grid-area:stories; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:0 var(--inset); border-bottom:1px solid var(--line) }
+.intro-stories [role=group] { display:flex; flex-wrap:wrap; gap:0 clamp(20px,2.4vw,36px) }
+.intro-stories button { color:var(--muted); padding:16px 0; border-bottom:3px solid transparent; margin-bottom:-1px; border-radius:0 }
+.intro-stories [data-act=guide] { color:var(--green); white-space:nowrap; font-size:14px }
+.intro-stories [aria-pressed=true] { color:var(--green); border-color:currentColor }
+.intro-request { grid-area:request; padding:var(--inset); align-self:center; min-width:0 }
+.intro-figure {
+  grid-area:figure; display:flex; flex-direction:column; justify-content:center; align-items:center;
+  min-width:0; padding:8px 0 17px; background:var(--sub); border-left:1px solid var(--line);
+  border-bottom-right-radius:inherit;
+}
+.intro-figure .mtb-scene,.intro-sources { width:100%; max-width:500px }
+.intro-figure small { color:var(--muted); font-size:12px; margin:12px 12px 0; text-align:center }
 .intro-sources { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); text-align:center; padding:0 5.55%; margin-top:4px; font-size:14px }
 .intro-sources b { display:block; font-size:16px; margin-bottom:2px }
 .intro-sources a { font-size:13px; justify-content:center }
 .intro-explain { display:flex; gap:10px; align-items:baseline; margin:11px 0; color:var(--muted); font-size:14px; line-height:1.6 }
 .intro-explain strong { background:var(--mint); color:var(--green); border-radius:4px; padding:2px 6px; font:600 13px/1.4 ui-monospace,Menlo,monospace; white-space:nowrap }
-.mtb-intro .intro-main { gap:8px 18px; margin:16px 0 18px; padding-bottom:17px; border-bottom:1px solid var(--line) }
-.mtb-intro .intro-watch { order:-1; background:var(--green); color:white; min-height:44px; padding:9px 13px; gap:8px; white-space:nowrap }
+.mtb-intro .intro-main { gap:8px 18px; margin-top:16px }
+.mtb-intro .intro-watch { background:var(--green); color:white; min-height:44px; padding:9px 13px; gap:8px; white-space:nowrap }
 .mtb-intro .intro-watch svg { width:22px; height:22px }
 .intro-watch svg circle { fill:white }
 .intro-watch svg path { fill:var(--green) }
@@ -68,13 +88,8 @@
   .intro-player-bar small { display:none }
   .intro-player { width:min(94vw,calc(164dvh - 86px)) }
 }
-.intro-top { min-width:0; container-type:inline-size }
-.intro-top p { font-size:16px; line-height:1.64; margin-top:14px }
-.intro-stories { display:flex; flex-wrap:wrap; gap:5px 20px; margin:0 0 12px }
-.intro-stories button { font-size:14px; color:var(--muted); padding:5px 0; border-bottom:2px solid transparent; border-radius:0 }
-.intro-stories [data-act=guide] { color:var(--green) }
-.intro-stories [aria-pressed=true] { color:var(--green); border-color:currentColor }
 .mtb-intro blockquote { font-size:16px; line-height:1.6; font-weight:540; margin:0; text-wrap:pretty }
+.intro-trial blockquote { font-size:17px }
 .intro-actions { display:flex; gap:12px 22px; align-items:center; flex-wrap:wrap; margin-top:16px }
 .intro-actions svg { width:18px; height:18px }
 .intro-actions button { color:var(--green) }
@@ -88,18 +103,21 @@
 .intro-example { margin-top:9px }
 .intro-example summary { font-size:13px; font-weight:500 }
 .intro-example code,.intro-music code { display:block; white-space:pre-wrap; color:var(--muted); padding:14px 0 }
-.intro-results { display:flex; gap:18px; align-items:center; justify-content:space-between; padding:16px 20px; background:#fff; border:1px solid var(--line); border-radius:var(--panel-radius) }
-.intro-results b { display:block; font-size:17px }
-.intro-results small { display:block; color:var(--muted); font-size:13px; margin-top:3px; line-height:1.5 }
+.intro-results { grid-area:results; margin:0 var(--inset); padding:20px 0 var(--inset); border-top:1px solid var(--line); align-self:center }
+.intro-result-heading { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 16px; margin-bottom:12px }
+.intro-result-heading small { color:var(--muted); font-size:13px }
 .intro-tabs,.intro-stages { display:flex; flex-wrap:wrap; gap:3px; padding:5px; background:#f2f6f6; border-radius:var(--control-radius) }
 .intro-tabs button,.intro-stages button { padding:10px 14px; font-size:14px; border-radius:var(--control-radius); color:var(--muted); flex:auto }
 .mtb-intro :is(.intro-tabs,.intro-stages) [aria-pressed=true] { background:var(--ink); color:white }
-.intro-verdict { display:flex; align-items:center; gap:12px; width:27% }
-.intro-verdict i { text-align:center; font:bold 23px/43px Arial; border-radius:100%; width:43px; flex:none; background:#d4f2dc; color:var(--green) }
-.intro-verdict b { color:var(--green) }
+.intro-verdict { display:grid; grid-template-columns:auto auto 1fr; align-items:center; gap:4px 10px; margin-top:14px; min-height:42px }
+.intro-verdict small { font-size:14px; color:var(--muted); line-height:1.5 }
+.intro-verdict i { text-align:center; font:bold 19px/34px Arial; border-radius:50%; width:34px; background:#d4f2dc; color:var(--green) }
+.intro-verdict b { color:var(--green); white-space:nowrap }
 .intro-verdict.failed i { color:#ae3814; background:#ffe3d4 }
 .intro-verdict.failed b { color:#a13818 }
-.intro-numbers { display:flex; justify-content:space-between; margin:0 auto; padding:24px 0; border-bottom:1px solid var(--line) }
+.intro-inventory>.intro-kicker,.intro-numbers { grid-column:1/-1 }
+.intro-inventory>.intro-kicker { margin:0 }
+.intro-numbers { display:flex; justify-content:space-between; margin:18px 0 32px; padding-bottom:28px; border-bottom:1px solid var(--line) }
 .intro-numbers div { display:flex; flex-direction:row-reverse; align-items:center; gap:14px; color:var(--muted); font-weight:500 }
 .intro-numbers dd { margin:0; color:var(--green); font-weight:660; font-size:32px; letter-spacing:-1.7px; line-height:1 }
 
@@ -198,29 +216,29 @@
 .intro-start { margin-top:36px }
 .intro-status { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
 @media(max-width:1180px) {
-  .intro-top p,.mtb-intro blockquote { font-size:16px }
-  .intro-verdict { width:26% }
-  .intro-tabs button { padding:10px 9px }
-  .intro-results { padding:18px; gap:12px }
-  .intro-results small { font-size:12px }
+  .intro-trial blockquote { font-size:16px }
+  .intro-tabs button { padding:10px 7px }
 }
-@media(max-width:1000px) {
-  .intro-results { display:grid; grid-template-columns:1fr 1fr; gap:20px }
-  .intro-tabs { grid-area:2/1/3/3 }
-  .intro-verdict { width:100% }
+@media(min-width:901px) and (max-width:1000px) {
+  .mtb-intro .intro-main { column-gap:12px }
+  .intro-main button,.intro-main a { gap:4px; font-size:13px }
 }
 @media(max-width:900px) {
   .mtb-intro { max-width:632px }
   .intro-hero,.intro-inventory,.intro-reuse,.intro-demo,.intro-walk,.intro-start { grid-template-columns:minmax(0,1fr); gap:22px }
-  .intro-figure { width:100%; max-width:510px; margin:auto }
-  .intro-hero { padding:26px 0 22px }
+  .intro-hero { padding:26px 0; gap:14px }
+  .intro-trial { grid-template-columns:minmax(0,1fr); grid-template-areas:"stories" "request" "figure" "results" }
+  .intro-stories { flex-wrap:wrap; gap:0 16px }
+  .intro-stories button { font-size:14px }
+  .intro-figure { border:0; border-radius:0 }
+  .intro-figure .mtb-scene,.intro-sources { max-width:410px }
+  .intro-results { border-top:0 }
   .intro-browser { grid-template-columns:minmax(0,1fr) }
   .intro-tree { padding:12px; border:none }
   .intro-tree>div { display:flex; flex-wrap:wrap; gap:3px 7px; align-items:center; margin-top:6px }
   .intro-tree>div>span { margin:0; min-width:120px }
   .intro-tree button { width:auto }
   .intro-levels button:disabled { opacity:1; cursor:default; color:inherit; text-decoration:none }
-  .intro-top p,.mtb-intro blockquote { max-width:none }
   .mtb-intro h1 { font-size:clamp(28px,6.4vw,40px) }
   .mtb-intro:lang(zh) h1 { font-size:clamp(26px,7.1cqw,40px) }
   .intro-inline { display:block }
@@ -229,21 +247,29 @@
   .intro-levels dd { margin-left:0 }
   .intro-levels dd.intro-inline { margin-top:20px }
   .intro-walk { margin:24px 0 }
-  .intro-numbers { display:grid; grid-template-columns:1fr 1fr; gap:24px }
+  .intro-numbers { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:0 0 6px }
   .intro-numbers div { justify-content:flex-end }
   .intro-numbers dd { font-size:31px }
   .intro-how ol { margin-bottom:-8px }
 }
 @media(max-width:580px) {
-  .intro-results { display:flex; flex-direction:column; align-items:stretch; gap:14px; padding:15px }
-  .intro-hero { padding:23px 0 18px }
-  .intro-top p,.mtb-intro blockquote { font-size:15px; line-height:1.5 }
-  .intro-top p { margin-top:12px }
+  .intro-hero { padding:23px 0 20px }
+  .intro-summary p,.mtb-intro blockquote { font-size:15px; line-height:1.5 }
   .intro-kicker { font-size:11px; gap:7px; letter-spacing:.85px }
   .intro-actions { gap:8px 15px; margin-top:17px }
   .intro-actions button { font-size:13px }
-  .intro-stories { gap:6px 14px; margin-top:17px }
-  .intro-stories button { font-size:13px }
+  .intro-trial { --inset:16px }
+  .intro-stories { padding:0; justify-content:center }
+  .intro-stories [role=group] { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); width:100%; gap:0 }
+  .intro-stories button:first-child { border-top-left-radius:var(--panel-radius) }
+  .intro-stories button:nth-child(2) { border-top-right-radius:var(--panel-radius) }
+  .intro-stories button { padding:11px 4px; font-size:13px }
+  .intro-stories [aria-pressed=true] { background:var(--mint) }
+  .intro-stories [data-act=guide] { width:100%; border-top:1px solid var(--line) }
+  .intro-result-heading { flex-direction:column; gap:2px }
+  .intro-verdict { grid-template-columns:auto 1fr; margin-top:16px }
+  .intro-verdict i { grid-row:span 2; align-self:start; margin-top:3px }
+  .intro-verdict small { font-size:13px; min-height:3em }
   .intro-compare>div { grid-template-columns:.72fr 1.3fr 1.16fr; padding:10px 8px; gap:5px; font-size:12px }
   .intro-compare a span { display:none }
   .intro-compare p,.intro-snippet>div,.intro-snippet pre { padding:14px }
@@ -259,10 +285,9 @@
   .intro-actions .intro-primary { padding:10px 12px }
   .intro-tabs,.intro-stages { display:grid; grid-template-columns:1fr 1fr }
   .intro-tabs button,.intro-stages button { font-size:13px; padding:9px 3px }
-  .intro-numbers { margin-top:22px; padding:20px 0; gap:24px 14px }
+  .intro-numbers { padding-bottom:20px; gap:18px 14px }
   .intro-numbers div { font-size:13px; gap:7px; flex-wrap:wrap }
   .intro-numbers dd { font-size:27px }
-  .intro-verdict i { width:37px; font-size:20px; line-height:37px }
   .intro-trace,.intro-transcript { padding:18px }
   .intro-transcript { font-size:14px }
   .intro-start { gap:14px }
@@ -279,6 +304,13 @@
   .layer-window strong { font-size:21px }
   .layer-pair>div>span { font-size:13px }
   .intro-cmd { padding:11px 14px }
+}
+@media(max-width:370px) {
+  .mtb-intro .intro-main { gap:8px 10px }
+  .intro-main button,.intro-main a { font-size:12px; gap:4px }
+  .mtb-intro .intro-watch { gap:5px; padding-inline:8px }
+  .mtb-intro .intro-watch svg { width:18px; height:18px }
+  .intro-watch span { font-size:11px }
 }
 @media(prefers-reduced-motion:no-preference) {
   .layer-panel { animation:mtb-reveal .22s ease-out }
