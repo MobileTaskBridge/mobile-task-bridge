@@ -204,31 +204,8 @@ function filterMenu(name,label,items) {
 const pairs = (table) => Object.keys(table).map(k=>[k,localName(table,k)])
 const alphabetical = items => items.map(x=>[x,x])
 function baseRows() {return state.candidates?all.filter(a=>state.candidates.has(a.id)):all}
-// A pair of illustrations links the catalog to the project pages without external artwork.
-function libraryHeading(title,summary,publications=false) {
-  const book=`<g transform="translate(92 9) rotate(-10 25 30)">
-    <rect x="7" y="4" width="42" height="55" rx="5" fill="#b1d7c7" stroke="#388376"/>
-    <rect width="42" height="55" rx="5" fill="#fffefa" stroke="#388376"/>
-    <path d="M9 12h16m-16 5h24m-24 8h24m-24 5h19" stroke="#388376" stroke-width="2"/>
-    <path d="M10 45l5-6 6 3 7-8" stroke="#ce8c32" stroke-width="2"/>
-  </g>`
-  const phone=`<g transform="translate(130 3) rotate(9 21 36)">
-    <rect x="3" y="3" width="40" height="72" rx="9" fill="#b1d7c7" stroke="#388376"/>
-    <rect width="40" height="72" rx="9" fill="#fffefa" stroke="#388376" stroke-width="1.6"/>
-    <path stroke="#388376" stroke-width="2" d="M17 6h6m-8 60h10"/>
-    <rect x="7" y="14" width="26" height="26" rx="5" fill="#f3bc61"/>
-    <path d="M8 50h24m-24 5h16" stroke="#81baaa" stroke-width="2"/>
-  </g>`
-  const wave=[0,4,8,12,16,20].map(y=>`<path transform="translate(0 ${y})" stroke="${y<16?'#91c6b5':'#edbb73'}" d="M8 51C72 49 60 2 127 26S198 56 238 22"/>`).join('')
-  return `<div class="library-heading"><div><h1>${title}</h1>${summary}</div>
-    <svg viewBox="0 0 248 86" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      ${wave}${publications?book:phone}
-      <g transform="translate(${publications?'146 34':'80 20'}) rotate(${publications?'9':'-9'} 19 19)">
-        <rect width="38" height="38" rx="10" fill="#116959"/>
-        <path d="${publications?'M14 12l-7 7 7 7m10-14 7 7-7 7m-3-16-4 18':'M10 10h7v7h-7zM10 22h7v7h-7zM22 22h7v7h-7zM22 13h7m-3.5-3.5v7'}" stroke="white" stroke-width="2"/>
-      </g>
-      <path stroke="#d8952e" stroke-width="2" d="M39 12v8m-4-4h8m155 47v10m-5-5h10"/>
-    </svg></div>`
+function libraryHeading(title,summary) {
+  return `<div class="library-heading"><h1>${title}</h1>${summary}</div>`
 }
 
 function controls() {

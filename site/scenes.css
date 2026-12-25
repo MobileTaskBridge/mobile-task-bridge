@@ -1,8 +1,7 @@
-.mtb-scene { min-width:0; line-height:normal; width:100%; container-type:inline-size; position:relative; isolation:isolate; aspect-ratio:630 / 540 }
+.mtb-scene { min-width:0; line-height:normal; width:100%; container-type:inline-size; position:relative; isolation:isolate; aspect-ratio:630 / 450 }
 .mtb-art { position:absolute; inset:0; font-size:1.5873cqw; user-select:none }
 .mtb-art svg { display:block }
-.mtb-flow { position:absolute; inset:0; width:100%; height:100%; overflow:visible }
-.mtb-phone { position:absolute; width:21.2em; height:40.6em; top:4.3em; left:6.4em; transform:rotate(-6deg); background:linear-gradient(145deg,#697772,#121c1b 35%,#344442 70%,#121d1b); padding:.63em; border-radius:3.55em; box-shadow:0 0 0 .14em #7d8986,0 .4em 0 #253834,0 1.8em 2.2em -.8em #142f2c40,0 3em 6em -2em #26413536 }
+.mtb-phone { position:absolute; width:21.2em; height:40.6em; top:2em; left:6.9em; background:linear-gradient(145deg,#697772,#121c1b 35%,#344442 70%,#121d1b); padding:.63em; border-radius:3.55em; box-shadow:0 0 0 .14em #7d8986,0 .4em 0 #253834,0 1em 1.7em -.5em #142f2c30 }
 .mtb-screen { height:100%; border-radius:3em; background:#fffcf6; overflow:hidden; padding:0 1.55em; box-shadow:0 0 0 .14em #101f1d }
 .mtb-music .mtb-screen { background:linear-gradient(#ffe5c3 0%,#fffbef 79%) }
 .mtb-phone:after { content:''; position:absolute; width:6em; height:.32em; border-radius:.4em; background:var(--ink); bottom:1.5em; left:7.5em }
@@ -22,7 +21,7 @@
 .mtb-playbar { display:flex; align-items:center; margin:.7em 0 0; justify-content:space-around }
 .mtb-playbar svg { width:2.3em }
 .mtb-playbar svg:nth-child(2) { width:4.3em }
-.mtb-notes { left:35.7em; top:8.9em; transform:rotate(5deg) }
+.mtb-notes { left:34.9em }
 .mtb-notes .mtb-screen { background:#fffef9 }
 .mtb-notes .mtb-phnav { display:flex; align-items:center; margin-bottom:2.1em; color:#80511a }
 .mtb-paper { font-size:1.25em; line-height:1.85; background:repeating-linear-gradient(transparent 0,transparent calc(1.85em - 1px),#eaebe3 calc(1.85em - 1px),#eaebe3 1.85em); height:14.8em }
@@ -30,19 +29,25 @@
 .mtb-title { font:700 2.28em/1.15 Arial; letter-spacing:-.05em; margin-bottom:.42em }
 .mtb-date { font:1.05em/1.2 Arial; color:#717970; margin-bottom:1.5em }
 .mtb-tools { position:absolute; bottom:3.25em; width:16.5em }
-.mtb-source { display:flex; align-items:center; position:absolute; font:600 1.26em Arial; letter-spacing:-.025em; gap:.5em; transform:translateX(-50%); top:38.6em; left:14.8em; white-space:nowrap }
-.mtb-source.mtb-second { top:41.8em; left:35.3em }
-.mtb-source b { display:inline-block; background:var(--green); width:.65em; height:.65em; border-radius:100% }
-.mtb-second b { background:#da723b }
-.mtb-arrow { position:absolute; inset:0; width:100%; pointer-events:none }
 .mtb-wrong .mtb-note { background:#fbd1be }
-.mtb-wrong .mtb-arrow { color:#b74828 }
 .mtb-extra { position:absolute; right:-1.3em; bottom:4.25em; background:white; box-shadow:0 1em 2em -.6em #193c4133; border:1px solid var(--line); padding:1em 1.5em; line-height:1.65; border-radius:1em; font-size:1.25em }
 .mtb-extra[hidden] { display:none }
 
 .mtb-notes-nav { display:flex; align-items:center }
 .mtb-grain { mix-blend-mode:overlay }
-.mtb-empty .mtb-arrow { display:none }
 .mtb-wrong .mtb-song strong { background:none }
 .mtb-wrong .mtb-muted { background:#fbd1be; width:max-content }
-.mtb-art>svg:not(.mtb-flow) { width:100%; height:100%; position:relative }
+.mtb-art>svg { width:100%; height:100%; position:relative }
+.mtb-connector { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:var(--green); font:600 3.6em/1 system-ui }
+.mtb-cainiao .mtb-screen { background:linear-gradient(#cce5ff,#f2f7ff 52%); color:#122f53 }
+.parcel-head,.parcel-item div { display:flex; justify-content:space-between; align-items:center }
+.parcel-head { font-size:1.6em; letter-spacing:-.03em }
+.parcel-inbox { margin:1.55em 0 1em; position:relative }
+.parcel-inbox span,.parcel-item b { display:block; font-size:1.37em; font-weight:650 }
+.parcel-inbox b { display:block; font:bold 3.5em/1.14 Arial; color:#145bca }
+.parcel-inbox svg { width:7em; position:absolute; right:.25em; bottom:0; transform:rotate(9deg) }
+.parcel-item { margin:.95em -.52em; padding:1.22em 1em; background:white; border-radius:1.05em; box-shadow:0 .2em .8em #286dc613 }
+.parcel-item div { margin-top:.92em; color:#506686; font-size:1.1em }
+.parcel-item strong { font:bold 1.95em/1.16 Arial; color:#125cc4 }
+.parcel-more { color:#2c5c91; text-align:center; font-size:1.15em; margin-top:1.35em }
+.mtb-title span { color:#8a8982 }

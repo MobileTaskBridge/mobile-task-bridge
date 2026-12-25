@@ -4,9 +4,9 @@
 
 ## Overview illustrations · 首页图解
 
-The three interactive previews use original illustrations and saved Android verdicts from the [listening diary, price comparison and debit alert cases](../mtb/data/cases.json). Each button selects a recorded check. The two screens show related views within a task. Arrows highlight the information the task requires. They cannot establish how an agent obtained it.
+The four interactive previews show [pickup codes, the listening diary, price comparison and debit alerts](../mtb/data/cases.json). Each button selects one saved Android check. The drawings illustrate the two screens, with sample values such as the pickup codes. They do not establish how an agent obtained the information. The file viewer shows excerpts from the [price comparison sources](../examples/cases/prices) and their exported scripts. The public checkout test checks each excerpt against its source.
 
-首页的听歌日记、比价和行信记账用示意图展示实测结果。切换操作可以查看当时记录的判分，网页不会启动模拟器。两个画面展示同一任务中的相关界面，连线只表示任务涉及的信息。
+首页展示了取件码、听歌日记、跨平台比价和行信记账四个案例。每个选项对应一次已记录的 Android 判分。界面和取件码等具体数值用来说明任务，不能据此推断 GUI agent 的操作过程。网页不会启动模拟器。文件预览摘自[跨平台比价任务源码](../examples/cases/prices)和对应的导出脚本，打包前逐项核对。
 
 ## Music
 

@@ -3,20 +3,32 @@
 // Original diagrams, not screenshots. Checkpoint indices follow mtb/data/cases.json.
 // These helpers only interpolate fixed art, labels and stage numbers.
 function bridgeScene(id, stage, zh) {
-  const empty = stage===0, wrong = stage===1
-  const route = wrong?'M162 334C287 350 298 210 377 238':'M207 308C299 318 303 210 377 238'
-  const backdrop = `<svg class="mtb-flow" viewBox="0 0 630 540"><defs><pattern id="mtb-hero-grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#829789" opacity=".43"/></pattern><radialGradient id="mtb-hero-air"><stop offset=".54" stop-color="white"/><stop offset="1"/></radialGradient><mask id="mtb-hero-fog"><ellipse cx="319" cy="258" rx="384" ry="311" fill="url(#mtb-hero-air)"/></mask></defs>
-<path d="M0 0h630v540H0z" fill="url(#mtb-hero-grid)" mask="url(#mtb-hero-fog)"/>
-<g fill="none" stroke-width="1.3" opacity=".64">
-    ${Array.from({length:10},(_,i)=>`<path stroke="${i<7?'#92cabb':'#eea540'}"
-      d="M-10 ${360+i*5} C130 ${420+i*6} 208 ${89+i*5} 350 ${84+i*6} S490 ${356+i*5} 640 ${252+i*6}"/>`).join('')}
-  </g>
-<g stroke="#d9a04f" stroke-width="2"><path d="M524 47v18m-9-9h18M47 227v12m-6-6h12"/></g><g fill="#087461"><circle cx="5" cy="364" r="4"/><circle cx="635" cy="255" r="4"/></g></svg>
-`
-  const illustration = id==='diary'?`<div class="mtb-phone mtb-music">
-    <div class="mtb-screen">
-    <div class="mtb-status">9:41 <svg aria-hidden="true" viewBox="0 0 39 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  const pickup=id==='pickup-two', diary=id==='diary'
+  const empty=diary&&stage===0, wrong=diary&&stage===1
+  const codes=['4-208','7-316']
+  const note=stage===3?codes[0]:stage===2?codes.slice().reverse().join(' '):codes.join(' ')
+  const t=(en,cn)=>zh?cn:en
+  const status=`<div class="mtb-status">9:41 <svg aria-hidden="true" viewBox="0 0 39 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <path d="M1 9V8M4 9V6M7 9V4M10 9V2 M14 4Q18 1 22 4M16 6Q18 4 20 6M18 8V8.5 M26 3h10v6H26ZM38 5V7M28 6h6"/></svg></div>
+`
+  const parcel=`<svg viewBox="0 0 80 80" aria-hidden="true">
+    <path fill="#f4ae56" d="M6 21 39 5l35 15-34 18Z"/>
+    <path fill="#ffcd85" d="M6 21v37l34 18V38Z"/><path fill="#d68535" d="M40 76V38l34-18v37Z"/>
+    <path fill="#fff0c9" d="m20 14 8-4 34 16v16l-8 4V30Z"/>
+    <path fill="#fff9e6" d="m11 41 18 9v14l-18-9Z"/><path fill="none" stroke="#895438" stroke-width="2" d="m14 47 11 6m-11-2 7 4"/>
+  </svg>`
+  const parcels=`<div class="mtb-phone mtb-cainiao"><div class="mtb-screen">
+    ${status}
+    <div class="parcel-head"><b>${t('Cainiao','菜鸟')}</b><span>＋　⋯</span></div>
+    <div class="parcel-inbox"><span>${t('To pick up','待取包裹')}</span><b>12</b>${parcel}</div>
+    ${codes.map((code,i)=>`<div class="parcel-item">
+      <b>${i?t('Parcel locker','自提柜'):t('Pickup station','菜鸟驿站')}</b>
+      <div>${t('Pickup code','取件码')}<strong>${code}</strong></div>
+    </div>`).join('')}
+    <div class="parcel-more">${t('All parcels','查看全部包裹')} ›</div>
+  </div></div>`
+  const player=`<div class="mtb-phone mtb-music"><div class="mtb-screen">
+    ${status}
     <div class="mtb-phnav">
     <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <path d="M5 9l7 7 7-7"/></svg>Sonora Music<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -58,29 +70,26 @@ function bridgeScene(id, stage, zh) {
     <path d="M16 13v14m8 0V13" stroke="white" stroke-width="3.5"/></svg>
     <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <path d="M18 5v14M6 6l9 6-9 6Z"/></svg></div></div></div>
-<div class="mtb-phone mtb-notes">
-    <div class="mtb-screen">
-    <div class="mtb-status">9:41 <svg aria-hidden="true" viewBox="0 0 39 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M1 9V8M4 9V6M7 9V4M10 9V2 M14 4Q18 1 22 4M16 6Q18 4 20 6M18 8V8.5 M26 3h10v6H26ZM38 5V7M28 6h6"/></svg></div>
+`
+  const editor=`<div class="mtb-phone mtb-notes"><div class="mtb-screen">
+    ${status}
     <div class="mtb-phnav"><span class="mtb-notes-nav">
     <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M15 5l-7 7 7 7"/></svg> Notes</span>
+    <path d="M15 5l-7 7 7 7"/></svg> ${t("Notes","笔记")}</span>
     <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 2a10 10 0 1 0 .01 0M7 12h.15m4.9 0h.15m4.9 0h.15"/></svg></div>
-    <div class="mtb-title">${empty?"Notes":"Now Playing"}</div>
-    <div class="mtb-date">${empty?(zh?"没有新笔记":"No new notes"):"Today &nbsp; 9:41 AM"}</div>
-    <div class="mtb-paper"><span class="mtb-note" >${wrong?"Mira Voss":empty?"":"Ferry Lights"}</span></div>
+    <div class="mtb-title">${pickup?(stage===0?`<span>${t("Title","标题")}</span>`:"Pickup"):empty?"Notes":"Now Playing"}</div>
+    <div class="mtb-date">${empty?(zh?"没有新笔记":"No new notes"):t("Today &nbsp; 9:41 AM","今天 &nbsp; 上午 9:41")}</div>
+    <div class="mtb-paper"><span class="mtb-note" >${pickup?note:wrong?"Mira Voss":empty?"":"Ferry Lights"}</span></div>
     <div class="mtb-tools">
     <svg aria-hidden="true" viewBox="0 0 155 25" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <path d="M4 6h14M11 6v14m10 0 5-14 6 14m-8-5h6 M53 8a3 3 0 1 0 .01 0m7 3h11m-11 6h11m-18-3a3 3 0 1 0 .01 0 M92 7h18v14H92ZM98 7v14m6-14v14m-12-9h18m-18 4h18 M133 15l12-12 5 5-12 12-7 1zM143 6l4 4"/></svg></div></div>
-    <div class="mtb-extra" ${stage===3?"":"hidden"}><b>Now Playing</b><br>Ferry Lights</div></div>
-<svg color="#006958" class="mtb-arrow" viewBox="0 0 630 540" fill="none">
-    <path d="${route}" stroke="#fffef9" stroke-width="8"/>
-    <path d="${route}" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="7 7"/><circle cx="${wrong?162:207}" cy="${wrong?334:308}" r="5" fill="currentColor"/>
-    <path d="m367 226 10 12-16 4" stroke="currentColor" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
-<div class="mtb-source"><b></b> MAI-Gym</div>
-    <div class="mtb-source mtb-second"><b></b> MobileGym++</div>`:sceneIllustration(id, stage, zh)
-  return `<div class="mtb-art ${id==='diary'?(wrong?'mtb-wrong':empty?'mtb-empty':''):''}">${backdrop}${illustration}</div>`
+    <div class="mtb-extra" ${diary&&stage===3?"":"hidden"}><b>Now Playing</b><br>Ferry Lights</div></div>
+`
+  const illustration=pickup?parcels+editor:diary?player+editor:sceneIllustration(id,stage,zh)
+  const connector=id==='prices'?['?','≠','&lt;','&gt;'][stage]:'→'
+  return `<div class="mtb-art ${wrong?'mtb-wrong':empty?'mtb-empty':''}">
+    ${illustration}<span class="mtb-connector">${connector}</span></div>`
 }
 
 // Illustrate the two checkouts and two views of SMS Tables. Each stage
@@ -107,9 +116,9 @@ function sceneIllustration(id, stage, zh) {
     ${grad('glass','#101e2a','#538b93')}
   </defs>`
 
-  function phone(right, title, body, caption) {
+  function phone(right, title, body) {
     const side = right?'right':'left'
-    const position = right?'translate(357 89) rotate(5 106 203)':'translate(64 43) rotate(-6 106 203)'
+    const position = right?'translate(349 20)':'translate(69 20)'
     return `<g transform="${position}">
       <rect x="-1" y="-1" width="214" height="411" rx="36" fill="${paint('body')}" filter="${paint('shadow')}"/>
       ${box(0,0,212,406,35,'#172624')}${box(6,6,200,394,30,paint(side))}
@@ -118,10 +127,6 @@ function sceneIllustration(id, stage, zh) {
       <path d="M29 44l-6 6 6 6m146-6h.2m5 0h.2m5 0h.2" fill="none" stroke="${ink}" stroke-width="2.2" stroke-linecap="round"/>
       ${center(106,55,title,16,ink,700)}${body}
       ${box(76,387,60,3,2,ink)}
-    </g>
-    <g transform="translate(${right?463:170} ${right?530:490})">
-      <circle cx="${zh&&!shop?-43:-58}" cy="-4" r="4" fill="${right?'#dc7132':green}"/>
-      ${center(5,0,caption,13,ink,650)}
     </g>`
   }
 
@@ -163,7 +168,7 @@ function sceneIllustration(id, stage, zh) {
         <path d="M26 314h160" stroke="#d8dcd8" stroke-dasharray="4 3"/>
         ${text(28,345,t('合计','Total'),14,ink,650)}
         ${text(185,346,'¥'+total,24,color,700,'end')}`}`
-    return phone(jd,jd?t('京东','JD.com'):t('淘宝','Taobao'),body,'MobileGym++')
+    return phone(jd,jd?t('京东','JD.com'):t('淘宝','Taobao'),body)
   }
 
   function alerts(table) {
@@ -204,72 +209,26 @@ function sceneIllustration(id, stage, zh) {
       ${empty ? `<path d="M39 233h134m-134 23h134m-134 23h134" fill="none" stroke="#eceeeb" stroke-width="5"/>
         ${center(106,306,table?'—':t('未收到新短信','No new messages'),13,muted)}` : rows.map(item).join('')}
       ${center(106,346,info,14,duplicate?red:accent,650)}`
-    return phone(table,table?t('表格','Table'):t('收件箱','Inbox'),body,t('行信','SMS Tables'))
+    return phone(table,table?t('表格','Table'):t('收件箱','Inbox'),body)
   }
 
-  const wrong = stage===1 || stage===0 || shop && stage===2
-  const color = wrong?red:green
-  const link = shop ? `
-    <path d="M270 372Q317 369 360 413" fill="none" stroke="${color}" stroke-width="3" stroke-dasharray="6 6"/>
-    <circle cx="316" cy="381" r="22" fill="#fffdf5" stroke="${color}" stroke-width="2"/>
-    ${center(316,390,['?','≠','&lt;','&gt;'][stage],28,color,700)}` : messageLink()
-  function messageLink() {
-    return stage===0 ? '' : `<path d="M262 282C308 275 311 342 365 316" fill="none"
-      stroke="${color}" stroke-width="3.5" stroke-dasharray="7 6"/>
-      <path d="M350 311l15 5-6 14" fill="none" stroke="${color}" stroke-width="4" stroke-linecap="round"/>
-      <circle cx="262" cy="282" r="5" fill="${color}"/>`
-  }
   const draw = shop?checkout:alerts
-  return `<svg viewBox="0 0 630 540" width="100%" height="100%" aria-hidden="true"
+  return `<svg viewBox="0 0 630 450" width="100%" height="100%" aria-hidden="true"
     font-family="Arial, 'PingFang SC', sans-serif" stroke-linejoin="round">
-    ${defs}${draw(false)}${draw(true)}${link}</svg>`
+    ${defs}${draw(false)}${draw(true)}</svg>`
 }
 
-
-// The four labels correspond to catalog entries, not to one recorded task.
-function bridgeInventory(zh) {
-  const sources=['MAI-Gym','ScaleWoB','MobileGym++','DigiWorld']
-  const apps=zh?['音乐','淘宝','笔记','邮件']:['Music','Taobao','Notes','Email']
-  const icons=[
-    '<path d="M9 24V8l16-4v16M9 13l16-4"/><circle cx="6" cy="24" r="3"/><circle cx="22" cy="20" r="3"/>',
-    '<path d="M6 10h20l2 18H4zM11 14V9a5 5 0 0 1 10 0v5"/>',
-    '<path d="M8 6h17v21H8zM5 11h5M5 16h5M5 21h5M14 12h7M14 17h5"/>',
-    '<path d="M3 7h26v18H3zM4 9l12 9 12-9"/>'
-  ]
-  const colors=['#8251aa','#cb591d','#b3811b','#157a82']
-  return `<svg viewBox="0 0 610 390">
-    <defs><pattern id="bridge-dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#b6c6b9"/></pattern></defs>
-    <ellipse cx="305" cy="199" rx="272" ry="187" fill="url(#bridge-dots)"/>
-    <rect x="199" y="21" width="212" height="354" rx="36" fill="#193633"/>
-    <rect x="206" y="28" width="198" height="340" rx="30" fill="#c4e5d9"/>
-    <circle cx="305" cy="43" r="4" fill="#16312e"/>
-    <path d="M207 230Q228 180 287 228T404 236V337A30 30 0 0 1 374 368H236A30 30 0 0 1 206 337Z" fill="#91c9bb"/>
-    <path d="M206 297 Q264 334 320 290T404 291V337A30 30 0 0 1 374 368H236A30 30 0 0 1 206 337Z" fill="#5ba293"/>
-    <rect x="275" y="354" width="60" height="4" rx="2" fill="#233c35"/>
-    ${sources.map((source,i)=>{
-      const x=i%2?347:263, y=i<2?130:226, p=i%2?515:95
-      const from=i%2?p-73:p+73, to=i%2?x+25:x-25, row=y+(i<2?-28:50)
-      return `<path d="M${from} ${row} C${(from+to)/2} ${row} ${(from+to)/2} ${y} ${to} ${y}" fill="none" stroke="${colors[i]}" stroke-width="2.6" stroke-dasharray="5 4"/>
-        <rect x="${p-78}" y="${row-24}" width="156" height="48" rx="14" fill="#fffef9" stroke="#bccfc5"/>
-        <text x="${p}" y="${row+6}" fill="#193633" text-anchor="middle" font-size="18" font-weight="600">${source}</text>
-        <rect x="${x-26}" y="${y-26}" width="52" height="52" rx="15" fill="${colors[i]}"/>
-        <g transform="translate(${x-16} ${y-16})" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${icons[i]}</g>
-        <text x="${x}" y="${y+45}" fill="#183730" text-anchor="middle" font-size="15" font-weight="620">${apps[i]}</text>`
-    }).join('')}
-  </svg>`
-}
 
 // Keep the layer diagrams free of global IDs. A wide view uses a sticky copy.
 function bridgeLayer(i,zh) {
   const t=(en,cn)=>zh?cn:en
-  const chip=(label,color)=>`<b class="step-icon ${color}">${label}</b>`
-  const title=[['MAI-Gym','MobileGym++'],['Taobao','JD'],[t('Before','修复前'),t('After','修复后')],['JD',t('Saved evidence','保存的证据')],['City Bank',t('SMS Tables','行信')]][i]
+  const title=[['ScaleWoB','MobileGym++'],[t('Taobao','淘宝'),t('JD','京东')],[t('Before','修复前'),t('After','修复后')],[t('JD','京东'),t('Saved evidence','保存的证据')],['City Bank',t('SMS Tables','行信')]][i]
   const model=`<div class="mini-phone"><i></i><i></i></div><b>iPhone 16</b><small>256 GB · ${t('Black','黑色')}</small>`
   const checkout=fixed=>`<strong>¥5,699</strong><div class="mini-cta ${fixed?'fixed':''}">${t('Checkout','去结算')}</div>`
   const receipt=t('Debit alert','扣款通知')
   const pair=[
-    [`${chip('♫','purple')}<b>Sonora Music</b><mark>Ferry Lights</mark>`,
-     `${chip('✎','ochre')}<b>Now Playing</b><mark>Ferry Lights</mark>`],
+    [`<b>${t('Cainiao','菜鸟')}</b><mark>4-208</mark><mark>7-316</mark>`,
+     `<b>Pickup</b><mark>4-208 7-316</mark>`],
     [model,model],
     [checkout(false),checkout(true)],
     [`<small>${t('List price','商品金额')} &nbsp; ¥5,799</small><small>${t('Coupon','优惠券')} &nbsp; −¥200</small><strong>¥5,599</strong>`,
@@ -277,7 +236,7 @@ function bridgeLayer(i,zh) {
     [`<small>${receipt} #01</small><small>${receipt} #01</small><small>${receipt} #02</small>`,
      `<b>${t('Two entries','两条记录')}</b><mark>#01 &nbsp; #02</mark>`]
   ][i]
-  const captions=[t('Same title, two apps','同一首歌，两个应用'),t('Match model, color and storage','对齐型号、颜色和容量'),
+  const captions=[t('Two codes, one note','两个取件码，一条笔记'),t('Match model, color and storage','对齐型号、颜色和容量'),
     t('Restore button contrast','修复按钮对比度'),t('Capture the final price','记录用券后的价格'),t('One row per transaction ID','按交易号去重')]
 
   return `<div class="layer-panel layer-${i}">

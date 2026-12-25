@@ -117,7 +117,7 @@ function sourcesView() {
   const prompt=t('Search sources or paper titles','搜索来源名称或论文标题')
   $('#title').innerHTML=libraryHeading(t('Sources','来源库'),line(t(
     'Explore papers, repositories and project pages. Open a source to browse its app versions.',
-    '查阅论文、代码和项目主页，或查看各来源收录的应用版本。')),true)
+    '查阅论文、代码和项目主页，或查看各来源收录的应用版本。')))
   $('#controls').innerHTML=`<div class="source-search"><label class="search">${icon('search',19)}<input type="search" id="source-query" placeholder="${prompt}" aria-label="${prompt}" value="${esc(state.sourceQuery)}"></label>
     <label class="choice"><input type="checkbox" id="papers-only"${checked(state.papersOnly)}>${t('With a paper','仅显示有论文的来源')}</label></div>`
   sourceResults()

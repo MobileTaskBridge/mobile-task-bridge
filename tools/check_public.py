@@ -94,6 +94,19 @@ def check_retests(files):
     print(f'{totals[0]} retested pairs, {len(stages)} device records and {variants["count"]} offline variants verified.')
 
 
+def check_previews(files):
+    """Keep the public file viewer in sync with the exported task and its sources."""
+    js = files['site/site.js'].decode()
+    excerpts, _ = json.JSONDecoder().raw_decode(js.split('const priceExcerpts = ', 1)[1])
+    pair = cases.render_case('prices')
+    if len(excerpts) != 7 or not pair.keys() <= excerpts.keys():
+        raise ValueError('Check the price comparison file list')
+    for name, excerpt in excerpts.items():
+        source = pair[name] if name in pair else files['examples/cases/prices/' + name].decode()
+        if not excerpt or excerpt not in source:
+            raise ValueError('Update the price comparison preview for ' + name)
+
+
 def check_catalog(files):
     apps = records()
     by_type = Counter(app['app_type'] for app in apps.values())
@@ -131,6 +144,7 @@ if __name__ == '__main__':
     check_recording(release)
     check_retests(release)
     check_catalog(release)
+    check_previews(release)
     if (f'version: "{VERSION}"' not in release['CITATION.cff'].decode()
             or f'## {VERSION} ' not in release['CHANGELOG.md'].decode()):
         raise ValueError('Update the citation and changelog for this version')

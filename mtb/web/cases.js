@@ -28,7 +28,7 @@ const caseGallery=(()=>{
     return `<div class="case-apps">${c.apps.map(id=>{
       const a=appFor(id), name=a?appName(a):localNameFor(id)
       const source=a?sourceText(a):c.revision?t('Included with this case','案例自带模拟应用'):t('Local prototype · report only','本地原型 · 仅报告')
-      return `<span title="${esc(id)}">${badge(a?.name||name,detail?30:22)}<span>${esc(name)}${detail?`<small>${esc(source)}</small>`:''}</span></span>`
+      return `<span title="${esc(id)}">${badge(a?.name||name,detail?30:22)}<span><span class="case-app-name">${esc(name)}</span> <small>${esc(!detail&&a?a.source:source)}</small></span></span>`
     }).join('')}</div>`
   }
 

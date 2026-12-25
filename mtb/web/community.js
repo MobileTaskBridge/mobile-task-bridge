@@ -47,7 +47,7 @@ const communityView=(()=>{
     return `<div class="case-apps">${ids(r).map(id=>{
       const a=appFor(id), name=a?appName(a):id
       const source=a?sourceText(a):t('Outside the app catalog','未收录到应用目录')
-      return `<span title="${esc(id)}">${badge(a?.name||name,detail?30:22)}<span>${esc(name)}${detail?`<small>${esc(source)} · ${esc(id)}</small>`:''}</span></span>`
+      return `<span title="${esc(id)}">${badge(a?.name||name,detail?30:22)}<span><span class="case-app-name">${esc(name)}</span> <small>${detail?esc(source)+' · '+esc(id):esc(a?.source||source)}</small></span></span>`
     }).join('')}</div>`
   }
   function card(r) {

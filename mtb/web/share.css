@@ -11,27 +11,27 @@ dialog.share-dialog {
 #share-scope label, .share-component {
   display: flex; gap: 10px; align-items: start; padding: 11px 13px; cursor: pointer;
 }
-#share-scope label { border: 1px solid var(--edge); border-radius: 9px }
+#share-scope label { border: 1px solid var(--edge); border-radius: var(--control-radius) }
 #share-scope label:only-of-type { grid-column: 1 / -1 }
 .share-dialog input { flex: none; width: 16px; height: 16px; margin: 2px 0 0 }
 #share-scope label:has(:checked), .share-component:has(:checked:enabled) {
   background: var(--mint); border-color: var(--green);
 }
 .share-dialog small { display: block; margin-top: 3px; color: var(--muted); font-size: 13px }
-#share-components { border: 1px solid var(--line); border-radius: 9px; overflow: hidden }
+#share-components { border: 1px solid var(--line); border-radius: var(--control-radius); overflow: hidden }
 .share-component + .share-component { border-top: 1px solid var(--line) }
 .share-component:has(:disabled) { cursor: auto; background: var(--canvas) }
 .share-component input:disabled { display: none }
 #share-dependencies, #share-files { font-size: 13px; color: var(--muted) }
 .share-dialog .share-notice {
-  padding: 12px 14px; border-radius: 8px; background: #fff7e8; font-size: 13px;
+  padding: 12px 14px; border-radius: var(--control-radius); background: #fff7e8; font-size: 13px;
 }
 .share-dialog .share-notice :is(p,strong) { color: #724817 }
 .share-dialog .share-notice p + p { margin-top: 6px }
 #share-result label { font-weight: 600 }
 #share-prompt {
   display: block; width: 100%; height: clamp(120px,29dvh,260px); margin-top: 8px;
-  border: 1px solid var(--edge); border-radius: 8px; padding: 12px; resize: vertical;
+  border: 1px solid var(--edge); border-radius: var(--control-radius); padding: 12px; resize: vertical;
   color: var(--ink); background: var(--canvas); font: 13px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;
 }
 #share-prompt:focus-visible { outline: 2px solid var(--green); outline-offset: 1px }

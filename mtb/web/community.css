@@ -44,7 +44,7 @@
 .community-related svg { margin-left:auto }
 .community-related:hover { color:var(--dark); background:var(--canvas) }
 .community-dialog label { display:block; font-weight:600 }
-.community-dialog textarea { display:block; margin-top:6px; width:100%; resize:vertical; padding:10px 12px; border:1px solid var(--edge); border-radius:8px; font:inherit; color:var(--ink); line-height:1.55 }
+.community-dialog textarea { display:block; margin-top:6px; width:100%; resize:vertical; padding:10px 12px; border:1px solid var(--edge); border-radius: var(--control-radius); font:inherit; color:var(--ink); line-height:1.55 }
 .community-dialog textarea:focus { outline:2px solid var(--green) }
 #community-prompt { background:var(--canvas); font-size:13px }
 @media(max-width:780px) {

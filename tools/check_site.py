@@ -124,11 +124,24 @@ def check(browser, address, screens, root):
         assert one('.intro-kicker span').first.evaluate('el=>el.scrollWidth <= el.offsetWidth + 1')
         for code in ('#browse-cmd', '.intro-transcript code'):
             assert one(code).evaluate('el=>getComputedStyle(el).color === getComputedStyle(el.parentElement).color')
+        expect(one('#intro-detail')).to_have_attribute('data-case', 'pickup-two')
+        assert [parse_qs(urlsplit(url).query)['source'][0] for url in
+                one('.intro-sources a').evaluate_all('links=>links.map(a=>a.href)')] == ['ScaleWoB', 'MobileGym++']
+        expect(one('.intro-tree button')).to_have_count(7)
+        for entry in one('.intro-tree button').all():
+            entry.click()
+            expect(one('.intro-snippet b')).to_have_text(entry.get_attribute('data-file'))
+            assert len(one('.intro-snippet code').text_content()) > 30
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         # The artwork, verdict, copy target and detail must describe the same saved trial.
-        for key, stages in [('prices', [3, 1, 2, 0]), ('sms', [4, 1, 3, 0]), ('diary', [2, 1, 3, 0])]:
+        for key, stages in [('pickup-two', [1, 0, 2, 3]), ('prices', [3, 1, 2, 0]),
+                            ('sms', [4, 1, 3, 0]), ('diary', [2, 1, 3, 0])]:
             case = next(c for c in entries if c['id'] == key)
             one(f'[data-story="{key}"]').click()
             expect(one('#intro-detail')).to_have_attribute('data-case', key)
+            levels = case['levels']
+            expected = levels[0] if len(levels) == 1 else levels[0] + '–' + levels[-1]
+            expect(one('.intro-explain strong')).to_have_text(expected)
             expect(one('#intro-task')).to_contain_text(case['task'][index])
             one('[data-copy=intro-prompt]').click()
             copied = page.evaluate('window.copied')
@@ -188,6 +201,8 @@ def check(browser, address, screens, root):
         expect(one('.case-card')).to_have_count(len(entries))
         expect(one('.case-card .case-cover')).to_have_count(0)
         expect(one('.case-card:has(.case-apps svg.badge)')).to_have_count(len(entries))
+        expect(one('.case-card:has([data-case="brief"]) .case-apps small')).to_have_text(
+            ['MobileGym++', 'MobileGym', 'DigiWorld', 'FoldMobileGym'])
         inspect('examples')
         one('.case-card [data-case=prices]').click()
         page.reload()
@@ -198,6 +213,8 @@ def check(browser, address, screens, root):
         one('nav [data-act=community]').click()
         expect(one('#community-query')).to_be_visible()
         expect(one('.community-tasks .case-cover')).to_have_count(0)
+        expect(one('.community-tasks .case-card:has([data-key="diary@1"]) .case-apps small')).to_have_text(
+            ['MAI-Gym', 'MobileGym++'])
         # A missing component count or wrapping text must not move the check to the left.
         statuses = one('.community-tasks .community-status')
         expect(statuses).to_have_count(len(community.index()['tasks']))
