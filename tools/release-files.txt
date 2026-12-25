@@ -27,12 +27,14 @@ community/tasks/prices/1/README.md
 community/tasks/prices/1/manifest.json
 community/tasks/sms/1/README.md
 community/tasks/sms/1/manifest.json
+docs/README.md
 docs/adapters.md
 docs/agent-workflow.md
 docs/authoring.md
 docs/community.md
 docs/development.md
 docs/evaluator-review.md
+docs/first-task.md
 docs/gma.md
 docs/images/agent-prompt-en.png
 docs/images/agent-prompt-zh.png
